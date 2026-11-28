@@ -7,8 +7,8 @@
   "season": 2026,
   "dataset": "rosters",
   "data": {
-    "runId": "d2d5c3c7-8b1d-4e6c-a81d-f2a70386c22c",
-    "capturedAt": 1795643454373,
+    "runId": "de48be2f-26f4-4f0c-a4da-aa16270944e7",
+    "capturedAt": 1795899842698,
     "team": {
       "name": "Georgia",
       "wins": null,
@@ -38,7 +38,7 @@
         "ratings": {
           "CODR": 89,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 60,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 87,
@@ -53,8 +53,8 @@
           "PBSG": 64,
           "PBSK": 42,
           "PBTK": 66,
-          "PCAR": 44,
-          "PCTH": 82,
+          "PCAR": 50,
+          "PCTH": 89,
           "PFMS": 42,
           "PINJ": 93,
           "PJMP": 90,
@@ -62,7 +62,7 @@
           "PKPR": 33,
           "PKRT": 64,
           "PLBK": 57,
-          "PLCI": 71,
+          "PLCI": 77,
           "PLHT": 86,
           "PLIB": 59,
           "PLJM": 72,
@@ -73,7 +73,7 @@
           "PLPU": 85,
           "PLRL": 50,
           "PLSA": 60,
-          "PLSC": 77,
+          "PLSC": 82,
           "PLSM": 67,
           "PLTR": 56,
           "PLZC": 85,
@@ -145,11 +145,12 @@
           {
             "cap": 10,
             "name": "Hands",
-            "level": 4,
+            "level": 7,
             "maxCap": 20,
-            "overall": 67
+            "overall": 73
           }
-        ]
+        ],
+        "playerType": 58
       },
       {
         "playerId": "912",
@@ -166,7 +167,7 @@
         "ratings": {
           "CODR": 61,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 60,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 89,
@@ -175,7 +176,7 @@
           "POSZ": 0,
           "POVM": 89,
           "PACC": 80,
-          "PAGI": 73,
+          "PAGI": 74,
           "PAWR": 95,
           "PBCV": 28,
           "PBSG": 45,
@@ -217,7 +218,7 @@
           "PRRS": 28,
           "PRSE": 5,
           "PSPD": 72,
-          "PSTA": 92,
+          "PSTA": 93,
           "PSTR": 88,
           "PTAD": 29,
           "PTAK": 36,
@@ -273,11 +274,12 @@
           {
             "cap": 11,
             "name": "Footwork",
-            "level": 9,
+            "level": 10,
             "maxCap": 20,
-            "overall": 78
+            "overall": 79
           }
-        ]
+        ],
+        "playerType": 27
       },
       {
         "playerId": "917",
@@ -294,7 +296,7 @@
         "ratings": {
           "CODR": 91,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 58,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 91,
@@ -309,8 +311,8 @@
           "PBSG": 63,
           "PBSK": 35,
           "PBTK": 70,
-          "PCAR": 47,
-          "PCTH": 77,
+          "PCAR": 49,
+          "PCTH": 78,
           "PFMS": 49,
           "PINJ": 92,
           "PJMP": 93,
@@ -318,7 +320,7 @@
           "PKPR": 27,
           "PKRT": 72,
           "PLBK": 50,
-          "PLCI": 65,
+          "PLCI": 67,
           "PLHT": 85,
           "PLIB": 60,
           "PLJM": 77,
@@ -329,7 +331,7 @@
           "PLPU": 93,
           "PLRL": 60,
           "PLSA": 41,
-          "PLSC": 75,
+          "PLSC": 76,
           "PLSM": 73,
           "PLTR": 42,
           "PLZC": 93,
@@ -401,11 +403,12 @@
           {
             "cap": 19,
             "name": "Hands",
-            "level": 8,
+            "level": 9,
             "maxCap": 20,
-            "overall": 75
+            "overall": 77
           }
-        ]
+        ],
+        "playerType": 60
       },
       {
         "playerId": "31281",
@@ -422,7 +425,7 @@
         "ratings": {
           "CODR": 84,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 53,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 86,
@@ -469,8 +472,8 @@
           "PRBK": 52,
           "PRBP": 42,
           "PRRD": 41,
-          "PRRM": 46,
-          "PRRS": 57,
+          "PRRM": 56,
+          "PRRS": 68,
           "PRSE": 3,
           "PSPD": 87,
           "PSTA": 84,
@@ -522,9 +525,9 @@
           {
             "cap": 11,
             "name": "Route Running",
-            "level": 1,
+            "level": 5,
             "maxCap": 20,
-            "overall": 58
+            "overall": 69
           },
           {
             "cap": 17,
@@ -533,7 +536,8 @@
             "maxCap": 20,
             "overall": 84
           }
-        ]
+        ],
+        "playerType": 5
       },
       {
         "playerId": "2161",
@@ -544,24 +548,24 @@
         "positionCode": 2,
         "position": "HB",
         "year": "SO",
-        "overall": 64,
+        "overall": 65,
         "speed": 69,
         "jersey": 41,
         "ratings": {
           "CODR": 70,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 64,
+          "POIN": 65,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 65,
+          "POVM": 66,
           "PACC": 72,
           "PAGI": 72,
-          "PAWR": 67,
-          "PBCV": 57,
+          "PAWR": 69,
+          "PBCV": 59,
           "PBSG": 55,
           "PBSK": 47,
           "PBTK": 69,
@@ -573,7 +577,7 @@
           "PKAC": 42,
           "PKPR": 32,
           "PKRT": 51,
-          "PLBK": 60,
+          "PLBK": 61,
           "PLCI": 68,
           "PLHT": 27,
           "PLIB": 54,
@@ -590,15 +594,15 @@
           "PLTR": 87,
           "PLZC": 55,
           "PPBF": 58,
-          "PPBK": 64,
+          "PPBK": 65,
           "PPBP": 54,
           "PPLA": 93,
           "PRBF": 53,
-          "PRBK": 61,
+          "PRBK": 63,
           "PRBP": 56,
           "PRRD": 31,
-          "PRRM": 45,
-          "PRRS": 59,
+          "PRRM": 46,
+          "PRRS": 61,
           "PRSE": 2,
           "PSPD": 69,
           "PSTA": 90,
@@ -622,9 +626,9 @@
           {
             "cap": 9,
             "name": "Blocking",
-            "level": 4,
+            "level": 5,
             "maxCap": 20,
-            "overall": 63
+            "overall": 65
           },
           {
             "cap": 18,
@@ -636,9 +640,9 @@
           {
             "cap": 12,
             "name": "IQ",
-            "level": 6,
+            "level": 7,
             "maxCap": 20,
-            "overall": 67
+            "overall": 69
           },
           {
             "cap": 16,
@@ -657,11 +661,12 @@
           {
             "cap": 8,
             "name": "Route Running",
-            "level": 2,
+            "level": 3,
             "maxCap": 20,
-            "overall": 59
+            "overall": 61
           }
-        ]
+        ],
+        "playerType": 13
       },
       {
         "playerId": "951",
@@ -672,23 +677,23 @@
         "positionCode": 17,
         "position": "S",
         "year": "SR",
-        "overall": 80,
+        "overall": 81,
         "speed": 90,
         "jersey": 2,
         "ratings": {
           "CODR": 85,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 80,
+          "POIN": 81,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 81,
+          "POVM": 83,
           "PACC": 92,
           "PAGI": 85,
-          "PAWR": 78,
+          "PAWR": 81,
           "PBCV": 60,
           "PBSG": 67,
           "PBSK": 47,
@@ -709,7 +714,7 @@
           "PLMC": 69,
           "PLPE": 67,
           "PLPM": 48,
-          "PLPR": 81,
+          "PLPR": 84,
           "PLPU": 87,
           "PLRL": 51,
           "PLSA": 64,
@@ -750,9 +755,9 @@
           {
             "cap": 18,
             "name": "IQ",
-            "level": 10,
+            "level": 12,
             "maxCap": 20,
-            "overall": 80
+            "overall": 83
           },
           {
             "cap": 16,
@@ -789,7 +794,8 @@
             "maxCap": 20,
             "overall": 69
           }
-        ]
+        ],
+        "playerType": 60
       },
       {
         "playerId": "21177",
@@ -806,7 +812,7 @@
         "ratings": {
           "CODR": 83,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 67,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 83,
@@ -816,8 +822,8 @@
           "POVM": 83,
           "PACC": 89,
           "PAGI": 86,
-          "PAWR": 83,
-          "PBCV": 77,
+          "PAWR": 85,
+          "PBCV": 79,
           "PBSG": 52,
           "PBSK": 40,
           "PBTK": 77,
@@ -839,7 +845,7 @@
           "PLPM": 42,
           "PLPR": 43,
           "PLPU": 56,
-          "PLRL": 86,
+          "PLRL": 87,
           "PLSA": 72,
           "PLSC": 89,
           "PLSM": 78,
@@ -853,8 +859,8 @@
           "PRBK": 62,
           "PRBP": 33,
           "PRRD": 79,
-          "PRRM": 84,
-          "PRRS": 83,
+          "PRRM": 85,
+          "PRRS": 84,
           "PRSE": 13,
           "PSPD": 89,
           "PSTA": 89,
@@ -892,9 +898,9 @@
           {
             "cap": 18,
             "name": "Route Running",
-            "level": 10,
+            "level": 11,
             "maxCap": 20,
-            "overall": 83
+            "overall": 84
           },
           {
             "cap": 14,
@@ -913,11 +919,12 @@
           {
             "cap": 19,
             "name": "IQ",
-            "level": 11,
+            "level": 12,
             "maxCap": 20,
-            "overall": 84
+            "overall": 86
           }
-        ]
+        ],
+        "playerType": 20
       },
       {
         "playerId": "18269",
@@ -934,7 +941,7 @@
         "ratings": {
           "CODR": 86,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 61,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 94,
@@ -1045,7 +1052,8 @@
             "maxCap": 20,
             "overall": 79
           }
-        ]
+        ],
+        "playerType": 50
       },
       {
         "playerId": "22845",
@@ -1062,7 +1070,7 @@
         "ratings": {
           "CODR": 87,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 80,
@@ -1077,8 +1085,8 @@
           "PBSG": 58,
           "PBSK": 26,
           "PBTK": 25,
-          "PCAR": 44,
-          "PCTH": 65,
+          "PCAR": 48,
+          "PCTH": 70,
           "PFMS": 44,
           "PINJ": 79,
           "PJMP": 91,
@@ -1086,7 +1094,7 @@
           "PKPR": 31,
           "PKRT": 52,
           "PLBK": 56,
-          "PLCI": 37,
+          "PLCI": 42,
           "PLHT": 55,
           "PLIB": 43,
           "PLJM": 69,
@@ -1097,7 +1105,7 @@
           "PLPU": 79,
           "PLRL": 47,
           "PLSA": 27,
-          "PLSC": 44,
+          "PLSC": 49,
           "PLSM": 64,
           "PLTR": 26,
           "PLZC": 84,
@@ -1155,9 +1163,9 @@
           {
             "cap": 3,
             "name": "Hands",
-            "level": 1,
+            "level": 3,
             "maxCap": 20,
-            "overall": 60
+            "overall": 65
           },
           {
             "cap": 15,
@@ -1173,7 +1181,8 @@
             "maxCap": 20,
             "overall": 72
           }
-        ]
+        ],
+        "playerType": 57
       },
       {
         "playerId": "24483",
@@ -1184,23 +1193,23 @@
         "positionCode": 18,
         "position": "S",
         "year": "SO",
-        "overall": 86,
+        "overall": 87,
         "speed": 90,
         "jersey": 14,
         "ratings": {
           "CODR": 87,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 55,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 86,
+          "POIN": 87,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 88,
+          "POVM": 89,
           "PACC": 90,
           "PAGI": 87,
-          "PAWR": 85,
+          "PAWR": 88,
           "PBCV": 70,
           "PBSG": 72,
           "PBSK": 35,
@@ -1221,7 +1230,7 @@
           "PLMC": 80,
           "PLPE": 80,
           "PLPM": 32,
-          "PLPR": 83,
+          "PLPR": 85,
           "PLPU": 88,
           "PLRL": 55,
           "PLSA": 41,
@@ -1262,9 +1271,9 @@
           {
             "cap": 15,
             "name": "IQ",
-            "level": 12,
+            "level": 14,
             "maxCap": 20,
-            "overall": 84
+            "overall": 87
           },
           {
             "cap": 16,
@@ -1301,7 +1310,8 @@
             "maxCap": 20,
             "overall": 78
           }
-        ]
+        ],
+        "playerType": 59
       },
       {
         "playerId": "20065",
@@ -1318,7 +1328,7 @@
         "ratings": {
           "CODR": 80,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 83,
@@ -1365,8 +1375,8 @@
           "PRBK": 52,
           "PRBP": 42,
           "PRRD": 42,
-          "PRRM": 54,
-          "PRRS": 60,
+          "PRRM": 56,
+          "PRRS": 64,
           "PRSE": 2,
           "PSPD": 88,
           "PSTA": 87,
@@ -1418,9 +1428,9 @@
           {
             "cap": 12,
             "name": "Route Running",
-            "level": 1,
+            "level": 3,
             "maxCap": 20,
-            "overall": 61
+            "overall": 65
           },
           {
             "cap": 19,
@@ -1429,7 +1439,8 @@
             "maxCap": 20,
             "overall": 81
           }
-        ]
+        ],
+        "playerType": 5
       },
       {
         "playerId": "5772",
@@ -1446,7 +1457,7 @@
         "ratings": {
           "CODR": 92,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 74,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 90,
@@ -1492,9 +1503,9 @@
           "PRBF": 46,
           "PRBK": 50,
           "PRBP": 48,
-          "PRRD": 55,
-          "PRRM": 58,
-          "PRRS": 69,
+          "PRRD": 60,
+          "PRRM": 62,
+          "PRRS": 75,
           "PRSE": 3,
           "PSPD": 93,
           "PSTA": 90,
@@ -1546,9 +1557,9 @@
           {
             "cap": 10,
             "name": "Route Running",
-            "level": 5,
+            "level": 8,
             "maxCap": 20,
-            "overall": 69
+            "overall": 75
           },
           {
             "cap": 13,
@@ -1557,7 +1568,8 @@
             "maxCap": 20,
             "overall": 85
           }
-        ]
+        ],
+        "playerType": 6
       },
       {
         "playerId": "24461",
@@ -1568,23 +1580,23 @@
         "positionCode": 9,
         "position": "OL",
         "year": "SO",
-        "overall": 83,
+        "overall": 84,
         "speed": 61,
         "jersey": 73,
         "ratings": {
-          "CODR": 50,
+          "CODR": 67,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 60,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 83,
+          "POIN": 84,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 83,
+          "POVM": 84,
           "PACC": 68,
-          "PAGI": 55,
-          "PAWR": 76,
+          "PAGI": 71,
+          "PAWR": 78,
           "PBCV": 41,
           "PBSG": 55,
           "PBSK": 13,
@@ -1597,7 +1609,7 @@
           "PKAC": 10,
           "PKPR": 11,
           "PKRT": 15,
-          "PLBK": 81,
+          "PLBK": 83,
           "PLCI": 25,
           "PLHT": 62,
           "PLIB": 93,
@@ -1667,16 +1679,16 @@
           {
             "cap": 17,
             "name": "IQ",
-            "level": 10,
+            "level": 11,
             "maxCap": 20,
-            "overall": 79
+            "overall": 81
           },
           {
             "cap": 14,
             "name": "Footwork",
-            "level": 1,
+            "level": 5,
             "maxCap": 20,
-            "overall": 52
+            "overall": 69
           },
           {
             "cap": 14,
@@ -1685,7 +1697,8 @@
             "maxCap": 20,
             "overall": 72
           }
-        ]
+        ],
+        "playerType": 32
       },
       {
         "playerId": "24460",
@@ -1696,23 +1709,23 @@
         "positionCode": 11,
         "position": "DL",
         "year": "FR",
-        "overall": 79,
+        "overall": 80,
         "speed": 84,
         "jersey": 29,
         "ratings": {
           "CODR": 70,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 79,
+          "POIN": 80,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 80,
+          "POVM": 81,
           "PACC": 88,
           "PAGI": 82,
-          "PAWR": 70,
+          "PAWR": 75,
           "PBCV": 60,
           "PBSG": 77,
           "PBSK": 27,
@@ -1733,7 +1746,7 @@
           "PLMC": 42,
           "PLPE": 46,
           "PLPM": 86,
-          "PLPR": 69,
+          "PLPR": 74,
           "PLPU": 85,
           "PLRL": 50,
           "PLSA": 64,
@@ -1809,11 +1822,12 @@
           {
             "cap": 16,
             "name": "IQ",
-            "level": 5,
+            "level": 8,
             "maxCap": 20,
-            "overall": 70
+            "overall": 75
           }
-        ]
+        ],
+        "playerType": 40
       },
       {
         "playerId": "24484",
@@ -1830,7 +1844,7 @@
         "ratings": {
           "CODR": 55,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 60,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 86,
@@ -1839,7 +1853,7 @@
           "POSZ": 0,
           "POVM": 86,
           "PACC": 76,
-          "PAGI": 62,
+          "PAGI": 63,
           "PAWR": 82,
           "PBCV": 34,
           "PBSG": 34,
@@ -1881,7 +1895,7 @@
           "PRRS": 30,
           "PRSE": 5,
           "PSPD": 64,
-          "PSTA": 85,
+          "PSTA": 86,
           "PSTR": 90,
           "PTAD": 30,
           "PTAK": 28,
@@ -1930,9 +1944,9 @@
           {
             "cap": 15,
             "name": "Footwork",
-            "level": 4,
+            "level": 5,
             "maxCap": 20,
-            "overall": 67
+            "overall": 69
           },
           {
             "cap": 8,
@@ -1941,7 +1955,8 @@
             "maxCap": 20,
             "overall": 77
           }
-        ]
+        ],
+        "playerType": 38
       },
       {
         "playerId": "7027",
@@ -1956,9 +1971,9 @@
         "speed": 68,
         "jersey": 71,
         "ratings": {
-          "CODR": 60,
+          "CODR": 63,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 60,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 93,
@@ -1967,7 +1982,7 @@
           "POSZ": 0,
           "POVM": 93,
           "PACC": 79,
-          "PAGI": 71,
+          "PAGI": 74,
           "PAWR": 93,
           "PBCV": 42,
           "PBSG": 52,
@@ -2058,9 +2073,9 @@
           {
             "cap": 17,
             "name": "Footwork",
-            "level": 3,
+            "level": 5,
             "maxCap": 20,
-            "overall": 66
+            "overall": 69
           },
           {
             "cap": 16,
@@ -2069,7 +2084,8 @@
             "maxCap": 20,
             "overall": 82
           }
-        ]
+        ],
+        "playerType": 32
       },
       {
         "playerId": "24459",
@@ -2084,9 +2100,9 @@
         "speed": 73,
         "jersey": 90,
         "ratings": {
-          "CODR": 67,
+          "CODR": 69,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 67,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 88,
@@ -2116,7 +2132,7 @@
           "PLJM": 48,
           "PLMC": 27,
           "PLPE": 24,
-          "PLPM": 91,
+          "PLPM": 92,
           "PLPR": 78,
           "PLPU": 89,
           "PLRL": 41,
@@ -2158,9 +2174,9 @@
           {
             "cap": 14,
             "name": "Pass Rushing",
-            "level": 10,
+            "level": 11,
             "maxCap": 20,
-            "overall": 79
+            "overall": 81
           },
           {
             "cap": 16,
@@ -2197,7 +2213,8 @@
             "maxCap": 20,
             "overall": 94
           }
-        ]
+        ],
+        "playerType": 44
       },
       {
         "playerId": "8059",
@@ -2214,7 +2231,7 @@
         "ratings": {
           "CODR": 56,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 53,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 85,
@@ -2224,7 +2241,7 @@
           "POVM": 87,
           "PACC": 83,
           "PAGI": 71,
-          "PAWR": 80,
+          "PAWR": 82,
           "PBCV": 46,
           "PBSG": 90,
           "PBSK": 48,
@@ -2245,7 +2262,7 @@
           "PLMC": 28,
           "PLPE": 28,
           "PLPM": 86,
-          "PLPR": 78,
+          "PLPR": 79,
           "PLPU": 81,
           "PLRL": 41,
           "PLSA": 48,
@@ -2314,9 +2331,9 @@
           {
             "cap": 14,
             "name": "IQ",
-            "level": 10,
+            "level": 11,
             "maxCap": 20,
-            "overall": 79
+            "overall": 81
           },
           {
             "cap": 17,
@@ -2325,7 +2342,8 @@
             "maxCap": 20,
             "overall": 91
           }
-        ]
+        ],
+        "playerType": 44
       },
       {
         "playerId": "8087",
@@ -2342,17 +2360,17 @@
         "ratings": {
           "CODR": 72,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 59,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 86,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 87,
+          "POVM": 88,
           "PACC": 87,
           "PAGI": 78,
-          "PAWR": 86,
+          "PAWR": 88,
           "PBCV": 38,
           "PBSG": 86,
           "PBSK": 24,
@@ -2373,7 +2391,7 @@
           "PLMC": 51,
           "PLPE": 54,
           "PLPM": 89,
-          "PLPR": 87,
+          "PLPR": 89,
           "PLPU": 92,
           "PLRL": 45,
           "PLSA": 53,
@@ -2442,9 +2460,9 @@
           {
             "cap": 18,
             "name": "IQ",
-            "level": 14,
+            "level": 15,
             "maxCap": 20,
-            "overall": 87
+            "overall": 89
           },
           {
             "cap": 19,
@@ -2453,7 +2471,8 @@
             "maxCap": 20,
             "overall": 92
           }
-        ]
+        ],
+        "playerType": 41
       },
       {
         "playerId": "34013",
@@ -2468,9 +2487,9 @@
         "speed": 59,
         "jersey": 76,
         "ratings": {
-          "CODR": 59,
+          "CODR": 63,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 74,
@@ -2479,8 +2498,8 @@
           "POSZ": 0,
           "POVM": 74,
           "PACC": 69,
-          "PAGI": 61,
-          "PAWR": 71,
+          "PAGI": 66,
+          "PAWR": 72,
           "PBCV": 39,
           "PBSG": 51,
           "PBSK": 32,
@@ -2493,7 +2512,7 @@
           "PKAC": 44,
           "PKPR": 30,
           "PKRT": 31,
-          "PLBK": 83,
+          "PLBK": 85,
           "PLCI": 26,
           "PLHT": 53,
           "PLIB": 84,
@@ -2563,16 +2582,16 @@
           {
             "cap": 16,
             "name": "IQ",
-            "level": 9,
+            "level": 10,
             "maxCap": 20,
-            "overall": 77
+            "overall": 79
           },
           {
             "cap": 15,
             "name": "Footwork",
-            "level": 1,
+            "level": 3,
             "maxCap": 20,
-            "overall": 60
+            "overall": 65
           },
           {
             "cap": 12,
@@ -2581,7 +2600,8 @@
             "maxCap": 20,
             "overall": 74
           }
-        ]
+        ],
+        "playerType": 37
       },
       {
         "playerId": "3962",
@@ -2598,7 +2618,7 @@
         "ratings": {
           "CODR": 55,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 83,
@@ -2608,7 +2628,7 @@
           "POVM": 84,
           "PACC": 79,
           "PAGI": 65,
-          "PAWR": 82,
+          "PAWR": 83,
           "PBCV": 29,
           "PBSG": 80,
           "PBSK": 46,
@@ -2629,7 +2649,7 @@
           "PLMC": 24,
           "PLPE": 21,
           "PLPM": 84,
-          "PLPR": 81,
+          "PLPR": 82,
           "PLPU": 85,
           "PLRL": 39,
           "PLSA": 41,
@@ -2698,9 +2718,9 @@
           {
             "cap": 15,
             "name": "IQ",
-            "level": 11,
+            "level": 12,
             "maxCap": 20,
-            "overall": 82
+            "overall": 83
           },
           {
             "cap": 19,
@@ -2709,7 +2729,8 @@
             "maxCap": 20,
             "overall": 93
           }
-        ]
+        ],
+        "playerType": 44
       },
       {
         "playerId": "10626",
@@ -2726,7 +2747,7 @@
         "ratings": {
           "CODR": 87,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 65,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 83,
@@ -2736,13 +2757,13 @@
           "POVM": 83,
           "PACC": 93,
           "PAGI": 89,
-          "PAWR": 87,
-          "PBCV": 80,
+          "PAWR": 90,
+          "PBCV": 84,
           "PBSG": 50,
           "PBSK": 35,
           "PBTK": 76,
-          "PCAR": 63,
-          "PCTH": 84,
+          "PCAR": 64,
+          "PCTH": 85,
           "PFMS": 40,
           "PINJ": 90,
           "PJMP": 92,
@@ -2766,7 +2787,7 @@
           "PLTR": 54,
           "PLZC": 26,
           "PPBF": 21,
-          "PPBK": 30,
+          "PPBK": 33,
           "PPBP": 30,
           "PPLA": 45,
           "PRBF": 37,
@@ -2805,9 +2826,9 @@
           {
             "cap": 17,
             "name": "Hands",
-            "level": 4,
+            "level": 5,
             "maxCap": 20,
-            "overall": 68
+            "overall": 69
           },
           {
             "cap": 17,
@@ -2833,11 +2854,12 @@
           {
             "cap": 13,
             "name": "IQ",
-            "level": 10,
+            "level": 12,
             "maxCap": 20,
-            "overall": 82
+            "overall": 86
           }
-        ]
+        ],
+        "playerType": 17
       },
       {
         "playerId": "24463",
@@ -2848,23 +2870,23 @@
         "positionCode": 13,
         "position": "LB",
         "year": "SO",
-        "overall": 74,
+        "overall": 76,
         "speed": 83,
         "jersey": 11,
         "ratings": {
           "CODR": 73,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 74,
+          "POIN": 76,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 77,
+          "POVM": 79,
           "PACC": 90,
           "PAGI": 79,
-          "PAWR": 72,
+          "PAWR": 78,
           "PBCV": 39,
           "PBSG": 79,
           "PBSK": 36,
@@ -2885,7 +2907,7 @@
           "PLMC": 55,
           "PLPE": 45,
           "PLPM": 81,
-          "PLPR": 75,
+          "PLPR": 83,
           "PLPU": 85,
           "PLRL": 45,
           "PLSA": 44,
@@ -2947,9 +2969,9 @@
           {
             "cap": 14,
             "name": "IQ",
-            "level": 7,
+            "level": 11,
             "maxCap": 20,
-            "overall": 73
+            "overall": 81
           },
           {
             "cap": 18,
@@ -2965,7 +2987,8 @@
             "maxCap": 20,
             "overall": 76
           }
-        ]
+        ],
+        "playerType": 50
       },
       {
         "playerId": "33085",
@@ -2982,7 +3005,7 @@
         "ratings": {
           "CODR": 58,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 77,
@@ -2992,7 +3015,7 @@
           "POVM": 77,
           "PACC": 73,
           "PAGI": 67,
-          "PAWR": 78,
+          "PAWR": 79,
           "PBCV": 43,
           "PBSG": 58,
           "PBSK": 41,
@@ -3005,7 +3028,7 @@
           "PKAC": 12,
           "PKPR": 11,
           "PKRT": 11,
-          "PLBK": 85,
+          "PLBK": 86,
           "PLCI": 26,
           "PLHT": 62,
           "PLIB": 85,
@@ -3075,9 +3098,9 @@
           {
             "cap": 13,
             "name": "IQ",
-            "level": 11,
+            "level": 12,
             "maxCap": 20,
-            "overall": 82
+            "overall": 83
           },
           {
             "cap": 8,
@@ -3093,7 +3116,8 @@
             "maxCap": 20,
             "overall": 75
           }
-        ]
+        ],
+        "playerType": 34
       },
       {
         "playerId": "30767",
@@ -3110,17 +3134,17 @@
         "ratings": {
           "CODR": 77,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 59,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 83,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 83,
+          "POVM": 84,
           "PACC": 90,
           "PAGI": 85,
-          "PAWR": 85,
+          "PAWR": 86,
           "PBCV": 44,
           "PBSG": 72,
           "PBSK": 42,
@@ -3140,8 +3164,8 @@
           "PLJM": 31,
           "PLMC": 62,
           "PLPE": 49,
-          "PLPM": 72,
-          "PLPR": 85,
+          "PLPM": 73,
+          "PLPR": 87,
           "PLPU": 87,
           "PLRL": 39,
           "PLSA": 39,
@@ -3182,9 +3206,9 @@
           {
             "cap": 16,
             "name": "Power Moves",
-            "level": 6,
+            "level": 7,
             "maxCap": 20,
-            "overall": 72
+            "overall": 73
           },
           {
             "cap": 17,
@@ -3217,11 +3241,12 @@
           {
             "cap": 17,
             "name": "IQ",
-            "level": 13,
+            "level": 14,
             "maxCap": 20,
-            "overall": 85
+            "overall": 87
           }
-        ]
+        ],
+        "playerType": 39
       },
       {
         "playerId": "23081",
@@ -3232,23 +3257,23 @@
         "positionCode": 10,
         "position": "DL",
         "year": "SO",
-        "overall": 80,
+        "overall": 81,
         "speed": 75,
         "jersey": 99,
         "ratings": {
           "CODR": 63,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 80,
+          "POIN": 81,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
           "POVM": 82,
           "PACC": 85,
           "PAGI": 75,
-          "PAWR": 78,
+          "PAWR": 81,
           "PBCV": 38,
           "PBSG": 84,
           "PBSK": 40,
@@ -3269,7 +3294,7 @@
           "PLMC": 31,
           "PLPE": 34,
           "PLPM": 83,
-          "PLPR": 80,
+          "PLPR": 84,
           "PLPU": 79,
           "PLRL": 44,
           "PLSA": 42,
@@ -3338,9 +3363,9 @@
           {
             "cap": 20,
             "name": "IQ",
-            "level": 10,
+            "level": 12,
             "maxCap": 20,
-            "overall": 79
+            "overall": 83
           },
           {
             "cap": 18,
@@ -3349,7 +3374,8 @@
             "maxCap": 20,
             "overall": 85
           }
-        ]
+        ],
+        "playerType": 41
       },
       {
         "playerId": "18270",
@@ -3366,7 +3392,7 @@
         "ratings": {
           "CODR": 89,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 61,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 84,
@@ -3381,8 +3407,8 @@
           "PBSG": 61,
           "PBSK": 38,
           "PBTK": 39,
-          "PCAR": 52,
-          "PCTH": 72,
+          "PCAR": 58,
+          "PCTH": 78,
           "PFMS": 48,
           "PINJ": 84,
           "PJMP": 91,
@@ -3390,7 +3416,7 @@
           "PKPR": 41,
           "PKRT": 57,
           "PLBK": 56,
-          "PLCI": 45,
+          "PLCI": 51,
           "PLHT": 67,
           "PLIB": 51,
           "PLJM": 62,
@@ -3401,7 +3427,7 @@
           "PLPU": 80,
           "PLRL": 49,
           "PLSA": 48,
-          "PLSC": 44,
+          "PLSC": 51,
           "PLSM": 62,
           "PLTR": 39,
           "PLZC": 84,
@@ -3459,9 +3485,9 @@
           {
             "cap": 15,
             "name": "Hands",
-            "level": 3,
+            "level": 7,
             "maxCap": 20,
-            "overall": 66
+            "overall": 73
           },
           {
             "cap": 14,
@@ -3477,7 +3503,8 @@
             "maxCap": 20,
             "overall": 73
           }
-        ]
+        ],
+        "playerType": 54
       },
       {
         "playerId": "24474",
@@ -3488,30 +3515,30 @@
         "positionCode": 14,
         "position": "LB",
         "year": "FR",
-        "overall": 71,
+        "overall": 72,
         "speed": 84,
         "jersey": 13,
         "ratings": {
           "CODR": 75,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 71,
+          "POIN": 72,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 74,
+          "POVM": 75,
           "PACC": 87,
           "PAGI": 80,
-          "PAWR": 72,
+          "PAWR": 75,
           "PBCV": 60,
           "PBSG": 69,
           "PBSK": 45,
           "PBTK": 55,
           "PCAR": 65,
           "PCTH": 65,
-          "PFMS": 64,
+          "PFMS": 71,
           "PINJ": 93,
           "PJMP": 84,
           "PKAC": 25,
@@ -3524,8 +3551,8 @@
           "PLJM": 62,
           "PLMC": 68,
           "PLPE": 57,
-          "PLPM": 60,
-          "PLPR": 73,
+          "PLPM": 66,
+          "PLPR": 76,
           "PLPU": 85,
           "PLRL": 47,
           "PLSA": 50,
@@ -3566,9 +3593,9 @@
           {
             "cap": 14,
             "name": "IQ",
-            "level": 6,
+            "level": 8,
             "maxCap": 20,
-            "overall": 73
+            "overall": 76
           },
           {
             "cap": 15,
@@ -3601,11 +3628,12 @@
           {
             "cap": 16,
             "name": "Pass Rush",
-            "level": 2,
+            "level": 5,
             "maxCap": 20,
-            "overall": 62
+            "overall": 69
           }
-        ]
+        ],
+        "playerType": 53
       },
       {
         "playerId": "10739",
@@ -3622,7 +3650,7 @@
         "ratings": {
           "CODR": 78,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 53,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 85,
@@ -3662,7 +3690,7 @@
           "PLTR": 77,
           "PLZC": 46,
           "PPBF": 55,
-          "PPBK": 58,
+          "PPBK": 59,
           "PPBP": 47,
           "PPLA": 42,
           "PRBF": 65,
@@ -3708,9 +3736,9 @@
           {
             "cap": 17,
             "name": "Blocking",
-            "level": 4,
+            "level": 5,
             "maxCap": 20,
-            "overall": 64
+            "overall": 65
           },
           {
             "cap": 19,
@@ -3733,7 +3761,8 @@
             "maxCap": 20,
             "overall": 88
           }
-        ]
+        ],
+        "playerType": 23
       },
       {
         "playerId": "18263",
@@ -3750,7 +3779,7 @@
         "ratings": {
           "CODR": 50,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 53,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 84,
@@ -3760,7 +3789,7 @@
           "POVM": 85,
           "PACC": 76,
           "PAGI": 67,
-          "PAWR": 81,
+          "PAWR": 82,
           "PBCV": 29,
           "PBSG": 83,
           "PBSK": 47,
@@ -3781,7 +3810,7 @@
           "PLMC": 38,
           "PLPE": 33,
           "PLPM": 88,
-          "PLPR": 82,
+          "PLPR": 83,
           "PLPU": 80,
           "PLRL": 40,
           "PLSA": 41,
@@ -3850,9 +3879,9 @@
           {
             "cap": 16,
             "name": "IQ",
-            "level": 11,
+            "level": 12,
             "maxCap": 20,
-            "overall": 82
+            "overall": 83
           },
           {
             "cap": 17,
@@ -3861,7 +3890,8 @@
             "maxCap": 20,
             "overall": 92
           }
-        ]
+        ],
+        "playerType": 44
       },
       {
         "playerId": "33087",
@@ -3878,17 +3908,17 @@
         "ratings": {
           "CODR": 55,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 76,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 76,
+          "POVM": 77,
           "PACC": 59,
           "PAGI": 55,
-          "PAWR": 68,
+          "PAWR": 69,
           "PBCV": 25,
           "PBSG": 33,
           "PBSK": 32,
@@ -3957,9 +3987,9 @@
           {
             "cap": 10,
             "name": "IQ",
-            "level": 4,
+            "level": 5,
             "maxCap": 20,
-            "overall": 68
+            "overall": 69
           },
           {
             "cap": 14,
@@ -3989,7 +4019,8 @@
             "maxCap": 20,
             "overall": 28
           }
-        ]
+        ],
+        "playerType": 62
       },
       {
         "playerId": "24469",
@@ -4000,28 +4031,28 @@
         "positionCode": 0,
         "position": "QB",
         "year": "FR",
-        "overall": 70,
+        "overall": 72,
         "speed": 80,
         "jersey": 15,
         "ratings": {
           "CODR": 79,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 70,
+          "POIN": 72,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 70,
+          "POVM": 72,
           "PACC": 84,
           "PAGI": 82,
-          "PAWR": 68,
-          "PBCV": 78,
+          "PAWR": 73,
+          "PBCV": 82,
           "PBSG": 46,
           "PBSK": 73,
           "PBTK": 71,
-          "PCAR": 77,
+          "PCAR": 83,
           "PCTH": 43,
           "PFMS": 44,
           "PINJ": 91,
@@ -4048,7 +4079,7 @@
           "PPBF": 39,
           "PPBK": 51,
           "PPBP": 40,
-          "PPLA": 68,
+          "PPLA": 74,
           "PRBF": 38,
           "PRBK": 48,
           "PRBP": 39,
@@ -4092,9 +4123,9 @@
           {
             "cap": 16,
             "name": "IQ",
-            "level": 7,
+            "level": 10,
             "maxCap": 20,
-            "overall": 73
+            "overall": 79
           },
           {
             "cap": 18,
@@ -4117,7 +4148,8 @@
             "maxCap": 20,
             "overall": 88
           }
-        ]
+        ],
+        "playerType": 3
       },
       {
         "playerId": "31282",
@@ -4128,23 +4160,23 @@
         "positionCode": 12,
         "position": "DL",
         "year": "SO",
-        "overall": 82,
+        "overall": 83,
         "speed": 64,
         "jersey": 95,
         "ratings": {
           "CODR": 48,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 82,
+          "POIN": 83,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
           "POVM": 84,
           "PACC": 71,
           "PAGI": 57,
-          "PAWR": 76,
+          "PAWR": 81,
           "PBCV": 28,
           "PBSG": 89,
           "PBSK": 38,
@@ -4165,7 +4197,7 @@
           "PLMC": 23,
           "PLPE": 27,
           "PLPM": 82,
-          "PLPR": 75,
+          "PLPR": 80,
           "PLPU": 76,
           "PLRL": 39,
           "PLSA": 34,
@@ -4234,9 +4266,9 @@
           {
             "cap": 14,
             "name": "IQ",
-            "level": 8,
+            "level": 11,
             "maxCap": 20,
-            "overall": 76
+            "overall": 81
           },
           {
             "cap": 16,
@@ -4245,7 +4277,8 @@
             "maxCap": 20,
             "overall": 91
           }
-        ]
+        ],
+        "playerType": 44
       },
       {
         "playerId": "18266",
@@ -4262,7 +4295,7 @@
         "ratings": {
           "CODR": 92,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 53,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 88,
@@ -4310,7 +4343,7 @@
           "PRBP": 32,
           "PRRD": 62,
           "PRRM": 61,
-          "PRRS": 72,
+          "PRRS": 73,
           "PRSE": 3,
           "PSPD": 96,
           "PSTA": 87,
@@ -4362,9 +4395,9 @@
           {
             "cap": 10,
             "name": "Route Running",
-            "level": 6,
+            "level": 7,
             "maxCap": 20,
-            "overall": 72
+            "overall": 73
           },
           {
             "cap": 10,
@@ -4373,7 +4406,8 @@
             "maxCap": 20,
             "overall": 82
           }
-        ]
+        ],
+        "playerType": 6
       },
       {
         "playerId": "18262",
@@ -4384,28 +4418,28 @@
         "positionCode": 0,
         "position": "QB",
         "year": "SO",
-        "overall": 77,
+        "overall": 78,
         "speed": 78,
         "jersey": 12,
         "ratings": {
           "CODR": 78,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 77,
+          "POIN": 78,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 77,
+          "POVM": 78,
           "PACC": 82,
           "PAGI": 79,
-          "PAWR": 79,
+          "PAWR": 82,
           "PBCV": 63,
           "PBSG": 46,
           "PBSK": 72,
           "PBTK": 66,
-          "PCAR": 64,
+          "PCAR": 67,
           "PCTH": 43,
           "PFMS": 44,
           "PINJ": 84,
@@ -4432,7 +4466,7 @@
           "PPBF": 39,
           "PPBK": 51,
           "PPBP": 40,
-          "PPLA": 74,
+          "PPLA": 77,
           "PRBF": 38,
           "PRBK": 48,
           "PRBP": 39,
@@ -4476,9 +4510,9 @@
           {
             "cap": 16,
             "name": "IQ",
-            "level": 10,
+            "level": 12,
             "maxCap": 20,
-            "overall": 80
+            "overall": 83
           },
           {
             "cap": 18,
@@ -4501,7 +4535,8 @@
             "maxCap": 20,
             "overall": 86
           }
-        ]
+        ],
+        "playerType": 0
       },
       {
         "playerId": "2328",
@@ -4518,7 +4553,7 @@
         "ratings": {
           "CODR": 81,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 79,
@@ -4558,11 +4593,11 @@
           "PLTR": 69,
           "PLZC": 49,
           "PPBF": 52,
-          "PPBK": 56,
+          "PPBK": 60,
           "PPBP": 57,
           "PPLA": 39,
           "PRBF": 61,
-          "PRBK": 63,
+          "PRBK": 69,
           "PRBP": 63,
           "PRRD": 71,
           "PRRM": 72,
@@ -4604,9 +4639,9 @@
           {
             "cap": 17,
             "name": "Blocking",
-            "level": 2,
+            "level": 5,
             "maxCap": 20,
-            "overall": 60
+            "overall": 65
           },
           {
             "cap": 18,
@@ -4629,7 +4664,8 @@
             "maxCap": 20,
             "overall": 89
           }
-        ]
+        ],
+        "playerType": 23
       },
       {
         "playerId": "4842",
@@ -4646,7 +4682,7 @@
         "ratings": {
           "CODR": 85,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 84,
@@ -4661,8 +4697,8 @@
           "PBSG": 62,
           "PBSK": 27,
           "PBTK": 64,
-          "PCAR": 59,
-          "PCTH": 80,
+          "PCAR": 62,
+          "PCTH": 83,
           "PFMS": 42,
           "PINJ": 84,
           "PJMP": 89,
@@ -4670,7 +4706,7 @@
           "PKPR": 25,
           "PKRT": 65,
           "PLBK": 55,
-          "PLCI": 72,
+          "PLCI": 74,
           "PLHT": 76,
           "PLIB": 57,
           "PLJM": 69,
@@ -4681,7 +4717,7 @@
           "PLPU": 83,
           "PLRL": 48,
           "PLSA": 30,
-          "PLSC": 76,
+          "PLSC": 79,
           "PLSM": 65,
           "PLTR": 32,
           "PLZC": 84,
@@ -4753,11 +4789,12 @@
           {
             "cap": 9,
             "name": "Hands",
-            "level": 6,
+            "level": 8,
             "maxCap": 20,
-            "overall": 72
+            "overall": 75
           }
-        ]
+        ],
+        "playerType": 58
       },
       {
         "playerId": "21742",
@@ -4774,7 +4811,7 @@
         "ratings": {
           "CODR": 96,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 62,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 91,
@@ -4789,8 +4826,8 @@
           "PBSG": 53,
           "PBSK": 42,
           "PBTK": 71,
-          "PCAR": 58,
-          "PCTH": 80,
+          "PCAR": 61,
+          "PCTH": 84,
           "PFMS": 47,
           "PINJ": 92,
           "PJMP": 93,
@@ -4798,7 +4835,7 @@
           "PKPR": 46,
           "PKRT": 68,
           "PLBK": 56,
-          "PLCI": 64,
+          "PLCI": 67,
           "PLHT": 72,
           "PLIB": 51,
           "PLJM": 87,
@@ -4809,7 +4846,7 @@
           "PLPU": 79,
           "PLRL": 50,
           "PLSA": 50,
-          "PLSC": 82,
+          "PLSC": 85,
           "PLSM": 82,
           "PLTR": 38,
           "PLZC": 89,
@@ -4867,9 +4904,9 @@
           {
             "cap": 16,
             "name": "Hands",
-            "level": 10,
+            "level": 12,
             "maxCap": 20,
-            "overall": 79
+            "overall": 83
           },
           {
             "cap": 19,
@@ -4885,7 +4922,8 @@
             "maxCap": 20,
             "overall": 74
           }
-        ]
+        ],
+        "playerType": 54
       },
       {
         "playerId": "24472",
@@ -4902,7 +4940,7 @@
         "ratings": {
           "CODR": 89,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 79,
@@ -4912,8 +4950,8 @@
           "POVM": 79,
           "PACC": 94,
           "PAGI": 92,
-          "PAWR": 67,
-          "PBCV": 81,
+          "PAWR": 72,
+          "PBCV": 87,
           "PBSG": 40,
           "PBSK": 47,
           "PBTK": 77,
@@ -4942,7 +4980,7 @@
           "PLTR": 55,
           "PLZC": 50,
           "PPBF": 21,
-          "PPBK": 35,
+          "PPBK": 40,
           "PPBP": 32,
           "PPLA": 24,
           "PRBF": 39,
@@ -5009,11 +5047,12 @@
           {
             "cap": 9,
             "name": "IQ",
-            "level": 6,
+            "level": 9,
             "maxCap": 20,
-            "overall": 73
+            "overall": 79
           }
-        ]
+        ],
+        "playerType": 17
       },
       {
         "playerId": "8842",
@@ -5024,23 +5063,23 @@
         "positionCode": 12,
         "position": "DL",
         "year": "SO",
-        "overall": 75,
+        "overall": 77,
         "speed": 65,
         "jersey": 93,
         "ratings": {
           "CODR": 53,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 75,
+          "POIN": 77,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 76,
+          "POVM": 78,
           "PACC": 80,
           "PAGI": 65,
-          "PAWR": 68,
+          "PAWR": 74,
           "PBCV": 31,
           "PBSG": 78,
           "PBSK": 35,
@@ -5061,7 +5100,7 @@
           "PLMC": 39,
           "PLPE": 37,
           "PLPM": 71,
-          "PLPR": 81,
+          "PLPR": 87,
           "PLPU": 88,
           "PLRL": 39,
           "PLSA": 31,
@@ -5137,11 +5176,12 @@
           {
             "cap": 15,
             "name": "IQ",
-            "level": 8,
+            "level": 11,
             "maxCap": 20,
-            "overall": 75
+            "overall": 81
           }
-        ]
+        ],
+        "playerType": 43
       },
       {
         "playerId": "24464",
@@ -5158,7 +5198,7 @@
         "ratings": {
           "CODR": 90,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 71,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 87,
@@ -5168,8 +5208,8 @@
           "POVM": 87,
           "PACC": 94,
           "PAGI": 93,
-          "PAWR": 80,
-          "PBCV": 85,
+          "PAWR": 84,
+          "PBCV": 89,
           "PBSG": 38,
           "PBSK": 35,
           "PBTK": 81,
@@ -5198,7 +5238,7 @@
           "PLTR": 41,
           "PLZC": 54,
           "PPBF": 20,
-          "PPBK": 33,
+          "PPBK": 37,
           "PPBP": 29,
           "PPLA": 32,
           "PRBF": 33,
@@ -5265,11 +5305,12 @@
           {
             "cap": 19,
             "name": "IQ",
-            "level": 10,
+            "level": 12,
             "maxCap": 20,
-            "overall": 82
+            "overall": 86
           }
-        ]
+        ],
+        "playerType": 17
       },
       {
         "playerId": "14602",
@@ -5280,23 +5321,23 @@
         "positionCode": 7,
         "position": "OL",
         "year": "SO",
-        "overall": 75,
+        "overall": 76,
         "speed": 59,
         "jersey": 51,
         "ratings": {
           "CODR": 54,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 75,
+          "POIN": 76,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 75,
+          "POVM": 76,
           "PACC": 77,
           "PAGI": 74,
-          "PAWR": 77,
+          "PAWR": 80,
           "PBCV": 30,
           "PBSG": 39,
           "PBSK": 41,
@@ -5309,7 +5350,7 @@
           "PKAC": 27,
           "PKPR": 26,
           "PKRT": 32,
-          "PLBK": 80,
+          "PLBK": 81,
           "PLCI": 35,
           "PLHT": 34,
           "PLIB": 86,
@@ -5358,9 +5399,9 @@
           {
             "cap": 12,
             "name": "IQ",
-            "level": 9,
+            "level": 11,
             "maxCap": 20,
-            "overall": 78
+            "overall": 81
           },
           {
             "cap": 9,
@@ -5397,7 +5438,8 @@
             "maxCap": 20,
             "overall": 79
           }
-        ]
+        ],
+        "playerType": 27
       },
       {
         "playerId": "24462",
@@ -5408,23 +5450,23 @@
         "positionCode": 15,
         "position": "LB",
         "year": "SO",
-        "overall": 78,
+        "overall": 81,
         "speed": 88,
         "jersey": 10,
         "ratings": {
           "CODR": 82,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 57,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 78,
+          "POIN": 81,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 81,
+          "POVM": 84,
           "PACC": 93,
           "PAGI": 85,
-          "PAWR": 78,
+          "PAWR": 86,
           "PBCV": 79,
           "PBSG": 80,
           "PBSK": 49,
@@ -5445,7 +5487,7 @@
           "PLMC": 72,
           "PLPE": 64,
           "PLPM": 72,
-          "PLPR": 79,
+          "PLPR": 87,
           "PLPU": 88,
           "PLRL": 57,
           "PLSA": 75,
@@ -5507,9 +5549,9 @@
           {
             "cap": 16,
             "name": "IQ",
-            "level": 10,
+            "level": 14,
             "maxCap": 20,
-            "overall": 79
+            "overall": 87
           },
           {
             "cap": 17,
@@ -5525,7 +5567,8 @@
             "maxCap": 20,
             "overall": 77
           }
-        ]
+        ],
+        "playerType": 50
       },
       {
         "playerId": "18267",
@@ -5536,24 +5579,24 @@
         "positionCode": 3,
         "position": "WR",
         "year": "SO",
-        "overall": 81,
+        "overall": 83,
         "speed": 93,
         "jersey": 0,
         "ratings": {
           "CODR": 92,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 81,
+          "POIN": 83,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 81,
+          "POVM": 83,
           "PACC": 94,
           "PAGI": 93,
-          "PAWR": 77,
-          "PBCV": 82,
+          "PAWR": 82,
+          "PBCV": 87,
           "PBSG": 41,
           "PBSK": 25,
           "PBTK": 79,
@@ -5582,7 +5625,7 @@
           "PLTR": 40,
           "PLZC": 45,
           "PPBF": 22,
-          "PPBK": 33,
+          "PPBK": 37,
           "PPBP": 32,
           "PPLA": 38,
           "PRBF": 31,
@@ -5649,11 +5692,12 @@
           {
             "cap": 19,
             "name": "IQ",
-            "level": 9,
+            "level": 11,
             "maxCap": 20,
-            "overall": 79
+            "overall": 84
           }
-        ]
+        ],
+        "playerType": 19
       },
       {
         "playerId": "24468",
@@ -5664,24 +5708,24 @@
         "positionCode": 3,
         "position": "WR",
         "year": "SO",
-        "overall": 78,
+        "overall": 79,
         "speed": 89,
         "jersey": 4,
         "ratings": {
           "CODR": 86,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 78,
+          "POIN": 79,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 78,
+          "POVM": 79,
           "PACC": 89,
           "PAGI": 88,
-          "PAWR": 72,
-          "PBCV": 77,
+          "PAWR": 73,
+          "PBCV": 78,
           "PBSG": 44,
           "PBSK": 44,
           "PBTK": 75,
@@ -5703,7 +5747,7 @@
           "PLPM": 35,
           "PLPR": 45,
           "PLPU": 51,
-          "PLRL": 83,
+          "PLRL": 85,
           "PLSA": 71,
           "PLSC": 86,
           "PLSM": 79,
@@ -5716,9 +5760,9 @@
           "PRBF": 51,
           "PRBK": 65,
           "PRBP": 49,
-          "PRRD": 69,
-          "PRRM": 76,
-          "PRRS": 77,
+          "PRRD": 72,
+          "PRRM": 78,
+          "PRRS": 80,
           "PRSE": 13,
           "PSPD": 89,
           "PSTA": 85,
@@ -5756,9 +5800,9 @@
           {
             "cap": 9,
             "name": "Route Running",
-            "level": 8,
+            "level": 9,
             "maxCap": 20,
-            "overall": 76
+            "overall": 79
           },
           {
             "cap": 15,
@@ -5777,11 +5821,12 @@
           {
             "cap": 8,
             "name": "IQ",
-            "level": 7,
+            "level": 8,
             "maxCap": 20,
-            "overall": 75
+            "overall": 76
           }
-        ]
+        ],
+        "playerType": 20
       },
       {
         "playerId": "4505",
@@ -5798,17 +5843,17 @@
         "ratings": {
           "CODR": 76,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 80,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 80,
+          "POVM": 81,
           "PACC": 87,
           "PAGI": 81,
-          "PAWR": 82,
+          "PAWR": 85,
           "PBCV": 36,
           "PBSG": 79,
           "PBSK": 28,
@@ -5829,7 +5874,7 @@
           "PLMC": 49,
           "PLPE": 44,
           "PLPM": 75,
-          "PLPR": 78,
+          "PLPR": 80,
           "PLPU": 85,
           "PLRL": 46,
           "PLSA": 36,
@@ -5905,11 +5950,12 @@
           {
             "cap": 19,
             "name": "IQ",
-            "level": 10,
+            "level": 12,
             "maxCap": 20,
-            "overall": 80
+            "overall": 83
           }
-        ]
+        ],
+        "playerType": 39
       },
       {
         "playerId": "24466",
@@ -5926,7 +5972,7 @@
         "ratings": {
           "CODR": 72,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 78,
@@ -5936,8 +5982,8 @@
           "POVM": 78,
           "PACC": 84,
           "PAGI": 80,
-          "PAWR": 72,
-          "PBCV": 75,
+          "PAWR": 74,
+          "PBCV": 77,
           "PBSG": 72,
           "PBSK": 35,
           "PBTK": 73,
@@ -5949,7 +5995,7 @@
           "PKAC": 32,
           "PKPR": 33,
           "PKRT": 65,
-          "PLBK": 68,
+          "PLBK": 69,
           "PLCI": 79,
           "PLHT": 79,
           "PLIB": 69,
@@ -5966,7 +6012,7 @@
           "PLTR": 78,
           "PLZC": 42,
           "PPBF": 55,
-          "PPBK": 61,
+          "PPBK": 62,
           "PPBP": 59,
           "PPLA": 26,
           "PRBF": 65,
@@ -6012,16 +6058,16 @@
           {
             "cap": 17,
             "name": "Blocking",
-            "level": 4,
+            "level": 5,
             "maxCap": 20,
-            "overall": 64
+            "overall": 65
           },
           {
             "cap": 18,
             "name": "IQ",
-            "level": 10,
+            "level": 11,
             "maxCap": 20,
-            "overall": 75
+            "overall": 77
           },
           {
             "cap": 18,
@@ -6037,7 +6083,8 @@
             "maxCap": 20,
             "overall": 83
           }
-        ]
+        ],
+        "playerType": 23
       },
       {
         "playerId": "23527",
@@ -6048,29 +6095,29 @@
         "positionCode": 16,
         "position": "CB",
         "year": "SR",
-        "overall": 78,
+        "overall": 79,
         "speed": 97,
         "jersey": 26,
         "ratings": {
-          "CODR": 92,
+          "CODR": 93,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 78,
+          "POIN": 79,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 80,
+          "POVM": 81,
           "PACC": 95,
           "PAGI": 93,
-          "PAWR": 74,
+          "PAWR": 75,
           "PBCV": 73,
           "PBSG": 45,
           "PBSK": 37,
           "PBTK": 60,
           "PCAR": 55,
-          "PCTH": 77,
+          "PCTH": 78,
           "PFMS": 48,
           "PINJ": 85,
           "PJMP": 94,
@@ -6082,8 +6129,8 @@
           "PLHT": 72,
           "PLIB": 54,
           "PLJM": 88,
-          "PLMC": 74,
-          "PLPE": 70,
+          "PLMC": 75,
+          "PLPE": 71,
           "PLPM": 45,
           "PLPR": 70,
           "PLPU": 71,
@@ -6126,9 +6173,9 @@
           {
             "cap": 19,
             "name": "Man Coverage",
-            "level": 8,
+            "level": 9,
             "maxCap": 20,
-            "overall": 76
+            "overall": 77
           },
           {
             "cap": 19,
@@ -6147,9 +6194,9 @@
           {
             "cap": 16,
             "name": "Hands",
-            "level": 6,
+            "level": 7,
             "maxCap": 20,
-            "overall": 72
+            "overall": 73
           },
           {
             "cap": 17,
@@ -6165,7 +6212,8 @@
             "maxCap": 20,
             "overall": 65
           }
-        ]
+        ],
+        "playerType": 54
       },
       {
         "playerId": "18268",
@@ -6176,23 +6224,23 @@
         "positionCode": 14,
         "position": "LB",
         "year": "JR",
-        "overall": 87,
+        "overall": 88,
         "speed": 90,
         "jersey": 19,
         "ratings": {
           "CODR": 85,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 87,
+          "POIN": 88,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 90,
+          "POVM": 91,
           "PACC": 94,
           "PAGI": 87,
-          "PAWR": 87,
+          "PAWR": 90,
           "PBCV": 71,
           "PBSG": 79,
           "PBSK": 45,
@@ -6212,8 +6260,8 @@
           "PLJM": 74,
           "PLMC": 79,
           "PLPE": 77,
-          "PLPM": 71,
-          "PLPR": 87,
+          "PLPM": 72,
+          "PLPR": 91,
           "PLPU": 95,
           "PLRL": 47,
           "PLSA": 50,
@@ -6254,9 +6302,9 @@
           {
             "cap": 14,
             "name": "IQ",
-            "level": 12,
+            "level": 14,
             "maxCap": 20,
-            "overall": 87
+            "overall": 91
           },
           {
             "cap": 15,
@@ -6289,11 +6337,12 @@
           {
             "cap": 16,
             "name": "Pass Rush",
-            "level": 7,
+            "level": 8,
             "maxCap": 20,
-            "overall": 75
+            "overall": 76
           }
-        ]
+        ],
+        "playerType": 53
       },
       {
         "playerId": "23559",
@@ -6304,23 +6353,23 @@
         "positionCode": 14,
         "position": "LB",
         "year": "SR",
-        "overall": 90,
+        "overall": 91,
         "speed": 89,
         "jersey": 5,
         "ratings": {
           "CODR": 82,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 63,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 90,
+          "POIN": 91,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 92,
+          "POVM": 94,
           "PACC": 94,
           "PAGI": 88,
-          "PAWR": 88,
+          "PAWR": 93,
           "PBCV": 69,
           "PBSG": 83,
           "PBSK": 41,
@@ -6341,7 +6390,7 @@
           "PLMC": 73,
           "PLPE": 71,
           "PLPM": 80,
-          "PLPR": 90,
+          "PLPR": 96,
           "PLPU": 97,
           "PLRL": 50,
           "PLSA": 61,
@@ -6382,9 +6431,9 @@
           {
             "cap": 18,
             "name": "IQ",
-            "level": 13,
+            "level": 16,
             "maxCap": 20,
-            "overall": 89
+            "overall": 95
           },
           {
             "cap": 16,
@@ -6421,7 +6470,8 @@
             "maxCap": 20,
             "overall": 83
           }
-        ]
+        ],
+        "playerType": 53
       },
       {
         "playerId": "18260",
@@ -6438,17 +6488,17 @@
         "ratings": {
           "CODR": 75,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 86,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 86,
+          "POVM": 87,
           "PACC": 73,
           "PAGI": 74,
-          "PAWR": 72,
+          "PAWR": 74,
           "PBCV": 36,
           "PBSG": 41,
           "PBSK": 32,
@@ -6517,9 +6567,9 @@
           {
             "cap": 12,
             "name": "IQ",
-            "level": 6,
+            "level": 7,
             "maxCap": 20,
-            "overall": 72
+            "overall": 74
           },
           {
             "cap": 18,
@@ -6549,7 +6599,8 @@
             "maxCap": 20,
             "overall": 38
           }
-        ]
+        ],
+        "playerType": 62
       },
       {
         "playerId": "203383",
@@ -6560,30 +6611,30 @@
         "positionCode": 14,
         "position": "LB",
         "year": "FR",
-        "overall": 71,
+        "overall": 72,
         "speed": 85,
         "jersey": 42,
         "ratings": {
           "CODR": 79,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 71,
+          "POIN": 72,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 74,
+          "POVM": 75,
           "PACC": 85,
           "PAGI": 82,
-          "PAWR": 73,
+          "PAWR": 76,
           "PBCV": 70,
           "PBSG": 77,
           "PBSK": 33,
           "PBTK": 45,
           "PCAR": 60,
           "PCTH": 61,
-          "PFMS": 64,
+          "PFMS": 68,
           "PINJ": 91,
           "PJMP": 84,
           "PKAC": 20,
@@ -6596,8 +6647,8 @@
           "PLJM": 71,
           "PLMC": 68,
           "PLPE": 54,
-          "PLPM": 67,
-          "PLPR": 71,
+          "PLPM": 70,
+          "PLPR": 75,
           "PLPU": 82,
           "PLRL": 81,
           "PLSA": 50,
@@ -6638,9 +6689,9 @@
           {
             "cap": 14,
             "name": "IQ",
-            "level": 6,
+            "level": 8,
             "maxCap": 20,
-            "overall": 72
+            "overall": 76
           },
           {
             "cap": 14,
@@ -6673,11 +6724,12 @@
           {
             "cap": 16,
             "name": "Pass Rush",
-            "level": 4,
+            "level": 5,
             "maxCap": 20,
-            "overall": 66
+            "overall": 69
           }
-        ]
+        ],
+        "playerType": 53
       },
       {
         "playerId": "201511",
@@ -6688,28 +6740,28 @@
         "positionCode": 0,
         "position": "QB",
         "year": "FR",
-        "overall": 70,
+        "overall": 73,
         "speed": 83,
         "jersey": 18,
         "ratings": {
           "CODR": 84,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 70,
+          "POIN": 73,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 70,
+          "POVM": 73,
           "PACC": 85,
           "PAGI": 83,
-          "PAWR": 62,
-          "PBCV": 76,
+          "PAWR": 67,
+          "PBCV": 81,
           "PBSG": 19,
           "PBSK": 82,
           "PBTK": 70,
-          "PCAR": 67,
+          "PCAR": 72,
           "PCTH": 41,
           "PFMS": 24,
           "PINJ": 86,
@@ -6736,7 +6788,7 @@
           "PPBF": 23,
           "PPBK": 22,
           "PPBP": 23,
-          "PPLA": 67,
+          "PPLA": 72,
           "PRBF": 25,
           "PRBK": 25,
           "PRBP": 26,
@@ -6780,9 +6832,9 @@
           {
             "cap": 16,
             "name": "IQ",
-            "level": 4,
+            "level": 7,
             "maxCap": 20,
-            "overall": 68
+            "overall": 73
           },
           {
             "cap": 18,
@@ -6805,7 +6857,8 @@
             "maxCap": 20,
             "overall": 84
           }
-        ]
+        ],
+        "playerType": 3
       },
       {
         "playerId": "22604",
@@ -6820,9 +6873,9 @@
         "speed": 57,
         "jersey": 70,
         "ratings": {
-          "CODR": 55,
+          "CODR": 61,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 77,
@@ -6831,8 +6884,8 @@
           "POSZ": 0,
           "POVM": 77,
           "PACC": 67,
-          "PAGI": 60,
-          "PAWR": 77,
+          "PAGI": 65,
+          "PAWR": 78,
           "PBCV": 46,
           "PBSG": 58,
           "PBSK": 35,
@@ -6845,7 +6898,7 @@
           "PKAC": 35,
           "PKPR": 29,
           "PKRT": 28,
-          "PLBK": 80,
+          "PLBK": 83,
           "PLCI": 27,
           "PLHT": 66,
           "PLIB": 91,
@@ -6915,16 +6968,16 @@
           {
             "cap": 15,
             "name": "IQ",
-            "level": 9,
+            "level": 11,
             "maxCap": 20,
-            "overall": 78
+            "overall": 81
           },
           {
             "cap": 15,
             "name": "Footwork",
-            "level": 1,
+            "level": 2,
             "maxCap": 20,
-            "overall": 57
+            "overall": 63
           },
           {
             "cap": 15,
@@ -6933,7 +6986,8 @@
             "maxCap": 20,
             "overall": 71
           }
-        ]
+        ],
+        "playerType": 37
       },
       {
         "playerId": "201892",
@@ -6950,7 +7004,7 @@
         "ratings": {
           "CODR": 90,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 81,
@@ -6960,8 +7014,8 @@
           "POVM": 81,
           "PACC": 93,
           "PAGI": 90,
-          "PAWR": 71,
-          "PBCV": 80,
+          "PAWR": 77,
+          "PBCV": 86,
           "PBSG": 20,
           "PBSK": 21,
           "PBTK": 77,
@@ -6990,7 +7044,7 @@
           "PLTR": 52,
           "PLZC": 20,
           "PPBF": 30,
-          "PPBK": 30,
+          "PPBK": 34,
           "PPBP": 30,
           "PPLA": 25,
           "PRBF": 35,
@@ -7057,11 +7111,12 @@
           {
             "cap": 10,
             "name": "IQ",
-            "level": 7,
+            "level": 10,
             "maxCap": 20,
-            "overall": 75
+            "overall": 81
           }
-        ]
+        ],
+        "playerType": 17
       },
       {
         "playerId": "203905",
@@ -7072,23 +7127,23 @@
         "positionCode": 17,
         "position": "S",
         "year": "FR",
-        "overall": 76,
+        "overall": 78,
         "speed": 86,
         "jersey": 20,
         "ratings": {
           "CODR": 87,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 76,
+          "POIN": 78,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 78,
+          "POVM": 80,
           "PACC": 89,
           "PAGI": 91,
-          "PAWR": 69,
+          "PAWR": 75,
           "PBCV": 60,
           "PBSG": 60,
           "PBSK": 30,
@@ -7109,7 +7164,7 @@
           "PLMC": 75,
           "PLPE": 68,
           "PLPM": 50,
-          "PLPR": 72,
+          "PLPR": 78,
           "PLPU": 87,
           "PLRL": 45,
           "PLSA": 62,
@@ -7150,9 +7205,9 @@
           {
             "cap": 14,
             "name": "IQ",
-            "level": 6,
+            "level": 9,
             "maxCap": 20,
-            "overall": 71
+            "overall": 77
           },
           {
             "cap": 14,
@@ -7189,7 +7244,8 @@
             "maxCap": 20,
             "overall": 71
           }
-        ]
+        ],
+        "playerType": 59
       },
       {
         "playerId": "32956",
@@ -7200,23 +7256,23 @@
         "positionCode": 15,
         "position": "LB",
         "year": "SR",
-        "overall": 69,
+        "overall": 71,
         "speed": 81,
         "jersey": 30,
         "ratings": {
           "CODR": 72,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 69,
+          "POIN": 71,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 72,
+          "POVM": 74,
           "PACC": 82,
           "PAGI": 74,
-          "PAWR": 75,
+          "PAWR": 80,
           "PBCV": 78,
           "PBSG": 72,
           "PBSK": 48,
@@ -7237,7 +7293,7 @@
           "PLMC": 73,
           "PLPE": 55,
           "PLPM": 68,
-          "PLPR": 64,
+          "PLPR": 69,
           "PLPU": 84,
           "PLRL": 59,
           "PLSA": 73,
@@ -7299,9 +7355,9 @@
           {
             "cap": 14,
             "name": "IQ",
-            "level": 5,
+            "level": 8,
             "maxCap": 20,
-            "overall": 70
+            "overall": 75
           },
           {
             "cap": 17,
@@ -7317,7 +7373,8 @@
             "maxCap": 20,
             "overall": 64
           }
-        ]
+        ],
+        "playerType": 50
       },
       {
         "playerId": "24470",
@@ -7332,16 +7389,16 @@
         "speed": 86,
         "jersey": 25,
         "ratings": {
-          "CODR": 86,
+          "CODR": 87,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 73,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 75,
+          "POVM": 76,
           "PACC": 89,
           "PAGI": 88,
           "PAWR": 72,
@@ -7362,8 +7419,8 @@
           "PLHT": 72,
           "PLIB": 58,
           "PLJM": 79,
-          "PLMC": 72,
-          "PLPE": 74,
+          "PLMC": 73,
+          "PLPE": 75,
           "PLPM": 40,
           "PLPR": 70,
           "PLPU": 82,
@@ -7406,9 +7463,9 @@
           {
             "cap": 19,
             "name": "Man Coverage",
-            "level": 8,
+            "level": 9,
             "maxCap": 20,
-            "overall": 76
+            "overall": 77
           },
           {
             "cap": 16,
@@ -7445,7 +7502,8 @@
             "maxCap": 20,
             "overall": 74
           }
-        ]
+        ],
+        "playerType": 57
       },
       {
         "playerId": "33084",
@@ -7456,23 +7514,23 @@
         "positionCode": 11,
         "position": "DL",
         "year": "SO",
-        "overall": 74,
+        "overall": 75,
         "speed": 78,
         "jersey": 91,
         "ratings": {
           "CODR": 71,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 74,
+          "POIN": 75,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 74,
+          "POVM": 76,
           "PACC": 79,
           "PAGI": 77,
-          "PAWR": 76,
+          "PAWR": 82,
           "PBCV": 44,
           "PBSG": 75,
           "PBSK": 41,
@@ -7493,7 +7551,7 @@
           "PLMC": 35,
           "PLPE": 44,
           "PLPM": 76,
-          "PLPR": 65,
+          "PLPR": 71,
           "PLPU": 73,
           "PLRL": 47,
           "PLSA": 45,
@@ -7569,11 +7627,12 @@
           {
             "cap": 19,
             "name": "IQ",
-            "level": 6,
+            "level": 9,
             "maxCap": 20,
-            "overall": 71
+            "overall": 77
           }
-        ]
+        ],
+        "playerType": 40
       },
       {
         "playerId": "202677",
@@ -7584,23 +7643,23 @@
         "positionCode": 8,
         "position": "OL",
         "year": "FR",
-        "overall": 84,
+        "overall": 85,
         "speed": 69,
         "jersey": 55,
         "ratings": {
           "CODR": 65,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 60,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 84,
+          "POIN": 85,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 84,
+          "POVM": 85,
           "PACC": 79,
           "PAGI": 71,
-          "PAWR": 80,
+          "PAWR": 83,
           "PBCV": 74,
           "PBSG": 24,
           "PBSK": 20,
@@ -7613,7 +7672,7 @@
           "PKAC": 20,
           "PKPR": 25,
           "PKRT": 30,
-          "PLBK": 88,
+          "PLBK": 90,
           "PLCI": 25,
           "PLHT": 28,
           "PLIB": 87,
@@ -7683,9 +7742,9 @@
           {
             "cap": 14,
             "name": "IQ",
-            "level": 12,
+            "level": 14,
             "maxCap": 20,
-            "overall": 84
+            "overall": 87
           },
           {
             "cap": 13,
@@ -7701,7 +7760,8 @@
             "maxCap": 20,
             "overall": 80
           }
-        ]
+        ],
+        "playerType": 38
       },
       {
         "playerId": "33086",
@@ -7712,29 +7772,29 @@
         "positionCode": 17,
         "position": "S",
         "year": "JR",
-        "overall": 72,
+        "overall": 73,
         "speed": 87,
         "jersey": 31,
         "ratings": {
           "CODR": 89,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 72,
+          "POIN": 73,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
           "POVM": 74,
           "PACC": 88,
           "PAGI": 88,
-          "PAWR": 73,
+          "PAWR": 74,
           "PBCV": 63,
           "PBSG": 56,
           "PBSK": 45,
           "PBTK": 43,
-          "PCAR": 58,
-          "PCTH": 65,
+          "PCAR": 60,
+          "PCTH": 68,
           "PFMS": 35,
           "PINJ": 87,
           "PJMP": 89,
@@ -7742,7 +7802,7 @@
           "PKPR": 35,
           "PKRT": 62,
           "PLBK": 59,
-          "PLCI": 42,
+          "PLCI": 44,
           "PLHT": 73,
           "PLIB": 53,
           "PLJM": 71,
@@ -7753,7 +7813,7 @@
           "PLPU": 77,
           "PLRL": 44,
           "PLSA": 52,
-          "PLSC": 40,
+          "PLSC": 42,
           "PLSM": 68,
           "PLTR": 44,
           "PLZC": 75,
@@ -7790,9 +7850,9 @@
           {
             "cap": 16,
             "name": "IQ",
-            "level": 7,
+            "level": 8,
             "maxCap": 20,
-            "overall": 74
+            "overall": 75
           },
           {
             "cap": 12,
@@ -7825,11 +7885,12 @@
           {
             "cap": 4,
             "name": "Hands",
-            "level": 1,
+            "level": 3,
             "maxCap": 20,
-            "overall": 62
+            "overall": 65
           }
-        ]
+        ],
+        "playerType": 60
       },
       {
         "playerId": "202269",
@@ -7846,7 +7907,7 @@
         "ratings": {
           "CODR": 82,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 78,
@@ -7856,8 +7917,8 @@
           "POVM": 78,
           "PACC": 85,
           "PAGI": 84,
-          "PAWR": 68,
-          "PBCV": 79,
+          "PAWR": 69,
+          "PBCV": 80,
           "PBSG": 35,
           "PBSK": 32,
           "PBTK": 76,
@@ -7886,7 +7947,7 @@
           "PLTR": 74,
           "PLZC": 32,
           "PPBF": 60,
-          "PPBK": 61,
+          "PPBK": 62,
           "PPBP": 62,
           "PPLA": 40,
           "PRBF": 65,
@@ -7939,9 +8000,9 @@
           {
             "cap": 19,
             "name": "IQ",
-            "level": 9,
+            "level": 10,
             "maxCap": 20,
-            "overall": 74
+            "overall": 75
           },
           {
             "cap": 14,
@@ -7957,7 +8018,8 @@
             "maxCap": 20,
             "overall": 83
           }
-        ]
+        ],
+        "playerType": 24
       },
       {
         "playerId": "202415",
@@ -7968,23 +8030,23 @@
         "positionCode": 5,
         "position": "OL",
         "year": "FR",
-        "overall": 80,
+        "overall": 82,
         "speed": 75,
         "jersey": 72,
         "ratings": {
           "CODR": 69,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 80,
+          "POIN": 82,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 80,
+          "POVM": 82,
           "PACC": 83,
           "PAGI": 76,
-          "PAWR": 71,
+          "PAWR": 77,
           "PBCV": 15,
           "PBSG": 42,
           "PBSK": 30,
@@ -7997,7 +8059,7 @@
           "PKAC": 15,
           "PKPR": 15,
           "PKRT": 23,
-          "PLBK": 87,
+          "PLBK": 92,
           "PLCI": 28,
           "PLHT": 40,
           "PLIB": 86,
@@ -8067,9 +8129,9 @@
           {
             "cap": 16,
             "name": "IQ",
-            "level": 10,
+            "level": 13,
             "maxCap": 20,
-            "overall": 79
+            "overall": 85
           },
           {
             "cap": 14,
@@ -8085,7 +8147,8 @@
             "maxCap": 20,
             "overall": 84
           }
-        ]
+        ],
+        "playerType": 34
       },
       {
         "playerId": "202259",
@@ -8102,7 +8165,7 @@
         "ratings": {
           "CODR": 85,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 62,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 80,
@@ -8112,8 +8175,8 @@
           "POVM": 80,
           "PACC": 90,
           "PAGI": 87,
-          "PAWR": 67,
-          "PBCV": 79,
+          "PAWR": 68,
+          "PBCV": 80,
           "PBSG": 39,
           "PBSK": 24,
           "PBTK": 77,
@@ -8125,7 +8188,7 @@
           "PKAC": 19,
           "PKPR": 22,
           "PKRT": 54,
-          "PLBK": 52,
+          "PLBK": 54,
           "PLCI": 75,
           "PLHT": 53,
           "PLIB": 65,
@@ -8142,11 +8205,11 @@
           "PLTR": 72,
           "PLZC": 55,
           "PPBF": 52,
-          "PPBK": 51,
+          "PPBK": 61,
           "PPBP": 50,
           "PPLA": 39,
           "PRBF": 60,
-          "PRBK": 58,
+          "PRBK": 68,
           "PRBP": 52,
           "PRRD": 73,
           "PRRM": 75,
@@ -8188,16 +8251,16 @@
           {
             "cap": 15,
             "name": "Blocking",
-            "level": 1,
+            "level": 5,
             "maxCap": 20,
-            "overall": 55
+            "overall": 65
           },
           {
             "cap": 8,
             "name": "IQ",
-            "level": 7,
+            "level": 8,
             "maxCap": 20,
-            "overall": 69
+            "overall": 71
           },
           {
             "cap": 17,
@@ -8213,7 +8276,8 @@
             "maxCap": 20,
             "overall": 91
           }
-        ]
+        ],
+        "playerType": 23
       },
       {
         "playerId": "24471",
@@ -8224,23 +8288,23 @@
         "positionCode": 7,
         "position": "OL",
         "year": "FR",
-        "overall": 76,
+        "overall": 77,
         "speed": 64,
         "jersey": 50,
         "ratings": {
-          "CODR": 57,
+          "CODR": 60,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 76,
+          "POIN": 77,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
           "POVM": 77,
           "PACC": 73,
-          "PAGI": 63,
-          "PAWR": 73,
+          "PAGI": 66,
+          "PAWR": 75,
           "PBCV": 45,
           "PBSG": 63,
           "PBSK": 34,
@@ -8253,7 +8317,7 @@
           "PKAC": 31,
           "PKPR": 37,
           "PKRT": 28,
-          "PLBK": 83,
+          "PLBK": 86,
           "PLCI": 33,
           "PLHT": 71,
           "PLIB": 87,
@@ -8302,9 +8366,9 @@
           {
             "cap": 18,
             "name": "IQ",
-            "level": 9,
+            "level": 11,
             "maxCap": 20,
-            "overall": 78
+            "overall": 81
           },
           {
             "cap": 13,
@@ -8337,11 +8401,12 @@
           {
             "cap": 8,
             "name": "Footwork",
-            "level": 1,
+            "level": 2,
             "maxCap": 20,
-            "overall": 60
+            "overall": 63
           }
-        ]
+        ],
+        "playerType": 28
       },
       {
         "playerId": "203899",
@@ -8358,23 +8423,23 @@
         "ratings": {
           "CODR": 88,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 76,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 78,
+          "POVM": 79,
           "PACC": 95,
           "PAGI": 89,
-          "PAWR": 69,
+          "PAWR": 70,
           "PBCV": 71,
           "PBSG": 57,
           "PBSK": 25,
           "PBTK": 72,
-          "PCAR": 65,
-          "PCTH": 64,
+          "PCAR": 67,
+          "PCTH": 67,
           "PFMS": 45,
           "PINJ": 95,
           "PJMP": 92,
@@ -8382,18 +8447,18 @@
           "PKPR": 20,
           "PKRT": 82,
           "PLBK": 30,
-          "PLCI": 60,
+          "PLCI": 63,
           "PLHT": 72,
           "PLIB": 59,
           "PLJM": 85,
           "PLMC": 74,
           "PLPE": 76,
           "PLPM": 35,
-          "PLPR": 70,
+          "PLPR": 71,
           "PLPU": 77,
           "PLRL": 45,
           "PLSA": 58,
-          "PLSC": 67,
+          "PLSC": 69,
           "PLSM": 80,
           "PLTR": 60,
           "PLZC": 83,
@@ -8430,9 +8495,9 @@
           {
             "cap": 16,
             "name": "Zone Coverage",
-            "level": 7,
+            "level": 8,
             "maxCap": 20,
-            "overall": 74
+            "overall": 75
           },
           {
             "cap": 14,
@@ -8465,11 +8530,12 @@
           {
             "cap": 18,
             "name": "Hands",
-            "level": 3,
+            "level": 5,
             "maxCap": 20,
-            "overall": 66
+            "overall": 69
           }
-        ]
+        ],
+        "playerType": 58
       },
       {
         "playerId": "19473",
@@ -8480,24 +8546,24 @@
         "positionCode": 4,
         "position": "TE",
         "year": "JR",
-        "overall": 55,
+        "overall": 56,
         "speed": 71,
         "jersey": 39,
         "ratings": {
           "CODR": 69,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 55,
+          "POIN": 56,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 55,
+          "POVM": 56,
           "PACC": 77,
           "PAGI": 73,
-          "PAWR": 76,
-          "PBCV": 56,
+          "PAWR": 77,
+          "PBCV": 58,
           "PBSG": 54,
           "PBSK": 45,
           "PBTK": 54,
@@ -8509,7 +8575,7 @@
           "PKAC": 28,
           "PKPR": 42,
           "PKRT": 72,
-          "PLBK": 29,
+          "PLBK": 31,
           "PLCI": 65,
           "PLHT": 17,
           "PLIB": 44,
@@ -8519,21 +8585,21 @@
           "PLPM": 50,
           "PLPR": 40,
           "PLPU": 56,
-          "PLRL": 37,
+          "PLRL": 38,
           "PLSA": 55,
           "PLSC": 66,
           "PLSM": 45,
           "PLTR": 55,
           "PLZC": 54,
           "PPBF": 39,
-          "PPBK": 42,
+          "PPBK": 56,
           "PPBP": 39,
           "PPLA": 34,
           "PRBF": 46,
-          "PRBK": 48,
+          "PRBK": 62,
           "PRBP": 42,
-          "PRRD": 58,
-          "PRRM": 63,
+          "PRRD": 59,
+          "PRRM": 64,
           "PRRS": 61,
           "PRSE": 5,
           "PSPD": 71,
@@ -8558,9 +8624,9 @@
           {
             "cap": 11,
             "name": "Route Running",
-            "level": 2,
+            "level": 3,
             "maxCap": 20,
-            "overall": 60
+            "overall": 61
           },
           {
             "cap": 12,
@@ -8572,16 +8638,16 @@
           {
             "cap": 14,
             "name": "Blocking",
-            "level": 1,
+            "level": 2,
             "maxCap": 20,
-            "overall": 45
+            "overall": 59
           },
           {
             "cap": 17,
             "name": "IQ",
-            "level": 7,
+            "level": 8,
             "maxCap": 20,
-            "overall": 69
+            "overall": 71
           },
           {
             "cap": 12,
@@ -8597,7 +8663,8 @@
             "maxCap": 20,
             "overall": 76
           }
-        ]
+        ],
+        "playerType": 23
       },
       {
         "playerId": "2938",
@@ -8608,23 +8675,23 @@
         "positionCode": 8,
         "position": "OL",
         "year": "SO",
-        "overall": 74,
+        "overall": 75,
         "speed": 59,
         "jersey": 52,
         "ratings": {
-          "CODR": 55,
+          "CODR": 63,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 74,
+          "POIN": 75,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 74,
+          "POVM": 75,
           "PACC": 69,
-          "PAGI": 63,
-          "PAWR": 75,
+          "PAGI": 70,
+          "PAWR": 79,
           "PBCV": 41,
           "PBSG": 55,
           "PBSK": 27,
@@ -8637,7 +8704,7 @@
           "PKAC": 46,
           "PKPR": 38,
           "PKRT": 29,
-          "PLBK": 79,
+          "PLBK": 82,
           "PLCI": 25,
           "PLHT": 62,
           "PLIB": 86,
@@ -8707,16 +8774,16 @@
           {
             "cap": 17,
             "name": "IQ",
-            "level": 9,
+            "level": 11,
             "maxCap": 20,
-            "overall": 77
+            "overall": 81
           },
           {
             "cap": 14,
             "name": "Footwork",
-            "level": 1,
+            "level": 4,
             "maxCap": 20,
-            "overall": 59
+            "overall": 67
           },
           {
             "cap": 14,
@@ -8725,7 +8792,8 @@
             "maxCap": 20,
             "overall": 73
           }
-        ]
+        ],
+        "playerType": 37
       },
       {
         "playerId": "24473",
@@ -8736,24 +8804,24 @@
         "positionCode": 4,
         "position": "TE",
         "year": "FR",
-        "overall": 75,
+        "overall": 76,
         "speed": 84,
         "jersey": 9,
         "ratings": {
           "CODR": 81,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 75,
+          "POIN": 76,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 75,
+          "POVM": 76,
           "PACC": 87,
           "PAGI": 83,
-          "PAWR": 63,
-          "PBCV": 77,
+          "PAWR": 65,
+          "PBCV": 80,
           "PBSG": 57,
           "PBSK": 38,
           "PBTK": 72,
@@ -8782,7 +8850,7 @@
           "PLTR": 76,
           "PLZC": 46,
           "PPBF": 55,
-          "PPBK": 58,
+          "PPBK": 60,
           "PPBP": 52,
           "PPLA": 42,
           "PRBF": 60,
@@ -8835,9 +8903,9 @@
           {
             "cap": 19,
             "name": "IQ",
-            "level": 7,
+            "level": 9,
             "maxCap": 20,
-            "overall": 70
+            "overall": 73
           },
           {
             "cap": 18,
@@ -8853,7 +8921,8 @@
             "maxCap": 20,
             "overall": 86
           }
-        ]
+        ],
+        "playerType": 24
       },
       {
         "playerId": "24485",
@@ -8870,7 +8939,7 @@
         "ratings": {
           "CODR": 85,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 72,
@@ -8880,8 +8949,8 @@
           "POVM": 72,
           "PACC": 91,
           "PAGI": 87,
-          "PAWR": 59,
-          "PBCV": 73,
+          "PAWR": 64,
+          "PBCV": 78,
           "PBSG": 41,
           "PBSK": 42,
           "PBTK": 67,
@@ -8910,7 +8979,7 @@
           "PLTR": 64,
           "PLZC": 50,
           "PPBF": 20,
-          "PPBK": 36,
+          "PPBK": 40,
           "PPBP": 32,
           "PPLA": 33,
           "PRBF": 49,
@@ -8977,11 +9046,12 @@
           {
             "cap": 6,
             "name": "IQ",
-            "level": 4,
+            "level": 6,
             "maxCap": 20,
-            "overall": 66
+            "overall": 71
           }
-        ]
+        ],
+        "playerType": 17
       },
       {
         "playerId": "203156",
@@ -8992,23 +9062,23 @@
         "positionCode": 10,
         "position": "DL",
         "year": "FR",
-        "overall": 74,
+        "overall": 75,
         "speed": 87,
         "jersey": 15,
         "ratings": {
           "CODR": 79,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 74,
+          "POIN": 75,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 75,
+          "POVM": 76,
           "PACC": 91,
           "PAGI": 86,
-          "PAWR": 65,
+          "PAWR": 71,
           "PBCV": 25,
           "PBSG": 66,
           "PBSK": 35,
@@ -9029,7 +9099,7 @@
           "PLMC": 30,
           "PLPE": 25,
           "PLPM": 69,
-          "PLPR": 64,
+          "PLPR": 70,
           "PLPU": 85,
           "PLRL": 25,
           "PLSA": 38,
@@ -9105,11 +9175,12 @@
           {
             "cap": 18,
             "name": "IQ",
-            "level": 3,
+            "level": 6,
             "maxCap": 20,
-            "overall": 65
+            "overall": 71
           }
-        ]
+        ],
+        "playerType": 39
       },
       {
         "playerId": "204253",
@@ -9126,17 +9197,17 @@
         "ratings": {
           "CODR": 68,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 67,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 68,
+          "POVM": 69,
           "PACC": 70,
           "PAGI": 72,
-          "PAWR": 68,
+          "PAWR": 73,
           "PBCV": 65,
           "PBSG": 69,
           "PBSK": 30,
@@ -9157,7 +9228,7 @@
           "PLMC": 15,
           "PLPE": 15,
           "PLPM": 73,
-          "PLPR": 67,
+          "PLPR": 72,
           "PLPU": 65,
           "PLRL": 75,
           "PLSA": 48,
@@ -9226,9 +9297,9 @@
           {
             "cap": 12,
             "name": "IQ",
-            "level": 4,
+            "level": 7,
             "maxCap": 20,
-            "overall": 68
+            "overall": 73
           },
           {
             "cap": 17,
@@ -9237,7 +9308,8 @@
             "maxCap": 20,
             "overall": 89
           }
-        ]
+        ],
+        "playerType": 44
       },
       {
         "playerId": "18800",
@@ -9248,23 +9320,23 @@
         "positionCode": 7,
         "position": "OL",
         "year": "SO",
-        "overall": 72,
+        "overall": 73,
         "speed": 65,
         "jersey": 54,
         "ratings": {
           "CODR": 64,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 72,
+          "POIN": 73,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 72,
+          "POVM": 73,
           "PACC": 76,
           "PAGI": 70,
-          "PAWR": 74,
+          "PAWR": 77,
           "PBCV": 38,
           "PBSG": 49,
           "PBSK": 25,
@@ -9277,7 +9349,7 @@
           "PKAC": 28,
           "PKPR": 26,
           "PKRT": 30,
-          "PLBK": 81,
+          "PLBK": 84,
           "PLCI": 41,
           "PLHT": 46,
           "PLIB": 85,
@@ -9326,9 +9398,9 @@
           {
             "cap": 17,
             "name": "IQ",
-            "level": 9,
+            "level": 11,
             "maxCap": 20,
-            "overall": 78
+            "overall": 81
           },
           {
             "cap": 13,
@@ -9365,7 +9437,8 @@
             "maxCap": 20,
             "overall": 74
           }
-        ]
+        ],
+        "playerType": 30
       },
       {
         "playerId": "202895",
@@ -9376,23 +9449,23 @@
         "positionCode": 18,
         "position": "S",
         "year": "FR",
-        "overall": 77,
+        "overall": 79,
         "speed": 91,
         "jersey": 23,
         "ratings": {
           "CODR": 87,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 77,
+          "POIN": 79,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 79,
+          "POVM": 81,
           "PACC": 93,
           "PAGI": 90,
-          "PAWR": 71,
+          "PAWR": 78,
           "PBCV": 77,
           "PBSG": 61,
           "PBSK": 51,
@@ -9413,7 +9486,7 @@
           "PLMC": 70,
           "PLPE": 76,
           "PLPM": 45,
-          "PLPR": 74,
+          "PLPR": 80,
           "PLPU": 84,
           "PLRL": 75,
           "PLSA": 66,
@@ -9454,9 +9527,9 @@
           {
             "cap": 16,
             "name": "IQ",
-            "level": 7,
+            "level": 10,
             "maxCap": 20,
-            "overall": 73
+            "overall": 79
           },
           {
             "cap": 13,
@@ -9493,7 +9566,8 @@
             "maxCap": 20,
             "overall": 78
           }
-        ]
+        ],
+        "playerType": 59
       },
       {
         "playerId": "24481",
@@ -9504,23 +9578,23 @@
         "positionCode": 10,
         "position": "DL",
         "year": "SO",
-        "overall": 78,
+        "overall": 79,
         "speed": 74,
         "jersey": 96,
         "ratings": {
           "CODR": 69,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 78,
+          "POIN": 79,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
           "POVM": 80,
           "PACC": 79,
           "PAGI": 73,
-          "PAWR": 77,
+          "PAWR": 79,
           "PBCV": 48,
           "PBSG": 83,
           "PBSK": 42,
@@ -9541,7 +9615,7 @@
           "PLMC": 25,
           "PLPE": 16,
           "PLPM": 84,
-          "PLPR": 75,
+          "PLPR": 78,
           "PLPU": 82,
           "PLRL": 38,
           "PLSA": 46,
@@ -9610,9 +9684,9 @@
           {
             "cap": 16,
             "name": "IQ",
-            "level": 8,
+            "level": 10,
             "maxCap": 20,
-            "overall": 76
+            "overall": 79
           },
           {
             "cap": 15,
@@ -9621,7 +9695,8 @@
             "maxCap": 20,
             "overall": 87
           }
-        ]
+        ],
+        "playerType": 41
       },
       {
         "playerId": "206432",
@@ -9632,24 +9707,24 @@
         "positionCode": 4,
         "position": "TE",
         "year": "SO",
-        "overall": 67,
+        "overall": 68,
         "speed": 77,
         "jersey": 82,
         "ratings": {
           "CODR": 73,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 67,
+          "POIN": 68,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 67,
+          "POVM": 68,
           "PACC": 83,
           "PAGI": 75,
-          "PAWR": 64,
-          "PBCV": 68,
+          "PAWR": 67,
+          "PBCV": 70,
           "PBSG": 45,
           "PBSK": 53,
           "PBTK": 76,
@@ -9678,15 +9753,15 @@
           "PLTR": 69,
           "PLZC": 41,
           "PPBF": 52,
-          "PPBK": 55,
+          "PPBK": 57,
           "PPBP": 48,
           "PPLA": 35,
           "PRBF": 59,
           "PRBK": 59,
           "PRBP": 57,
           "PRRD": 59,
-          "PRRM": 61,
-          "PRRS": 66,
+          "PRRM": 62,
+          "PRRS": 67,
           "PRSE": 13,
           "PSPD": 77,
           "PSTA": 75,
@@ -9710,9 +9785,9 @@
           {
             "cap": 15,
             "name": "Route Running",
-            "level": 4,
+            "level": 5,
             "maxCap": 20,
-            "overall": 64
+            "overall": 65
           },
           {
             "cap": 14,
@@ -9731,9 +9806,9 @@
           {
             "cap": 18,
             "name": "IQ",
-            "level": 5,
+            "level": 7,
             "maxCap": 20,
-            "overall": 66
+            "overall": 69
           },
           {
             "cap": 19,
@@ -9749,7 +9824,8 @@
             "maxCap": 20,
             "overall": 80
           }
-        ]
+        ],
+        "playerType": 24
       },
       {
         "playerId": "6156",
@@ -9760,23 +9836,23 @@
         "positionCode": 12,
         "position": "DL",
         "year": "SO",
-        "overall": 75,
+        "overall": 76,
         "speed": 71,
         "jersey": 88,
         "ratings": {
-          "CODR": 59,
+          "CODR": 61,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 75,
+          "POIN": 76,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 76,
+          "POVM": 77,
           "PACC": 80,
           "PAGI": 72,
-          "PAWR": 75,
+          "PAWR": 78,
           "PBCV": 45,
           "PBSG": 80,
           "PBSK": 36,
@@ -9796,8 +9872,8 @@
           "PLJM": 30,
           "PLMC": 27,
           "PLPE": 24,
-          "PLPM": 78,
-          "PLPR": 80,
+          "PLPM": 80,
+          "PLPR": 83,
           "PLPU": 77,
           "PLRL": 41,
           "PLSA": 45,
@@ -9838,9 +9914,9 @@
           {
             "cap": 13,
             "name": "Pass Rushing",
-            "level": 5,
+            "level": 6,
             "maxCap": 20,
-            "overall": 69
+            "overall": 71
           },
           {
             "cap": 20,
@@ -9866,9 +9942,9 @@
           {
             "cap": 11,
             "name": "IQ",
-            "level": 9,
+            "level": 11,
             "maxCap": 20,
-            "overall": 78
+            "overall": 81
           },
           {
             "cap": 20,
@@ -9877,7 +9953,8 @@
             "maxCap": 20,
             "overall": 87
           }
-        ]
+        ],
+        "playerType": 44
       },
       {
         "playerId": "24465",
@@ -9888,23 +9965,23 @@
         "positionCode": 15,
         "position": "LB",
         "year": "FR",
-        "overall": 71,
+        "overall": 73,
         "speed": 87,
         "jersey": 85,
         "ratings": {
           "CODR": 74,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 71,
+          "POIN": 73,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 74,
+          "POVM": 76,
           "PACC": 92,
           "PAGI": 88,
-          "PAWR": 72,
+          "PAWR": 79,
           "PBCV": 54,
           "PBSG": 66,
           "PBSK": 24,
@@ -9925,7 +10002,7 @@
           "PLMC": 55,
           "PLPE": 43,
           "PLPM": 70,
-          "PLPR": 72,
+          "PLPR": 78,
           "PLPU": 87,
           "PLRL": 35,
           "PLSA": 52,
@@ -9987,9 +10064,9 @@
           {
             "cap": 17,
             "name": "IQ",
-            "level": 6,
+            "level": 10,
             "maxCap": 20,
-            "overall": 72
+            "overall": 79
           },
           {
             "cap": 12,
@@ -10005,7 +10082,8 @@
             "maxCap": 20,
             "overall": 78
           }
-        ]
+        ],
+        "playerType": 50
       },
       {
         "playerId": "24482",
@@ -10016,28 +10094,28 @@
         "positionCode": 0,
         "position": "QB",
         "year": "FR",
-        "overall": 70,
+        "overall": 73,
         "speed": 85,
         "jersey": 19,
         "ratings": {
           "CODR": 83,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 70,
+          "POIN": 73,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 70,
+          "POVM": 73,
           "PACC": 87,
           "PAGI": 84,
-          "PAWR": 58,
-          "PBCV": 79,
+          "PAWR": 65,
+          "PBCV": 84,
           "PBSG": 26,
           "PBSK": 77,
           "PBTK": 74,
-          "PCAR": 73,
+          "PCAR": 78,
           "PCTH": 70,
           "PFMS": 33,
           "PINJ": 87,
@@ -10064,7 +10142,7 @@
           "PPBF": 39,
           "PPBK": 40,
           "PPBP": 40,
-          "PPLA": 74,
+          "PPLA": 79,
           "PRBF": 38,
           "PRBK": 48,
           "PRBP": 39,
@@ -10108,9 +10186,9 @@
           {
             "cap": 16,
             "name": "IQ",
-            "level": 4,
+            "level": 7,
             "maxCap": 20,
-            "overall": 67
+            "overall": 73
           },
           {
             "cap": 18,
@@ -10133,7 +10211,8 @@
             "maxCap": 20,
             "overall": 85
           }
-        ]
+        ],
+        "playerType": 3
       },
       {
         "playerId": "24475",
@@ -10144,23 +10223,23 @@
         "positionCode": 17,
         "position": "S",
         "year": "FR",
-        "overall": 65,
+        "overall": 68,
         "speed": 88,
         "jersey": 32,
         "ratings": {
           "CODR": 84,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 65,
+          "POIN": 68,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 67,
+          "POVM": 69,
           "PACC": 90,
           "PAGI": 87,
-          "PAWR": 69,
+          "PAWR": 74,
           "PBCV": 69,
           "PBSG": 55,
           "PBSK": 35,
@@ -10181,7 +10260,7 @@
           "PLMC": 71,
           "PLPE": 66,
           "PLPM": 35,
-          "PLPR": 69,
+          "PLPR": 75,
           "PLPU": 79,
           "PLRL": 45,
           "PLSA": 49,
@@ -10222,9 +10301,9 @@
           {
             "cap": 15,
             "name": "IQ",
-            "level": 5,
+            "level": 8,
             "maxCap": 20,
-            "overall": 69
+            "overall": 75
           },
           {
             "cap": 16,
@@ -10261,7 +10340,8 @@
             "maxCap": 20,
             "overall": 70
           }
-        ]
+        ],
+        "playerType": 60
       },
       {
         "playerId": "24467",
@@ -10272,23 +10352,23 @@
         "positionCode": 17,
         "position": "S",
         "year": "FR",
-        "overall": 72,
+        "overall": 74,
         "speed": 88,
         "jersey": 22,
         "ratings": {
           "CODR": 87,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 72,
+          "POIN": 74,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 74,
+          "POVM": 76,
           "PACC": 91,
           "PAGI": 88,
-          "PAWR": 70,
+          "PAWR": 76,
           "PBCV": 79,
           "PBSG": 58,
           "PBSK": 63,
@@ -10309,7 +10389,7 @@
           "PLMC": 69,
           "PLPE": 71,
           "PLPM": 44,
-          "PLPR": 72,
+          "PLPR": 77,
           "PLPU": 83,
           "PLRL": 48,
           "PLSA": 60,
@@ -10350,9 +10430,9 @@
           {
             "cap": 14,
             "name": "IQ",
-            "level": 6,
+            "level": 9,
             "maxCap": 20,
-            "overall": 71
+            "overall": 77
           },
           {
             "cap": 15,
@@ -10389,7 +10469,8 @@
             "maxCap": 20,
             "overall": 78
           }
-        ]
+        ],
+        "playerType": 59
       },
       {
         "playerId": "206437",
@@ -10400,20 +10481,20 @@
         "positionCode": 12,
         "position": "DL",
         "year": "FR",
-        "overall": 66,
+        "overall": 67,
         "speed": 69,
         "jersey": 55,
         "ratings": {
-          "CODR": 57,
+          "CODR": 61,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 66,
+          "POIN": 67,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 68,
+          "POVM": 69,
           "PACC": 76,
           "PAGI": 64,
           "PAWR": 66,
@@ -10436,8 +10517,8 @@
           "PLJM": 27,
           "PLMC": 25,
           "PLPE": 32,
-          "PLPM": 74,
-          "PLPR": 66,
+          "PLPM": 77,
+          "PLPR": 67,
           "PLPU": 72,
           "PLRL": 40,
           "PLSA": 28,
@@ -10478,9 +10559,9 @@
           {
             "cap": 8,
             "name": "Pass Rushing",
-            "level": 3,
+            "level": 5,
             "maxCap": 20,
-            "overall": 66
+            "overall": 69
           },
           {
             "cap": 13,
@@ -10506,9 +10587,9 @@
           {
             "cap": 7,
             "name": "IQ",
-            "level": 3,
+            "level": 4,
             "maxCap": 20,
-            "overall": 66
+            "overall": 67
           },
           {
             "cap": 14,
@@ -10517,7 +10598,8 @@
             "maxCap": 20,
             "overall": 85
           }
-        ]
+        ],
+        "playerType": 44
       },
       {
         "playerId": "21932",
@@ -10532,9 +10614,9 @@
         "speed": 84,
         "jersey": 14,
         "ratings": {
-          "CODR": 84,
+          "CODR": 86,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 70,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 93,
@@ -10543,11 +10625,11 @@
           "POSZ": 0,
           "POVM": 93,
           "PACC": 87,
-          "PAGI": 85,
+          "PAGI": 87,
           "PAWR": 95,
           "PBCV": 85,
           "PBSG": 47,
-          "PBSK": 86,
+          "PBSK": 87,
           "PBTK": 79,
           "PCAR": 81,
           "PCTH": 51,
@@ -10627,9 +10709,9 @@
           {
             "cap": 14,
             "name": "Elusiveness",
-            "level": 13,
+            "level": 14,
             "maxCap": 20,
-            "overall": 85
+            "overall": 87
           },
           {
             "cap": 16,
@@ -10645,7 +10727,8 @@
             "maxCap": 20,
             "overall": 95
           }
-        ]
+        ],
+        "playerType": 0
       },
       {
         "playerId": "24480",
@@ -10656,24 +10739,24 @@
         "positionCode": 1,
         "position": "HB",
         "year": "SO",
-        "overall": 82,
+        "overall": 83,
         "speed": 89,
         "jersey": 24,
         "ratings": {
           "CODR": 87,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 49,
           "PMOR": 0,
           "PODR": 0,
-          "POIN": 82,
+          "POIN": 83,
           "POPD": 0,
           "POPH": 0,
           "POSZ": 0,
-          "POVM": 83,
+          "POVM": 84,
           "PACC": 91,
           "PAGI": 89,
-          "PAWR": 73,
-          "PBCV": 79,
+          "PAWR": 77,
+          "PBCV": 84,
           "PBSG": 52,
           "PBSK": 35,
           "PBTK": 80,
@@ -10702,7 +10785,7 @@
           "PLTR": 81,
           "PLZC": 44,
           "PPBF": 55,
-          "PPBK": 59,
+          "PPBK": 62,
           "PPBP": 59,
           "PPLA": 28,
           "PRBF": 36,
@@ -10769,11 +10852,12 @@
           {
             "cap": 19,
             "name": "IQ",
-            "level": 8,
+            "level": 11,
             "maxCap": 20,
-            "overall": 76
+            "overall": 81
           }
-        ]
+        ],
+        "playerType": 6
       },
       {
         "playerId": "24478",
@@ -10790,7 +10874,7 @@
         "ratings": {
           "CODR": 84,
           "LONG": 0,
-          "PLCF": 50,
+          "PLCF": 51,
           "PMOR": 0,
           "PODR": 0,
           "POIN": 74,
@@ -10800,8 +10884,8 @@
           "POVM": 74,
           "PACC": 88,
           "PAGI": 86,
-          "PAWR": 65,
-          "PBCV": 72,
+          "PAWR": 68,
+          "PBCV": 73,
           "PBSG": 33,
           "PBSK": 26,
           "PBTK": 73,
@@ -10897,11 +10981,12 @@
           {
             "cap": 7,
             "name": "IQ",
-            "level": 4,
+            "level": 6,
             "maxCap": 20,
-            "overall": 68
+            "overall": 71
           }
-        ]
+        ],
+        "playerType": 20
       }
     ],
     "abilities": [
@@ -11163,6 +11248,16 @@
         "owned": true,
         "slot": 2,
         "category": "mental",
+        "classification": "verified"
+      },
+      {
+        "playerId": "18269",
+        "name": "Wrap Up",
+        "tier": "bronze",
+        "tierCode": 1,
+        "owned": true,
+        "slot": 0,
+        "category": "physical",
         "classification": "verified"
       },
       {
