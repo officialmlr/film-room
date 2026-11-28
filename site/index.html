@@ -50,6 +50,7 @@ h2{font-size:21px;font-weight:800}
 .pill.w{background:var(--ink);color:var(--bg)}.pill.l{border:1.5px solid var(--ink);padding:1px 6px}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th{font-size:12px;color:var(--mute);font-weight:700;text-align:left;padding:7px 6px}
+table:not([data-nosort]) thead th{cursor:pointer;user-select:none;white-space:nowrap}table:not([data-nosort]) thead th:hover,table:not([data-nosort]) thead th:focus-visible{color:var(--ink)}th[aria-sort] .arr{color:var(--team)}
 td{padding:8px 6px;border-top:1px solid var(--rule)}
 td.n,th.n{text-align:right;font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:600;white-space:nowrap}
 .scroll{overflow-x:auto}
@@ -208,7 +209,7 @@ function scheduleStrip(games) {
 
 function quarterTable(b) {
   const row = (side, name) => `<tr><th scope="row">${esc(name)}</th>${["q1", "q2", "q3", "q4"].map((q) => `<td class="n">${b[side][q] || 0}</td>`).join("")}${b[side].ot ? `<td class="n">${b[side].ot}</td>` : ""}<td class="n"><b>${b[side].pts ?? (side === "home" ? b.hs : b.as)}</b></td></tr>`;
-  return `<div class="scroll"><table><thead><tr><th>Team</th><th class="n">1</th><th class="n">2</th><th class="n">3</th><th class="n">4</th>${b.home.ot || b.away.ot ? '<th class="n">OT</th>' : ""}<th class="n">T</th></tr></thead><tbody>${row("away", b.an)}${row("home", b.hn)}</tbody></table></div>`;
+  return `<div class="scroll"><table data-nosort><thead><tr><th>Team</th><th class="n">1</th><th class="n">2</th><th class="n">3</th><th class="n">4</th>${b.home.ot || b.away.ot ? '<th class="n">OT</th>' : ""}<th class="n">T</th></tr></thead><tbody>${row("away", b.an)}${row("home", b.hn)}</tbody></table></div>`;
 }
 
 function leadersFor(b, team) {
@@ -421,7 +422,7 @@ function game(id) {
 function schedulePage() {
   const games = myGames();
   const wk = Math.max(0, D.weeks.findIndex((w) => w.current) - 1);
-  return `<section class="card"><div class="hd"><h2>${esc(T[U].name)} schedule</h2></div><div class="scroll"><table class="stack"><thead><tr><th>Week</th><th>Opponent</th><th>Their record</th><th class="n">Result</th></tr></thead><tbody>
+  return `<section class="card"><div class="hd"><h2>${esc(T[U].name)} schedule</h2></div><div class="scroll"><table class="stack" data-nosort><thead><tr><th>Week</th><th>Opponent</th><th>Their record</th><th class="n">Result</th></tr></thead><tbody>
     ${games.map((g) => `<tr><td>${esc(g.week)}</td><td><span style="display:inline-flex;gap:8px;align-items:center">${badge(g.opp, 26)}<span>${g.home ? "vs" : "at"} <b>${nm(g.opp, g.oppName)}</b></span></span></td><td>${esc(T[g.opp]?.rec || "")}</td><td class="n">${g.final ? `<a href="#game-${esc(g.id)}">${g.us > g.them ? "W" : "L"} ${g.us}–${g.them}</a>` : '<span class="muted">–</span>'}</td></tr>`).join("")}
   </tbody></table></div></section>
   <section class="card"><div class="hd"><h2>National scoreboard</h2><label class="note">Week <select id="wkSel">${D.weeks.map((w, i) => `<option value="${i}" ${i === wk ? "selected" : ""}>${esc(w.label)}</option>`).join("")}</select></label></div><div id="board"></div></section>`;
@@ -483,7 +484,7 @@ function awardsCard() {
   const cell = (x) => x ? `<span style="display:inline-flex;gap:8px;align-items:flex-start">${badge(x.t, 24)}<span><b${x.t === U ? ' style="color:var(--team)"' : ""}>${esc(x.n)}</b> <span class="muted">${esc(x.pos)}, ${esc(x.s)}</span><div class="note">${esc(x.res)}</div><div style="font-size:13px">${esc(x.line)}</div></span></span>` : "";
   return `<section class="card" aria-label="Players of the week"><div class="hd"><h2>Players of the week</h2><select id="awardSel" aria-label="Week">${W.map((w) => `<option value="${w.week}" ${w === wk ? "selected" : ""}>${esc(w.label)}</option>`).join("")}</select></div>
     <p class="note" style="margin-top:0">${mineAll.length ? `${esc(T[U].name)} this season: ${mineAll.map((x) => `${esc(x.n)} (${esc(x.label)}, ${x.conf === "National" ? "national " : esc(x.conf) + " "}${x.type === "off" ? "offense" : "defense"})`).join("; ")}.` : `No ${esc(T[U].name)} player has won one yet this season.`}</p>
-    <div class="scroll"><table class="stack"><thead><tr><th>Award</th><th>Offense</th><th>Defense</th></tr></thead><tbody>
+    <div class="scroll"><table class="stack" data-nosort><thead><tr><th>Award</th><th>Offense</th><th>Defense</th></tr></thead><tbody>
     ${confs.map((c) => `<tr${c === "National" || c === T[U].conf ? ' style="background:color-mix(in srgb,var(--team) 7%,transparent)"' : ""}><td><b>${esc(c)}</b></td><td>${cell(wk.list.find((x) => x.conf === c && x.type === "off"))}</td><td>${cell(wk.list.find((x) => x.conf === c && x.type === "def"))}</td></tr>`).join("")}
     </tbody></table></div></section>`;
 }
@@ -642,7 +643,7 @@ function statsPage() {
   return `<section class="card"><div class="hd"><h2>National ranks</h2><span class="note">Among ${natRank("pf", "high")?.of || 0} FBS schools, from every score in the dynasty</span></div>
       ${ranks.map(([l, r, f]) => r ? `<div class="brow" style="grid-template-columns:140px minmax(0,1fr) 120px"><span style="font-size:14px">${l}<div class="note">${esc(f(r.v))}</div></span><div class="bar" title="Rank ${r.rank} of ${r.of}"><i style="width:${((r.of - r.rank + 1) / r.of) * 100}%"></i></div><span class="num" style="font-size:22px">#${r.rank}<span class="muted" style="font-size:14px"> of ${r.of}</span></span></div>` : "").join("")}
       <p class="note" style="margin-bottom:0">Longer bar means better. Yardage, third-down and turnover rankings across the country aren't possible: the sync only has box scores for your games.</p></section>
-    <div class="row"><section class="card" style="flex:1 1 420px"><div class="hd"><h2>Team stats</h2><span class="note">${n} games</span></div><div class="scroll"><table><thead><tr><th></th><th class="n">${esc(T[U].abbr)}</th><th class="n">Opponents</th></tr></thead><tbody>${rows.map(([l, a, b]) => `<tr><td>${l}</td><td class="n">${esc(a)}</td><td class="n">${esc(b)}</td></tr>`).join("")}</tbody></table></div>
+    <div class="row"><section class="card" style="flex:1 1 420px"><div class="hd"><h2>Team stats</h2><span class="note">${n} games</span></div><div class="scroll"><table data-nosort><thead><tr><th></th><th class="n">${esc(T[U].abbr)}</th><th class="n">Opponents</th></tr></thead><tbody>${rows.map(([l, a, b]) => `<tr><td>${l}</td><td class="n">${esc(a)}</td><td class="n">${esc(b)}</td></tr>`).join("")}</tbody></table></div>
       ${skipped.length ? `<p class="note">Opponent columns leave out ${esc(skipped.join(", "))}: the game doesn't record stats for FCS opponents. Opponent turnovers there come from your own interceptions and fumble recoveries.</p>` : ""}
       <p class="note">Red zone counts are as the game reports them; the sync doesn't label them, so treat them as unconfirmed.</p></section>
       <div style="flex:1 1 360px;display:flex;flex-direction:column;gap:24px">
@@ -1030,7 +1031,7 @@ function pyramidPage() {
     const rows = tierTable(tier), up = tiers.find((t) => t.tier === tier.tier - 1), down = tiers.find((t) => t.tier === tier.tier + 1);
     rows.forEach((r) => { if (r.zone === "up" && up) moves.push({ team: r.t.name, from: tier.name, to: up.name, dir: "up" }); if (r.zone === "down" && down) moves.push({ team: r.t.name, from: tier.name, to: down.name, dir: "down" }); });
     return `<section class="card"><div class="hd"><h2>Tier ${tier.tier}: ${esc(tier.name)}</h2><span class="note">${tier.promote ? `Top ${tier.promote} up` : "Top tier"}${tier.relegate ? ` · bottom ${tier.relegate} down` : ""}</span></div>
-      <div class="scroll"><table><thead><tr><th class="n">#</th><th>Team</th><th class="n">Conf</th><th class="n">Win %</th><th class="n">Conf pt diff</th><th class="n">Overall</th><th></th></tr></thead><tbody>
+      <div class="scroll"><table data-nosort><thead><tr><th class="n">#</th><th>Team</th><th class="n">Conf</th><th class="n">Win %</th><th class="n">Conf pt diff</th><th class="n">Overall</th><th></th></tr></thead><tbody>
       ${rows.map((r, i) => `<tr style="${r.t.id === U ? "box-shadow:inset 3px 0 0 var(--team);" : ""}${r.zone ? "background:color-mix(in srgb," + (r.zone === "up" ? "var(--team)" : "var(--opp)") + " 10%,transparent)" : ""}"><td class="n">${i + 1}</td><td><span style="display:inline-flex;gap:8px;align-items:center">${badge(r.t.id, 24)}<b>${esc(r.t.name)}</b></span></td><td class="n">${r.cw}-${r.cl}</td><td class="n">${r.pct == null ? "–" : r.pct.toFixed(3).replace(/^0/, "")}</td><td class="n">${r.pd > 0 ? "+" : ""}${r.pd}</td><td class="n">${esc(r.t.rec || "")}</td><td class="note">${r.zone === "up" ? "▲ Promotion" : r.zone === "down" ? "▼ Relegation" : ""}${r.unresolved ? " · tie unresolved" : ""}</td></tr>`).join("")}
       </tbody></table></div></section>`;
   }).join("");
@@ -1181,6 +1182,29 @@ app.addEventListener("change", (e) => {
   if (e.target.id === "boardWeek") { boardWeek = e.target.value.trim() || boardWeek; route(); }
   if (e.target.id === "boardPhotos" && e.target.files?.length && sample) readBoard(e.target.files);
 });
+// Click (or Enter on) any column header to sort that table; click again to flip. Numbers sort high to low first, text A to Z.
+function sortTable(th) {
+  const table = th.closest("table"), tbody = table?.tBodies[0];
+  if (!tbody || table.hasAttribute("data-nosort")) return;
+  const idx = [...th.parentNode.children].indexOf(th);
+  const val = (tr) => { const t = (tr.children[idx]?.textContent || "").trim().replace(/,/g, ""); const m = t.match(/^[#$]?(-?\d+(?:\.\d+)?)/); return m ? { n: parseFloat(m[1]) } : { s: t.toLowerCase() }; };
+  const rows = [...tbody.rows], numeric = rows.filter((r) => "n" in val(r)).length >= rows.length / 2;
+  const dir = th.getAttribute("aria-sort") === (numeric ? "descending" : "ascending") ? (numeric ? "ascending" : "descending") : (numeric ? "descending" : "ascending");
+  const sign = dir === "ascending" ? 1 : -1;
+  rows.sort((a, b) => {
+    const x = val(a), y = val(b);
+    if (numeric) { const xn = "n" in x ? x.n : null, yn = "n" in y ? y.n : null; if (xn === null) return 1; if (yn === null) return -1; return (xn - yn) * sign; }
+    return (x.s ?? String(x.n)).localeCompare(y.s ?? String(y.n)) * sign;
+  });
+  tbody.append(...rows);
+  th.parentNode.querySelectorAll("th").forEach((h) => { h.removeAttribute("aria-sort"); h.querySelector(".arr")?.remove(); });
+  th.setAttribute("aria-sort", dir);
+  th.insertAdjacentHTML("beforeend", `<span class="arr" aria-hidden="true"> ${dir === "ascending" ? "▲" : "▼"}</span>`);
+}
+app.addEventListener("click", (e) => { const th = e.target.closest("thead th"); if (th && !e.target.closest("button,select,input,a")) sortTable(th); });
+app.addEventListener("keydown", (e) => { const th = e.target.closest("thead th"); if (th && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); sortTable(th); } });
+// Make sortable headers reachable by keyboard after every render.
+new MutationObserver(() => app.querySelectorAll("table:not([data-nosort]) thead th:not([tabindex])").forEach((h) => { h.tabIndex = 0; h.title = "Sort by this column"; })).observe(app, { childList: true, subtree: true });
 app.addEventListener("input", (e) => {
   const is = e.target.closest("[data-intro-stmt]"); if (is && introDoc()) { introDoc().statement = is.value; return; }
   const ia = e.target.closest("[data-intro-ans]"); if (ia && introDoc()) { introDoc().qa[+ia.dataset.introAns].a = ia.value; return; }
