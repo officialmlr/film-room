@@ -88692,18 +88692,1829 @@
         ]
       },
       {
-        "dataset": "recruit_status",
+        "dataset": "top_classes",
         "stage": {
-          "key": "[\"hub\",2026,0,1,14,15]",
-          "label": "Week 14",
+          "key": "[\"hub\",2026,0,1,15,16]",
+          "label": "Conf Championships",
           "year": 2026,
           "phase": "season",
-          "week": 14
+          "week": 15
+        },
+        "classYear": 2026,
+        "state": "available",
+        "finalized": false,
+        "capturedAt": 1796155884056,
+        "recruits": [],
+        "classes": [
+          {
+            "one": 0,
+            "two": 0,
+            "five": 5,
+            "four": 14,
+            "rank": 1,
+            "three": 7,
+            "points": 257.29998779296875,
+            "school": "Ohio State",
+            "teamId": "832438359",
+            "commits": 26,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 3,
+            "four": 16,
+            "rank": 2,
+            "three": 11,
+            "points": 249.79995727539062,
+            "school": "Georgia",
+            "teamId": "832438312",
+            "commits": 30,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 3,
+            "four": 12,
+            "rank": 3,
+            "three": 8,
+            "points": 242.6499786376953,
+            "school": "Michigan",
+            "teamId": "832438339",
+            "commits": 23,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 2,
+            "four": 15,
+            "rank": 4,
+            "three": 1,
+            "points": 233.29998779296875,
+            "school": "Ole Miss",
+            "teamId": "832438363",
+            "commits": 18,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 20,
+            "rank": 5,
+            "three": 5,
+            "points": 233.24998474121094,
+            "school": "Penn State",
+            "teamId": "832438366",
+            "commits": 25,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 15,
+            "rank": 6,
+            "three": 15,
+            "points": 231.0999755859375,
+            "school": "Oregon",
+            "teamId": "832438364",
+            "commits": 30,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 2,
+            "four": 10,
+            "rank": 7,
+            "three": 9,
+            "points": 230.6499786376953,
+            "school": "Texas",
+            "teamId": "832438384",
+            "commits": 21,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 2,
+            "four": 10,
+            "rank": 8,
+            "three": 4,
+            "points": 219.99998474121094,
+            "school": "Alabama",
+            "teamId": "832438274",
+            "commits": 16,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 5,
+            "four": 5,
+            "rank": 9,
+            "three": 3,
+            "points": 215.64999389648438,
+            "school": "Notre Dame",
+            "teamId": "832438357",
+            "commits": 13,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 2,
+            "four": 8,
+            "rank": 10,
+            "three": 5,
+            "points": 211.1999969482422,
+            "school": "LSU",
+            "teamId": "832438333",
+            "commits": 15,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 3,
+            "five": 0,
+            "four": 7,
+            "rank": 11,
+            "three": 11,
+            "points": 203.90000915527344,
+            "school": "Texas Tech",
+            "teamId": "832438387",
+            "commits": 21,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 3,
+            "four": 6,
+            "rank": 12,
+            "three": 4,
+            "points": 203.29998779296875,
+            "school": "Texas A&M",
+            "teamId": "832438385",
+            "commits": 13,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 3,
+            "five": 0,
+            "four": 5,
+            "rank": 13,
+            "three": 18,
+            "points": 200.0500030517578,
+            "school": "UCLA",
+            "teamId": "832438394",
+            "commits": 26,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 1,
+            "four": 8,
+            "rank": 14,
+            "three": 4,
+            "points": 193.4499969482422,
+            "school": "Nebraska",
+            "teamId": "832438348",
+            "commits": 13,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 1,
+            "four": 5,
+            "rank": 15,
+            "three": 9,
+            "points": 192.15000915527344,
+            "school": "Clemson",
+            "teamId": "832438293",
+            "commits": 15,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 1,
+            "four": 7,
+            "rank": 16,
+            "three": 4,
+            "points": 183.95001220703125,
+            "school": "Miami",
+            "teamId": "832438337",
+            "commits": 12,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 17,
+            "three": 28,
+            "points": 177.29998779296875,
+            "school": "Auburn",
+            "teamId": "832438281",
+            "commits": 28,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 1,
+            "four": 7,
+            "rank": 18,
+            "three": 3,
+            "points": 176.90000915527344,
+            "school": "USC",
+            "teamId": "832438398",
+            "commits": 11,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 19,
+            "three": 22,
+            "points": 174.14999389648438,
+            "school": "Colorado",
+            "teamId": "832438295",
+            "commits": 22,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 20,
+            "three": 20,
+            "points": 171.89999389648438,
+            "school": "Missouri",
+            "teamId": "832438344",
+            "commits": 20,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 1,
+            "five": 0,
+            "four": 0,
+            "rank": 21,
+            "three": 19,
+            "points": 171.35000610351562,
+            "school": "NC State",
+            "teamId": "832438347",
+            "commits": 20,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 22,
+            "three": 19,
+            "points": 170.25,
+            "school": "Kentucky",
+            "teamId": "832438328",
+            "commits": 19,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 2,
+            "rank": 23,
+            "three": 13,
+            "points": 168.64999389648438,
+            "school": "TCU",
+            "teamId": "832438381",
+            "commits": 15,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 4,
+            "rank": 24,
+            "three": 9,
+            "points": 168.5500030517578,
+            "school": "Oklahoma",
+            "teamId": "832438360",
+            "commits": 13,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 25,
+            "three": 18,
+            "points": 168.14999389648438,
+            "school": "Wisconsin",
+            "teamId": "832438413",
+            "commits": 18,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 13,
+            "five": 0,
+            "four": 0,
+            "rank": 26,
+            "three": 13,
+            "points": 167.25,
+            "school": "Boise State",
+            "teamId": "832438284",
+            "commits": 26,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 7,
+            "five": 0,
+            "four": 0,
+            "rank": 27,
+            "three": 14,
+            "points": 166.8000030517578,
+            "school": "Vanderbilt",
+            "teamId": "832438404",
+            "commits": 21,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 11,
+            "five": 0,
+            "four": 0,
+            "rank": 28,
+            "three": 13,
+            "points": 166.64999389648438,
+            "school": "Mississippi St",
+            "teamId": "832438343",
+            "commits": 24,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 4,
+            "five": 0,
+            "four": 0,
+            "rank": 29,
+            "three": 15,
+            "points": 166.39999389648438,
+            "school": "Stanford",
+            "teamId": "832438379",
+            "commits": 19,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 30,
+            "three": 17,
+            "points": 165.59999084472656,
+            "school": "Arizona State",
+            "teamId": "832438277",
+            "commits": 17,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 6,
+            "rank": 31,
+            "three": 5,
+            "points": 164.20001220703125,
+            "school": "Washington",
+            "teamId": "832438408",
+            "commits": 11,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 17,
+            "five": 0,
+            "four": 0,
+            "rank": 32,
+            "three": 11,
+            "points": 163.45001220703125,
+            "school": "West Virginia",
+            "teamId": "832438410",
+            "commits": 28,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 33,
+            "three": 16,
+            "points": 162.4499969482422,
+            "school": "Arkansas",
+            "teamId": "832438278",
+            "commits": 16,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 34,
+            "three": 16,
+            "points": 162.4499969482422,
+            "school": "South Carolina",
+            "teamId": "832438377",
+            "commits": 16,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 7,
+            "five": 0,
+            "four": 0,
+            "rank": 35,
+            "three": 12,
+            "points": 161.10000610351562,
+            "school": "Cincinnati",
+            "teamId": "832438292",
+            "commits": 19,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 15,
+            "five": 0,
+            "four": 0,
+            "rank": 36,
+            "three": 10,
+            "points": 159.85000610351562,
+            "school": "Maryland",
+            "teamId": "832438335",
+            "commits": 25,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 14,
+            "five": 0,
+            "four": 0,
+            "rank": 37,
+            "three": 10,
+            "points": 159.5500030517578,
+            "school": "Northwestern",
+            "teamId": "832438356",
+            "commits": 24,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 1,
+            "five": 0,
+            "four": 0,
+            "rank": 38,
+            "three": 14,
+            "points": 157.1999969482422,
+            "school": "Houston",
+            "teamId": "832438317",
+            "commits": 15,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 6,
+            "rank": 39,
+            "three": 4,
+            "points": 156.10000610351562,
+            "school": "Indiana",
+            "teamId": "832438319",
+            "commits": 10,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 13,
+            "five": 0,
+            "four": 0,
+            "rank": 40,
+            "three": 9,
+            "points": 155.60000610351562,
+            "school": "Baylor",
+            "teamId": "832438283",
+            "commits": 22,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 2,
+            "five": 0,
+            "four": 0,
+            "rank": 41,
+            "three": 13,
+            "points": 155.4499969482422,
+            "school": "California",
+            "teamId": "832438289",
+            "commits": 15,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 42,
+            "three": 14,
+            "points": 154.1999969482422,
+            "school": "Virginia",
+            "teamId": "832438405",
+            "commits": 14,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 43,
+            "three": 14,
+            "points": 154.1999969482422,
+            "school": "SMU",
+            "teamId": "832438375",
+            "commits": 14,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 44,
+            "three": 14,
+            "points": 154.1999969482422,
+            "school": "Duke",
+            "teamId": "832438299",
+            "commits": 14,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 1,
+            "five": 0,
+            "four": 0,
+            "rank": 45,
+            "three": 13,
+            "points": 152.4499969482422,
+            "school": "Army",
+            "teamId": "832438280",
+            "commits": 14,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 13,
+            "five": 0,
+            "four": 0,
+            "rank": 46,
+            "three": 8,
+            "points": 151.5500030517578,
+            "school": "Navy",
+            "teamId": "832438346",
+            "commits": 21,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 7,
+            "rank": 47,
+            "three": 2,
+            "points": 150.95001220703125,
+            "school": "Tennessee",
+            "teamId": "832438383",
+            "commits": 9,
+            "userControlled": false
+          },
+          {
+            "one": 6,
+            "two": 9,
+            "five": 0,
+            "four": 0,
+            "rank": 48,
+            "three": 8,
+            "points": 149.65000915527344,
+            "school": "James Madison",
+            "teamId": "832438323",
+            "commits": 23,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 16,
+            "five": 0,
+            "four": 0,
+            "rank": 49,
+            "three": 7,
+            "points": 149.0500030517578,
+            "school": "Arizona",
+            "teamId": "832438276",
+            "commits": 23,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 50,
+            "three": 13,
+            "points": 148.9499969482422,
+            "school": "Virginia Tech",
+            "teamId": "832438406",
+            "commits": 13,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 51,
+            "three": 13,
+            "points": 148.9499969482422,
+            "school": "Syracuse",
+            "teamId": "832438380",
+            "commits": 13,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 1,
+            "five": 0,
+            "four": 3,
+            "rank": 52,
+            "three": 7,
+            "points": 147.89999389648438,
+            "school": "Georgia Tech",
+            "teamId": "832438315",
+            "commits": 11,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 14,
+            "five": 0,
+            "four": 0,
+            "rank": 53,
+            "three": 7,
+            "points": 147.85000610351562,
+            "school": "Boston College",
+            "teamId": "832438285",
+            "commits": 21,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 13,
+            "five": 0,
+            "four": 0,
+            "rank": 54,
+            "three": 7,
+            "points": 147.0500030517578,
+            "school": "Iowa State",
+            "teamId": "832438321",
+            "commits": 20,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 23,
+            "five": 0,
+            "four": 0,
+            "rank": 55,
+            "three": 6,
+            "points": 146.95001220703125,
+            "school": "Kansas State",
+            "teamId": "832438325",
+            "commits": 29,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 6,
+            "rank": 56,
+            "three": 3,
+            "points": 146.95001220703125,
+            "school": "Illinois",
+            "teamId": "832438318",
+            "commits": 9,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 1,
+            "five": 0,
+            "four": 0,
+            "rank": 57,
+            "three": 12,
+            "points": 146.90000915527344,
+            "school": "Oklahoma State",
+            "teamId": "832438361",
+            "commits": 13,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 58,
+            "three": 12,
+            "points": 142.8000030517578,
+            "school": "Purdue",
+            "teamId": "832438368",
+            "commits": 12,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 3,
+            "five": 0,
+            "four": 0,
+            "rank": 59,
+            "three": 10,
+            "points": 141.85000610351562,
+            "school": "Florida State",
+            "teamId": "832438310",
+            "commits": 13,
+            "userControlled": false
+          },
+          {
+            "one": 2,
+            "two": 1,
+            "five": 0,
+            "four": 0,
+            "rank": 60,
+            "three": 10,
+            "points": 137.45001220703125,
+            "school": "Kansas",
+            "teamId": "832438324",
+            "commits": 13,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 10,
+            "five": 0,
+            "four": 0,
+            "rank": 61,
+            "three": 6,
+            "points": 136.75,
+            "school": "North Carolina",
+            "teamId": "832438352",
+            "commits": 16,
+            "userControlled": false
+          },
+          {
+            "one": 2,
+            "two": 12,
+            "five": 0,
+            "four": 0,
+            "rank": 62,
+            "three": 5,
+            "points": 136.09999084472656,
+            "school": "Air Force",
+            "teamId": "832438272",
+            "commits": 19,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 63,
+            "three": 11,
+            "points": 135.75,
+            "school": "Wake Forest",
+            "teamId": "832438407",
+            "commits": 11,
+            "userControlled": false
+          },
+          {
+            "one": 1,
+            "two": 17,
+            "five": 0,
+            "four": 0,
+            "rank": 64,
+            "three": 4,
+            "points": 135.35000610351562,
+            "school": "Fresno State",
+            "teamId": "832438311",
+            "commits": 22,
+            "userControlled": false
+          },
+          {
+            "one": 3,
+            "two": 15,
+            "five": 0,
+            "four": 0,
+            "rank": 65,
+            "three": 4,
+            "points": 134.39999389648438,
+            "school": "USF",
+            "teamId": "832438399",
+            "commits": 22,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 3,
+            "rank": 66,
+            "three": 6,
+            "points": 133.35000610351562,
+            "school": "Michigan State",
+            "teamId": "832438340",
+            "commits": 9,
+            "userControlled": false
+          },
+          {
+            "one": 1,
+            "two": 16,
+            "five": 0,
+            "four": 0,
+            "rank": 67,
+            "three": 3,
+            "points": 128.89999389648438,
+            "school": "UNLV",
+            "teamId": "832438397",
+            "commits": 20,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 7,
+            "five": 0,
+            "four": 0,
+            "rank": 68,
+            "three": 6,
+            "points": 127.74999237060547,
+            "school": "UCF",
+            "teamId": "832438393",
+            "commits": 13,
+            "userControlled": false
+          },
+          {
+            "one": 1,
+            "two": 19,
+            "five": 0,
+            "four": 0,
+            "rank": 69,
+            "three": 2,
+            "points": 125.69998931884766,
+            "school": "Hawai'i",
+            "teamId": "832438316",
+            "commits": 22,
+            "userControlled": false
+          },
+          {
+            "one": 2,
+            "two": 13,
+            "five": 0,
+            "four": 0,
+            "rank": 70,
+            "three": 3,
+            "points": 125.04999542236328,
+            "school": "Troy",
+            "teamId": "832438389",
+            "commits": 18,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 3,
+            "rank": 71,
+            "three": 5,
+            "points": 123.30000305175781,
+            "school": "BYU",
+            "teamId": "832438288",
+            "commits": 8,
+            "userControlled": false
+          },
+          {
+            "one": 6,
+            "two": 22,
+            "five": 0,
+            "four": 0,
+            "rank": 72,
+            "three": 1,
+            "points": 122.54999542236328,
+            "school": "App St.",
+            "teamId": "832438275",
+            "commits": 29,
+            "userControlled": false
+          },
+          {
+            "one": 2,
+            "two": 23,
+            "five": 0,
+            "four": 0,
+            "rank": 73,
+            "three": 1,
+            "points": 122.29999542236328,
+            "school": "Arkansas State",
+            "teamId": "832438279",
+            "commits": 26,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 23,
+            "five": 0,
+            "four": 0,
+            "rank": 74,
+            "three": 1,
+            "points": 121.99999237060547,
+            "school": "Tulane",
+            "teamId": "832438390",
+            "commits": 24,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 20,
+            "five": 0,
+            "four": 0,
+            "rank": 75,
+            "three": 1,
+            "points": 120.39999389648438,
+            "school": "New Mexico",
+            "teamId": "832438350",
+            "commits": 21,
+            "userControlled": false
+          },
+          {
+            "one": 6,
+            "two": 18,
+            "five": 0,
+            "four": 0,
+            "rank": 76,
+            "three": 1,
+            "points": 120.39999389648438,
+            "school": "Louisiana",
+            "teamId": "832438330",
+            "commits": 25,
+            "userControlled": false
+          },
+          {
+            "one": 2,
+            "two": 14,
+            "five": 0,
+            "four": 0,
+            "rank": 77,
+            "three": 2,
+            "points": 120.14999389648438,
+            "school": "Rice",
+            "teamId": "832438369",
+            "commits": 18,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 19,
+            "five": 0,
+            "four": 0,
+            "rank": 78,
+            "three": 1,
+            "points": 119.59999084472656,
+            "school": "FLA Atlantic",
+            "teamId": "832438309",
+            "commits": 20,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 79,
+            "three": 9,
+            "points": 118.5,
+            "school": "Rutgers",
+            "teamId": "832438370",
+            "commits": 9,
+            "userControlled": false
+          },
+          {
+            "one": 4,
+            "two": 5,
+            "five": 0,
+            "four": 0,
+            "rank": 80,
+            "three": 5,
+            "points": 118.09999084472656,
+            "school": "North Texas",
+            "teamId": "832438354",
+            "commits": 14,
+            "userControlled": false
+          },
+          {
+            "one": 1,
+            "two": 27,
+            "five": 0,
+            "four": 0,
+            "rank": 81,
+            "three": 0,
+            "points": 118.05000305175781,
+            "school": "Texas State",
+            "teamId": "832438386",
+            "commits": 28,
+            "userControlled": false
+          },
+          {
+            "one": 3,
+            "two": 16,
+            "five": 0,
+            "four": 0,
+            "rank": 82,
+            "three": 1,
+            "points": 117.49999237060547,
+            "school": "Ga Southern",
+            "teamId": "832438313",
+            "commits": 20,
+            "userControlled": false
+          },
+          {
+            "one": 2,
+            "two": 10,
+            "five": 0,
+            "four": 0,
+            "rank": 83,
+            "three": 3,
+            "points": 117.39999389648438,
+            "school": "UTEP",
+            "teamId": "832438402",
+            "commits": 15,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 25,
+            "five": 0,
+            "four": 0,
+            "rank": 84,
+            "three": 0,
+            "points": 117.29999542236328,
+            "school": "San Diego St.",
+            "teamId": "832438373",
+            "commits": 25,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 25,
+            "five": 0,
+            "four": 0,
+            "rank": 85,
+            "three": 0,
+            "points": 117.29999542236328,
+            "school": "Bowling Green",
+            "teamId": "832438286",
+            "commits": 25,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 25,
+            "five": 0,
+            "four": 0,
+            "rank": 86,
+            "three": 0,
+            "points": 117.29999542236328,
+            "school": "Miami (OH)",
+            "teamId": "832438338",
+            "commits": 25,
+            "userControlled": false
+          },
+          {
+            "one": 3,
+            "two": 22,
+            "five": 0,
+            "four": 0,
+            "rank": 87,
+            "three": 0,
+            "points": 116.69998931884766,
+            "school": "South Alabama",
+            "teamId": "832438376",
+            "commits": 25,
+            "userControlled": false
+          },
+          {
+            "one": 4,
+            "two": 15,
+            "five": 0,
+            "four": 0,
+            "rank": 88,
+            "three": 1,
+            "points": 116.44999694824219,
+            "school": "Nevada",
+            "teamId": "832438349",
+            "commits": 20,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 22,
+            "five": 0,
+            "four": 0,
+            "rank": 89,
+            "three": 0,
+            "points": 116.09999084472656,
+            "school": "NIU",
+            "teamId": "832438355",
+            "commits": 22,
+            "userControlled": false
+          },
+          {
+            "one": 1,
+            "two": 10,
+            "five": 0,
+            "four": 0,
+            "rank": 90,
+            "three": 3,
+            "points": 115.89999389648438,
+            "school": "Temple",
+            "teamId": "832438382",
+            "commits": 14,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 13,
+            "five": 0,
+            "four": 0,
+            "rank": 91,
+            "three": 2,
+            "points": 115.74999237060547,
+            "school": "Delaware",
+            "teamId": "832438298",
+            "commits": 15,
+            "userControlled": false
+          },
+          {
+            "one": 10,
+            "two": 10,
+            "five": 0,
+            "four": 0,
+            "rank": 92,
+            "three": 2,
+            "points": 115.5999984741211,
+            "school": "Marshall",
+            "teamId": "832438334",
+            "commits": 22,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 16,
+            "five": 0,
+            "four": 0,
+            "rank": 93,
+            "three": 1,
+            "points": 115.39999389648438,
+            "school": "Ohio",
+            "teamId": "832438358",
+            "commits": 17,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 1,
+            "five": 0,
+            "four": 2,
+            "rank": 94,
+            "three": 5,
+            "points": 114.70000457763672,
+            "school": "Utah",
+            "teamId": "832438400",
+            "commits": 8,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 19,
+            "five": 0,
+            "four": 0,
+            "rank": 95,
+            "three": 0,
+            "points": 113.49999237060547,
+            "school": "Buffalo",
+            "teamId": "832438287",
+            "commits": 19,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 19,
+            "five": 0,
+            "four": 0,
+            "rank": 96,
+            "three": 0,
+            "points": 113.49999237060547,
+            "school": "Charlotte",
+            "teamId": "832438291",
+            "commits": 19,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 19,
+            "five": 0,
+            "four": 0,
+            "rank": 97,
+            "three": 0,
+            "points": 113.49999237060547,
+            "school": "Southern Miss",
+            "teamId": "832438378",
+            "commits": 19,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 19,
+            "five": 0,
+            "four": 0,
+            "rank": 98,
+            "three": 0,
+            "points": 113.49999237060547,
+            "school": "Sac State",
+            "teamId": "832438371",
+            "commits": 19,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 15,
+            "five": 0,
+            "four": 0,
+            "rank": 99,
+            "three": 1,
+            "points": 113.29999542236328,
+            "school": "Louisiana Tech",
+            "teamId": "832438331",
+            "commits": 16,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 18,
+            "five": 0,
+            "four": 0,
+            "rank": 100,
+            "three": 0,
+            "points": 112.09999084472656,
+            "school": "Old Dominion",
+            "teamId": "832438362",
+            "commits": 18,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 14,
+            "five": 0,
+            "four": 0,
+            "rank": 101,
+            "three": 1,
+            "points": 110.79999542236328,
+            "school": "W. Michigan",
+            "teamId": "832438412",
+            "commits": 15,
+            "userControlled": false
+          },
+          {
+            "one": 3,
+            "two": 10,
+            "five": 0,
+            "four": 0,
+            "rank": 102,
+            "three": 2,
+            "points": 110.44999694824219,
+            "school": "Wyoming",
+            "teamId": "832438414",
+            "commits": 15,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 17,
+            "five": 0,
+            "four": 0,
+            "rank": 103,
+            "three": 0,
+            "points": 110.39999389648438,
+            "school": "Missouri State",
+            "teamId": "832438345",
+            "commits": 17,
+            "userControlled": false
+          },
+          {
+            "one": 2,
+            "two": 10,
+            "five": 0,
+            "four": 0,
+            "rank": 104,
+            "three": 2,
+            "points": 108.94999694824219,
+            "school": "UTSA",
+            "teamId": "832438403",
+            "commits": 14,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 105,
+            "three": 8,
+            "points": 108.44999694824219,
+            "school": "Pittsburgh",
+            "teamId": "832438367",
+            "commits": 8,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 15,
+            "five": 0,
+            "four": 0,
+            "rank": 106,
+            "three": 0,
+            "points": 105.79999542236328,
+            "school": "E. Michigan",
+            "teamId": "832438300",
+            "commits": 15,
+            "userControlled": false
+          },
+          {
+            "one": 2,
+            "two": 14,
+            "five": 0,
+            "four": 0,
+            "rank": 107,
+            "three": 0,
+            "points": 105.54999542236328,
+            "school": "UAB",
+            "teamId": "832438392",
+            "commits": 16,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 1,
+            "rank": 108,
+            "three": 6,
+            "points": 102.3499984741211,
+            "school": "Florida",
+            "teamId": "832438308",
+            "commits": 7,
+            "userControlled": false
+          },
+          {
+            "one": 1,
+            "two": 3,
+            "five": 0,
+            "four": 0,
+            "rank": 109,
+            "three": 5,
+            "points": 99.79999542236328,
+            "school": "Tulsa",
+            "teamId": "832438391",
+            "commits": 9,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 5,
+            "five": 0,
+            "four": 0,
+            "rank": 110,
+            "three": 4,
+            "points": 98.5999984741211,
+            "school": "NDSU",
+            "teamId": "832438353",
+            "commits": 9,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 111,
+            "three": 7,
+            "points": 97.3499984741211,
+            "school": "Oregon State",
+            "teamId": "832438365",
+            "commits": 7,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 112,
+            "three": 7,
+            "points": 97.3499984741211,
+            "school": "Louisville",
+            "teamId": "832438332",
+            "commits": 7,
+            "userControlled": false
+          },
+          {
+            "one": 10,
+            "two": 9,
+            "five": 0,
+            "four": 0,
+            "rank": 113,
+            "three": 0,
+            "points": 96.25,
+            "school": "FIU",
+            "teamId": "832438307",
+            "commits": 19,
+            "userControlled": true
+          },
+          {
+            "one": 2,
+            "two": 11,
+            "five": 0,
+            "four": 0,
+            "rank": 114,
+            "three": 0,
+            "points": 94.9000015258789,
+            "school": "Toledo",
+            "teamId": "832438388",
+            "commits": 13,
+            "userControlled": false
+          },
+          {
+            "one": 2,
+            "two": 5,
+            "five": 0,
+            "four": 0,
+            "rank": 115,
+            "three": 3,
+            "points": 93.55000305175781,
+            "school": "Liberty",
+            "teamId": "832438329",
+            "commits": 10,
+            "userControlled": false
+          },
+          {
+            "one": 1,
+            "two": 11,
+            "five": 0,
+            "four": 0,
+            "rank": 116,
+            "three": 0,
+            "points": 92.8499984741211,
+            "school": "Massachusetts",
+            "teamId": "832438396",
+            "commits": 12,
+            "userControlled": false
+          },
+          {
+            "one": 1,
+            "two": 5,
+            "five": 0,
+            "four": 0,
+            "rank": 117,
+            "three": 3,
+            "points": 90.5,
+            "school": "Utah State",
+            "teamId": "832438401",
+            "commits": 9,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 11,
+            "five": 0,
+            "four": 0,
+            "rank": 118,
+            "three": 0,
+            "points": 90.5,
+            "school": "New Mexico St.",
+            "teamId": "832438351",
+            "commits": 11,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 11,
+            "five": 0,
+            "four": 0,
+            "rank": 119,
+            "three": 0,
+            "points": 90.5,
+            "school": "Georgia State",
+            "teamId": "832438314",
+            "commits": 11,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 1,
+            "rank": 120,
+            "three": 5,
+            "points": 90.3499984741211,
+            "school": "Iowa",
+            "teamId": "832438320",
+            "commits": 6,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 7,
+            "five": 0,
+            "four": 0,
+            "rank": 121,
+            "three": 2,
+            "points": 88.94999694824219,
+            "school": "W. Kentucky",
+            "teamId": "832438411",
+            "commits": 9,
+            "userControlled": false
+          },
+          {
+            "one": 1,
+            "two": 10,
+            "five": 0,
+            "four": 0,
+            "rank": 122,
+            "three": 0,
+            "points": 87.79999542236328,
+            "school": "MTSU",
+            "teamId": "832438341",
+            "commits": 11,
+            "userControlled": false
+          },
+          {
+            "one": 2,
+            "two": 9,
+            "five": 0,
+            "four": 0,
+            "rank": 123,
+            "three": 0,
+            "points": 84.75,
+            "school": "Sam Houston",
+            "teamId": "832438372",
+            "commits": 11,
+            "userControlled": false
+          },
+          {
+            "one": 1,
+            "two": 7,
+            "five": 0,
+            "four": 0,
+            "rank": 124,
+            "three": 1,
+            "points": 80.6500015258789,
+            "school": "San Jose State",
+            "teamId": "832438374",
+            "commits": 9,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 7,
+            "five": 0,
+            "four": 0,
+            "rank": 125,
+            "three": 1,
+            "points": 77.30000305175781,
+            "school": "C. Carolina",
+            "teamId": "832438294",
+            "commits": 8,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 126,
+            "three": 5,
+            "points": 72.44999694824219,
+            "school": "Washington St.",
+            "teamId": "832438409",
+            "commits": 5,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 127,
+            "three": 5,
+            "points": 72.44999694824219,
+            "school": "Memphis",
+            "teamId": "832438336",
+            "commits": 5,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 128,
+            "three": 5,
+            "points": 72.44999694824219,
+            "school": "East Carolina",
+            "teamId": "832438301",
+            "commits": 5,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 6,
+            "five": 0,
+            "four": 0,
+            "rank": 129,
+            "three": 1,
+            "points": 69.9000015258789,
+            "school": "Colorado State",
+            "teamId": "832438296",
+            "commits": 7,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 6,
+            "five": 0,
+            "four": 0,
+            "rank": 130,
+            "three": 1,
+            "points": 69.9000015258789,
+            "school": "Jax State",
+            "teamId": "832438322",
+            "commits": 7,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 7,
+            "five": 0,
+            "four": 0,
+            "rank": 131,
+            "three": 0,
+            "points": 64.9000015258789,
+            "school": "Kennesaw St.",
+            "teamId": "832438326",
+            "commits": 7,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 6,
+            "five": 0,
+            "four": 0,
+            "rank": 132,
+            "three": 0,
+            "points": 56.900001525878906,
+            "school": "Ball State",
+            "teamId": "832438282",
+            "commits": 6,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 2,
+            "five": 0,
+            "four": 0,
+            "rank": 133,
+            "three": 2,
+            "points": 49.150001525878906,
+            "school": "C. Michigan",
+            "teamId": "832438290",
+            "commits": 4,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 3,
+            "five": 0,
+            "four": 0,
+            "rank": 134,
+            "three": 0,
+            "points": 29.700000762939453,
+            "school": "UL Monroe",
+            "teamId": "832438395",
+            "commits": 3,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 1,
+            "rank": 135,
+            "three": 0,
+            "points": 20,
+            "school": "Minnesota",
+            "teamId": "832438342",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 2,
+            "five": 0,
+            "four": 0,
+            "rank": 136,
+            "three": 0,
+            "points": 19.899999618530273,
+            "school": "Kent State",
+            "teamId": "832438327",
+            "commits": 2,
+            "userControlled": false
+          },
+          {
+            "one": 2,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 137,
+            "three": 0,
+            "points": 9.949999809265137,
+            "school": "UConn",
+            "teamId": "832438297",
+            "commits": 2,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 138,
+            "three": 0,
+            "points": 0,
+            "school": "Akron",
+            "teamId": "832438273",
+            "commits": 0,
+            "userControlled": false
+          }
+        ]
+      },
+      {
+        "dataset": "recruit_status",
+        "stage": {
+          "key": "[\"hub\",2026,0,1,15,16]",
+          "label": "Conf Championships",
+          "year": 2026,
+          "phase": "season",
+          "week": 15
         },
         "classYear": null,
         "state": "available",
         "finalized": false,
-        "capturedAt": 1796155545574,
+        "capturedAt": 1796155887301,
         "recruits": [],
         "classes": [],
         "status": [
@@ -88858,7 +90669,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:16"
           },
           {
@@ -89220,7 +91031,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:54"
           },
           {
@@ -89244,7 +91055,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Tennessee",
               "logoId": "101",
@@ -89254,7 +91065,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:58"
           },
           {
@@ -89312,7 +91123,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Texas A&M",
               "logoId": "103",
@@ -89488,7 +91299,7 @@
             "recruitId": "rank:84"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Clemson",
               "logoId": "21",
@@ -89498,7 +91309,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "LSU",
               "logoId": "54",
@@ -89556,8 +91367,14 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:93"
+            "stage": 4,
+            "school": {
+              "name": "USC",
+              "logoId": "116",
+              "gameplayTeamId": "1216"
+            },
+            "recruitId": "rank:93",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -89574,7 +91391,7 @@
             "recruitId": "rank:95"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Oregon",
               "logoId": "83",
@@ -89584,8 +91401,14 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 3,
-            "recruitId": "rank:97"
+            "stage": 5,
+            "school": {
+              "name": "Oregon",
+              "logoId": "83",
+              "gameplayTeamId": "1183"
+            },
+            "recruitId": "rank:97",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
@@ -89616,8 +91439,14 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:102"
+            "stage": 4,
+            "school": {
+              "name": "Clemson",
+              "logoId": "21",
+              "gameplayTeamId": "1121"
+            },
+            "recruitId": "rank:102",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -89644,15 +91473,21 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 3,
-            "recruitId": "rank:106"
+            "stage": 5,
+            "school": {
+              "name": "LSU",
+              "logoId": "54",
+              "gameplayTeamId": "1154"
+            },
+            "recruitId": "rank:106",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
             "recruitId": "rank:107"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Notre Dame",
               "logoId": "76",
@@ -89880,7 +91715,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Penn State",
               "logoId": "85",
@@ -89936,7 +91771,7 @@
             "recruitId": "rank:142"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:143"
           },
           {
@@ -90010,12 +91845,18 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:151"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:152"
+            "stage": 4,
+            "school": {
+              "name": "Georgia",
+              "logoId": "34",
+              "gameplayTeamId": "1134"
+            },
+            "recruitId": "rank:152",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -90098,7 +91939,7 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:161"
           },
           {
@@ -90116,7 +91957,7 @@
             "recruitId": "rank:163"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Nebraska",
               "logoId": "68",
@@ -90126,7 +91967,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:165"
           },
           {
@@ -90214,7 +92055,7 @@
             "recruitId": "rank:174"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Ole Miss",
               "logoId": "82",
@@ -90224,8 +92065,14 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:176"
+            "stage": 4,
+            "school": {
+              "name": "Texas",
+              "logoId": "102",
+              "gameplayTeamId": "1202"
+            },
+            "recruitId": "rank:176",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -90268,7 +92115,7 @@
             "committedSince": "2026 Wk 5"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Ole Miss",
               "logoId": "82",
@@ -90296,7 +92143,7 @@
             "recruitId": "rank:184"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:185"
           },
           {
@@ -90440,7 +92287,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Penn State",
               "logoId": "85",
@@ -90484,7 +92331,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:208"
           },
           {
@@ -90532,8 +92379,14 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:214"
+            "stage": 4,
+            "school": {
+              "name": "Alabama",
+              "logoId": "2",
+              "gameplayTeamId": "1102"
+            },
+            "recruitId": "rank:214",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -90560,7 +92413,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:218"
           },
           {
@@ -90612,8 +92465,14 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:225"
+            "stage": 4,
+            "school": {
+              "name": "Penn State",
+              "logoId": "85",
+              "gameplayTeamId": "1185"
+            },
+            "recruitId": "rank:225",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -90710,8 +92569,14 @@
             "recruitId": "rank:238"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:239"
+            "stage": 4,
+            "school": {
+              "name": "Texas",
+              "logoId": "102",
+              "gameplayTeamId": "1202"
+            },
+            "recruitId": "rank:239",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -90808,7 +92673,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Oklahoma",
               "logoId": "79",
@@ -90956,8 +92821,14 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 3,
-            "recruitId": "rank:266"
+            "stage": 5,
+            "school": {
+              "name": "TCU",
+              "logoId": "99",
+              "gameplayTeamId": "1199"
+            },
+            "recruitId": "rank:266",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -90970,7 +92841,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Texas Tech",
               "logoId": "105",
@@ -91010,11 +92881,11 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:272"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:273"
           },
           {
@@ -91048,11 +92919,11 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:277"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Alabama",
               "logoId": "2",
@@ -91062,7 +92933,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:279"
           },
           {
@@ -91134,7 +93005,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:288"
           },
           {
@@ -91186,7 +93057,7 @@
             "recruitId": "rank:297"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:298"
           },
           {
@@ -91262,7 +93133,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:308"
           },
           {
@@ -91318,7 +93189,7 @@
             "recruitId": "rank:315"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:316"
           },
           {
@@ -91366,15 +93237,27 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:322"
+            "stage": 4,
+            "school": {
+              "name": "Georgia",
+              "logoId": "34",
+              "gameplayTeamId": "1134"
+            },
+            "recruitId": "rank:322",
+            "committedSince": "2026 Wk 16"
+          },
+          {
+            "stage": 4,
+            "school": {
+              "name": "Georgia",
+              "logoId": "34",
+              "gameplayTeamId": "1134"
+            },
+            "recruitId": "rank:323",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 2,
-            "recruitId": "rank:323"
-          },
-          {
-            "stage": 1,
             "recruitId": "rank:324"
           },
           {
@@ -91388,7 +93271,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:326"
           },
           {
@@ -91502,7 +93385,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:341"
           },
           {
@@ -91524,7 +93407,7 @@
             "recruitId": "rank:344"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Oklahoma",
               "logoId": "79",
@@ -91558,7 +93441,7 @@
             "recruitId": "rank:348"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:349"
           },
           {
@@ -91586,7 +93469,7 @@
             "recruitId": "rank:352"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Iowa State",
               "logoId": "43",
@@ -91596,11 +93479,11 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:354"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:355"
           },
           {
@@ -91624,7 +93507,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:358"
           },
           {
@@ -91646,8 +93529,14 @@
             "recruitId": "rank:361"
           },
           {
-            "stage": 3,
-            "recruitId": "rank:362"
+            "stage": 5,
+            "school": {
+              "name": "Colorado",
+              "logoId": "23",
+              "gameplayTeamId": "1123"
+            },
+            "recruitId": "rank:362",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
@@ -91708,7 +93597,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:370"
           },
           {
@@ -91796,7 +93685,7 @@
             "recruitId": "rank:382"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:383"
           },
           {
@@ -91834,7 +93723,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "LSU",
               "logoId": "54",
@@ -91864,7 +93753,7 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Pittsburgh",
               "logoId": "86",
@@ -91932,7 +93821,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:399"
           },
           {
@@ -91986,7 +93875,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Auburn",
               "logoId": "9",
@@ -92068,11 +93957,11 @@
             "recruitId": "rank:414"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:415"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:416"
           },
           {
@@ -92254,7 +94143,7 @@
             "recruitId": "rank:438"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:439"
           },
           {
@@ -92318,7 +94207,7 @@
             "committedSince": "2026 Wk 5"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:446"
           },
           {
@@ -92344,7 +94233,7 @@
             "recruitId": "rank:450"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:451"
           },
           {
@@ -92386,8 +94275,14 @@
             "committedSince": "2026 Wk 4"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:457"
+            "stage": 5,
+            "school": {
+              "name": "Clemson",
+              "logoId": "21",
+              "gameplayTeamId": "1121"
+            },
+            "recruitId": "rank:457",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -92536,7 +94431,7 @@
             "recruitId": "rank:474"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:475"
           },
           {
@@ -92544,7 +94439,7 @@
             "recruitId": "rank:476"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "LSU",
               "logoId": "54",
@@ -92596,8 +94491,14 @@
             "recruitId": "rank:483"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:484"
+            "stage": 5,
+            "school": {
+              "name": "Wisconsin",
+              "logoId": "131",
+              "gameplayTeamId": "1231"
+            },
+            "recruitId": "rank:484",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -92626,8 +94527,14 @@
             "recruitId": "rank:489"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:490"
+            "stage": 4,
+            "school": {
+              "name": "Maryland",
+              "logoId": "56",
+              "gameplayTeamId": "1156"
+            },
+            "recruitId": "rank:490",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -92668,7 +94575,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Texas",
               "logoId": "102",
@@ -92698,7 +94605,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Texas Tech",
               "logoId": "105",
@@ -92708,7 +94615,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:500"
           },
           {
@@ -92764,7 +94671,7 @@
             "committedSince": "2026 Wk 4"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Stanford",
               "logoId": "97",
@@ -92788,16 +94695,22 @@
             "recruitId": "rank:510"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:511"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:512"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:513"
+            "stage": 4,
+            "school": {
+              "name": "Virginia Tech",
+              "logoId": "124",
+              "gameplayTeamId": "1224"
+            },
+            "recruitId": "rank:513",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -92840,7 +94753,7 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Rutgers",
               "logoId": "89",
@@ -92962,11 +94875,17 @@
             "recruitId": "rank:534"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:535"
+            "stage": 4,
+            "school": {
+              "name": "Boise State",
+              "logoId": "12",
+              "gameplayTeamId": "1112"
+            },
+            "recruitId": "rank:535",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Oklahoma",
               "logoId": "79",
@@ -93010,8 +94929,14 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:541"
+            "stage": 4,
+            "school": {
+              "name": "Indiana",
+              "logoId": "41",
+              "gameplayTeamId": "1141"
+            },
+            "recruitId": "rank:541",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -93048,7 +94973,7 @@
             "recruitId": "rank:545"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Kentucky",
               "logoId": "49",
@@ -93058,8 +94983,14 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:547"
+            "stage": 4,
+            "school": {
+              "name": "UCLA",
+              "logoId": "112",
+              "gameplayTeamId": "1212"
+            },
+            "recruitId": "rank:547",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -93076,8 +95007,14 @@
             "recruitId": "rank:549"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:550"
+            "stage": 4,
+            "school": {
+              "name": "UCLA",
+              "logoId": "112",
+              "gameplayTeamId": "1212"
+            },
+            "recruitId": "rank:550",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -93134,7 +95071,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Texas A&M",
               "logoId": "103",
@@ -93228,7 +95165,7 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "California",
               "logoId": "17",
@@ -93258,7 +95195,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:570"
           },
           {
@@ -93272,7 +95209,7 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Clemson",
               "logoId": "21",
@@ -93398,16 +95335,28 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:587"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:588"
+            "stage": 4,
+            "school": {
+              "name": "UCLA",
+              "logoId": "112",
+              "gameplayTeamId": "1212"
+            },
+            "recruitId": "rank:588",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:589"
+            "stage": 4,
+            "school": {
+              "name": "Maryland",
+              "logoId": "56",
+              "gameplayTeamId": "1156"
+            },
+            "recruitId": "rank:589",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -93434,7 +95383,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:593"
           },
           {
@@ -93448,7 +95397,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:595"
           },
           {
@@ -93462,7 +95411,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:597"
           },
           {
@@ -93486,11 +95435,11 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:600"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:601"
           },
           {
@@ -93528,7 +95477,7 @@
             "recruitId": "rank:605"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Virginia Tech",
               "logoId": "124",
@@ -93622,7 +95571,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:616"
           },
           {
@@ -93718,7 +95667,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Texas Tech",
               "logoId": "105",
@@ -93930,7 +95879,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Kentucky",
               "logoId": "49",
@@ -94016,7 +95965,7 @@
             "recruitId": "rank:661"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:662"
           },
           {
@@ -94044,8 +95993,14 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:666"
+            "stage": 4,
+            "school": {
+              "name": "Virginia",
+              "logoId": "123",
+              "gameplayTeamId": "1223"
+            },
+            "recruitId": "rank:666",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -94152,7 +96107,7 @@
             "recruitId": "rank:680"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Oregon",
               "logoId": "83",
@@ -94252,8 +96207,14 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:691"
+            "stage": 4,
+            "school": {
+              "name": "Texas A&M",
+              "logoId": "103",
+              "gameplayTeamId": "1203"
+            },
+            "recruitId": "rank:691",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -94290,11 +96251,11 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:696"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Auburn",
               "logoId": "9",
@@ -94328,7 +96289,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:701"
           },
           {
@@ -94446,11 +96407,17 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:714"
+            "stage": 4,
+            "school": {
+              "name": "Alabama",
+              "logoId": "2",
+              "gameplayTeamId": "1102"
+            },
+            "recruitId": "rank:714",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:715"
           },
           {
@@ -94532,7 +96499,7 @@
             "recruitId": "rank:724"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Virginia Tech",
               "logoId": "124",
@@ -94542,7 +96509,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Rutgers",
               "logoId": "89",
@@ -94592,7 +96559,7 @@
             "committedSince": "2026 Wk 5"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "SMU",
               "logoId": "93",
@@ -94602,8 +96569,14 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:732"
+            "stage": 4,
+            "school": {
+              "name": "Oklahoma State",
+              "logoId": "80",
+              "gameplayTeamId": "1180"
+            },
+            "recruitId": "rank:732",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -94676,8 +96649,14 @@
             "committedSince": "2026 Wk 5"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:740"
+            "stage": 4,
+            "school": {
+              "name": "Wisconsin",
+              "logoId": "131",
+              "gameplayTeamId": "1231"
+            },
+            "recruitId": "rank:740",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -94744,7 +96723,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Georgia Tech",
               "logoId": "37",
@@ -94802,7 +96781,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:755"
           },
           {
@@ -94944,7 +96923,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Michigan State",
               "logoId": "61",
@@ -94974,7 +96953,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:774"
           },
           {
@@ -95046,7 +97025,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "California",
               "logoId": "17",
@@ -95184,7 +97163,7 @@
             "recruitId": "rank:797"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Wake Forest",
               "logoId": "125",
@@ -95194,7 +97173,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Washington St.",
               "logoId": "127",
@@ -95224,8 +97203,14 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:802"
+            "stage": 4,
+            "school": {
+              "name": "Wisconsin",
+              "logoId": "131",
+              "gameplayTeamId": "1231"
+            },
+            "recruitId": "rank:802",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -95302,7 +97287,7 @@
             "committedSince": "2026 Wk 5"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:811"
           },
           {
@@ -95336,7 +97321,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:815"
           },
           {
@@ -95380,7 +97365,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:820"
           },
           {
@@ -95424,8 +97409,14 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:825"
+            "stage": 4,
+            "school": {
+              "name": "NC State",
+              "logoId": "67",
+              "gameplayTeamId": "1167"
+            },
+            "recruitId": "rank:825",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -95448,7 +97439,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:828"
           },
           {
@@ -95678,7 +97669,7 @@
             "committedSince": "2026 Wk 4"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:854"
           },
           {
@@ -95702,11 +97693,11 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:857"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Louisville",
               "logoId": "53",
@@ -95796,7 +97787,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Duke",
               "logoId": "26",
@@ -95896,7 +97887,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:877"
           },
           {
@@ -96170,7 +98161,7 @@
             "committedSince": "2026 Wk 5"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:905"
           },
           {
@@ -96204,8 +98195,14 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:909"
+            "stage": 4,
+            "school": {
+              "name": "Michigan",
+              "logoId": "60",
+              "gameplayTeamId": "1160"
+            },
+            "recruitId": "rank:909",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -96278,7 +98275,7 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Rutgers",
               "logoId": "89",
@@ -96556,7 +98553,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:946"
           },
           {
@@ -97142,7 +99139,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1007"
           },
           {
@@ -97322,7 +99319,7 @@
             "recruitId": "rank:1027"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Arizona State",
               "logoId": "5",
@@ -97452,7 +99449,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:1041"
           },
           {
@@ -97628,8 +99625,14 @@
             "recruitId": "rank:1060"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1061"
+            "stage": 4,
+            "school": {
+              "name": "Maryland",
+              "logoId": "56",
+              "gameplayTeamId": "1156"
+            },
+            "recruitId": "rank:1061",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -97808,8 +99811,14 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1082"
+            "stage": 4,
+            "school": {
+              "name": "Liberty",
+              "logoId": "50",
+              "gameplayTeamId": "1150"
+            },
+            "recruitId": "rank:1082",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 4,
@@ -97872,7 +99881,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "UNLV",
               "logoId": "115",
@@ -97882,11 +99891,17 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1090"
+            "stage": 4,
+            "school": {
+              "name": "Memphis",
+              "logoId": "57",
+              "gameplayTeamId": "1157"
+            },
+            "recruitId": "rank:1090",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Stanford",
               "logoId": "97",
@@ -98186,7 +100201,7 @@
             "recruitId": "rank:1123"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "SMU",
               "logoId": "93",
@@ -98270,7 +100285,7 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Purdue",
               "logoId": "87",
@@ -98580,7 +100595,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Louisville",
               "logoId": "53",
@@ -98828,7 +100843,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Colorado",
               "logoId": "23",
@@ -99262,8 +101277,14 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1240"
+            "stage": 5,
+            "school": {
+              "name": "Texas",
+              "logoId": "102",
+              "gameplayTeamId": "1202"
+            },
+            "recruitId": "rank:1240",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
@@ -99328,7 +101349,7 @@
             "recruitId": "rank:1248"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1249"
           },
           {
@@ -99578,12 +101599,18 @@
             "committedSince": "2026 Wk 5"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1277"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1278"
+            "stage": 4,
+            "school": {
+              "name": "Washington",
+              "logoId": "126",
+              "gameplayTeamId": "1226"
+            },
+            "recruitId": "rank:1278",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -99626,7 +101653,7 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Kentucky",
               "logoId": "49",
@@ -99636,7 +101663,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1284"
           },
           {
@@ -100018,7 +102045,7 @@
             "recruitId": "rank:1323"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Arkansas",
               "logoId": "6",
@@ -100136,7 +102163,7 @@
             "recruitId": "rank:1336"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Air Force",
               "logoId": "0",
@@ -100190,7 +102217,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1343"
           },
           {
@@ -100294,8 +102321,14 @@
             "recruitId": "rank:1356"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1357"
+            "stage": 4,
+            "school": {
+              "name": "E. Michigan",
+              "logoId": "27",
+              "gameplayTeamId": "1127"
+            },
+            "recruitId": "rank:1357",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -100308,7 +102341,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Charlotte",
               "logoId": "19",
@@ -100322,7 +102355,7 @@
             "recruitId": "rank:1360"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1361"
           },
           {
@@ -100344,7 +102377,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1365"
           },
           {
@@ -100406,7 +102439,7 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "MTSU",
               "logoId": "62",
@@ -100430,7 +102463,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Kansas State",
               "logoId": "47",
@@ -100440,7 +102473,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Boston College",
               "logoId": "13",
@@ -100450,7 +102483,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Hawai'i",
               "logoId": "38",
@@ -100516,7 +102549,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1387"
           },
           {
@@ -100530,8 +102563,14 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1389"
+            "stage": 4,
+            "school": {
+              "name": "App St.",
+              "logoId": "3",
+              "gameplayTeamId": "1103"
+            },
+            "recruitId": "rank:1389",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 4,
@@ -100544,7 +102583,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:1391"
           },
           {
@@ -100552,7 +102591,7 @@
             "recruitId": "rank:1392"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Stanford",
               "logoId": "97",
@@ -100630,7 +102669,7 @@
             "recruitId": "rank:1401"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1402"
           },
           {
@@ -100668,7 +102707,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1407"
           },
           {
@@ -100692,8 +102731,14 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1410"
+            "stage": 4,
+            "school": {
+              "name": "Nevada",
+              "logoId": "69",
+              "gameplayTeamId": "1169"
+            },
+            "recruitId": "rank:1410",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -100706,8 +102751,14 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1412"
+            "stage": 4,
+            "school": {
+              "name": "Louisiana Tech",
+              "logoId": "52",
+              "gameplayTeamId": "1152"
+            },
+            "recruitId": "rank:1412",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -100724,8 +102775,14 @@
             "recruitId": "rank:1414"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1415"
+            "stage": 4,
+            "school": {
+              "name": "James Madison",
+              "logoId": "45",
+              "gameplayTeamId": "1145"
+            },
+            "recruitId": "rank:1415",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
@@ -100800,7 +102857,7 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Boston College",
               "logoId": "13",
@@ -100926,7 +102983,7 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1440"
           },
           {
@@ -100970,11 +103027,17 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:1445"
+            "stage": 4,
+            "school": {
+              "name": "UCLA",
+              "logoId": "112",
+              "gameplayTeamId": "1212"
+            },
+            "recruitId": "rank:1445",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Marshall",
               "logoId": "55",
@@ -101010,8 +103073,14 @@
             "recruitId": "rank:1451"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1452"
+            "stage": 4,
+            "school": {
+              "name": "Northwestern",
+              "logoId": "75",
+              "gameplayTeamId": "1175"
+            },
+            "recruitId": "rank:1452",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -101092,7 +103161,7 @@
             "committedSince": "2026 Wk 5"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Rice",
               "logoId": "88",
@@ -101106,7 +103175,7 @@
             "recruitId": "rank:1463"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1464"
           },
           {
@@ -101192,8 +103261,14 @@
             "recruitId": "rank:1474"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1475"
+            "stage": 4,
+            "school": {
+              "name": "Wyoming",
+              "logoId": "132",
+              "gameplayTeamId": "1232"
+            },
+            "recruitId": "rank:1475",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -101236,12 +103311,18 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1480"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1481"
+            "stage": 4,
+            "school": {
+              "name": "South Alabama",
+              "logoId": "94",
+              "gameplayTeamId": "1194"
+            },
+            "recruitId": "rank:1481",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -101324,7 +103405,7 @@
             "recruitId": "rank:1492"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1493"
           },
           {
@@ -101350,11 +103431,11 @@
             "recruitId": "rank:1497"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1498"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1499"
           },
           {
@@ -101430,7 +103511,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "UNLV",
               "logoId": "115",
@@ -101444,15 +103525,21 @@
             "recruitId": "rank:1513"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1514"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1515"
+            "stage": 4,
+            "school": {
+              "name": "Toledo",
+              "logoId": "106",
+              "gameplayTeamId": "1206"
+            },
+            "recruitId": "rank:1515",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "UAB",
               "logoId": "110",
@@ -101462,7 +103549,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1517"
           },
           {
@@ -101534,7 +103621,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1526"
           },
           {
@@ -101562,7 +103649,7 @@
             "recruitId": "rank:1529"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Stanford",
               "logoId": "97",
@@ -101620,7 +103707,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1537"
           },
           {
@@ -101642,7 +103729,7 @@
             "recruitId": "rank:1540"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1541"
           },
           {
@@ -101788,7 +103875,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1558"
           },
           {
@@ -101810,8 +103897,14 @@
             "recruitId": "rank:1561"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1562"
+            "stage": 4,
+            "school": {
+              "name": "Temple",
+              "logoId": "100",
+              "gameplayTeamId": "1200"
+            },
+            "recruitId": "rank:1562",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -101916,7 +104009,7 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "C. Michigan",
               "logoId": "18",
@@ -102040,11 +104133,11 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1591"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "FLA Atlantic",
               "logoId": "31",
@@ -102062,11 +104155,17 @@
             "recruitId": "rank:1594"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1595"
+            "stage": 4,
+            "school": {
+              "name": "E. Michigan",
+              "logoId": "27",
+              "gameplayTeamId": "1127"
+            },
+            "recruitId": "rank:1595",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Buffalo",
               "logoId": "15",
@@ -102090,7 +104189,7 @@
             "recruitId": "rank:1598"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1599"
           },
           {
@@ -102118,11 +104217,11 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1603"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1604"
           },
           {
@@ -102182,7 +104281,7 @@
             "recruitId": "rank:1612"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1613"
           },
           {
@@ -102364,7 +104463,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Texas State",
               "logoId": "104",
@@ -102442,7 +104541,7 @@
             "committedSince": "2026 Wk 5"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Buffalo",
               "logoId": "15",
@@ -102528,7 +104627,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Buffalo",
               "logoId": "15",
@@ -102548,7 +104647,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1658"
           },
           {
@@ -102678,7 +104777,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1674"
           },
           {
@@ -102692,15 +104791,15 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1676"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1677"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Boston College",
               "logoId": "13",
@@ -102710,8 +104809,14 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1679"
+            "stage": 4,
+            "school": {
+              "name": "Jax State",
+              "logoId": "44",
+              "gameplayTeamId": "1144"
+            },
+            "recruitId": "rank:1679",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -102734,7 +104839,7 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1682"
           },
           {
@@ -102752,7 +104857,7 @@
             "recruitId": "rank:1684"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:1685"
           },
           {
@@ -102780,7 +104885,7 @@
             "recruitId": "rank:1688"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1689"
           },
           {
@@ -102798,12 +104903,24 @@
             "recruitId": "rank:1691"
           },
           {
-            "stage": 3,
-            "recruitId": "rank:1692"
+            "stage": 5,
+            "school": {
+              "name": "Toledo",
+              "logoId": "106",
+              "gameplayTeamId": "1206"
+            },
+            "recruitId": "rank:1692",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1693"
+            "stage": 4,
+            "school": {
+              "name": "Boise State",
+              "logoId": "12",
+              "gameplayTeamId": "1112"
+            },
+            "recruitId": "rank:1693",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -102820,7 +104937,7 @@
             "recruitId": "rank:1695"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Navy",
               "logoId": "66",
@@ -102888,8 +105005,14 @@
             "recruitId": "rank:1703"
           },
           {
-            "stage": 3,
-            "recruitId": "rank:1704"
+            "stage": 5,
+            "school": {
+              "name": "UCLA",
+              "logoId": "112",
+              "gameplayTeamId": "1212"
+            },
+            "recruitId": "rank:1704",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -102906,8 +105029,14 @@
             "recruitId": "rank:1706"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1707"
+            "stage": 4,
+            "school": {
+              "name": "Missouri State",
+              "logoId": "135",
+              "gameplayTeamId": "1235"
+            },
+            "recruitId": "rank:1707",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -102978,7 +105107,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1716"
           },
           {
@@ -103016,7 +105145,7 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "FIU",
               "logoId": "29",
@@ -103026,7 +105155,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1722"
           },
           {
@@ -103082,8 +105211,14 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1730"
+            "stage": 4,
+            "school": {
+              "name": "Miami (OH)",
+              "logoId": "59",
+              "gameplayTeamId": "1159"
+            },
+            "recruitId": "rank:1730",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 2,
@@ -103108,8 +105243,14 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1735"
+            "stage": 4,
+            "school": {
+              "name": "E. Michigan",
+              "logoId": "27",
+              "gameplayTeamId": "1127"
+            },
+            "recruitId": "rank:1735",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -103184,7 +105325,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1745"
           },
           {
@@ -103210,7 +105351,7 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "App St.",
               "logoId": "3",
@@ -103266,8 +105407,14 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1758"
+            "stage": 4,
+            "school": {
+              "name": "Arizona",
+              "logoId": "4",
+              "gameplayTeamId": "1104"
+            },
+            "recruitId": "rank:1758",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -103312,7 +105459,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1765"
           },
           {
@@ -103364,11 +105511,11 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1772"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Boston College",
               "logoId": "13",
@@ -103378,7 +105525,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "FIU",
               "logoId": "29",
@@ -103412,7 +105559,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:1778"
           },
           {
@@ -103518,8 +105665,14 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1794"
+            "stage": 4,
+            "school": {
+              "name": "E. Michigan",
+              "logoId": "27",
+              "gameplayTeamId": "1127"
+            },
+            "recruitId": "rank:1794",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -103552,7 +105705,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1798"
           },
           {
@@ -103614,7 +105767,7 @@
             "recruitId": "rank:1805"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1806"
           },
           {
@@ -103628,8 +105781,14 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1808"
+            "stage": 4,
+            "school": {
+              "name": "Nevada",
+              "logoId": "69",
+              "gameplayTeamId": "1169"
+            },
+            "recruitId": "rank:1808",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
@@ -103688,7 +105847,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1817"
           },
           {
@@ -103728,7 +105887,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1824"
           },
           {
@@ -103786,7 +105945,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1831"
           },
           {
@@ -103800,7 +105959,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1833"
           },
           {
@@ -103838,7 +105997,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1838"
           },
           {
@@ -103944,7 +106103,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1851"
           },
           {
@@ -103986,8 +106145,14 @@
             "recruitId": "rank:1856"
           },
           {
-            "stage": 3,
-            "recruitId": "rank:1857"
+            "stage": 5,
+            "school": {
+              "name": "Troy",
+              "logoId": "107",
+              "gameplayTeamId": "1207"
+            },
+            "recruitId": "rank:1857",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -104054,7 +106219,7 @@
             "recruitId": "rank:1867"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1868"
           },
           {
@@ -104088,7 +106253,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Northwestern",
               "logoId": "75",
@@ -104264,7 +106429,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "New Mexico",
               "logoId": "70",
@@ -104274,8 +106439,14 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1893"
+            "stage": 4,
+            "school": {
+              "name": "Baylor",
+              "logoId": "11",
+              "gameplayTeamId": "1111"
+            },
+            "recruitId": "rank:1893",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -104296,7 +106467,7 @@
             "recruitId": "rank:1896"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1897"
           },
           {
@@ -104314,7 +106485,7 @@
             "recruitId": "rank:1899"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1900"
           },
           {
@@ -104338,8 +106509,14 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1903"
+            "stage": 4,
+            "school": {
+              "name": "Maryland",
+              "logoId": "56",
+              "gameplayTeamId": "1156"
+            },
+            "recruitId": "rank:1903",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
@@ -104358,7 +106535,7 @@
             "recruitId": "rank:1907"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Texas State",
               "logoId": "104",
@@ -104414,7 +106591,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1916"
           },
           {
@@ -104438,8 +106615,14 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1919"
+            "stage": 4,
+            "school": {
+              "name": "Old Dominion",
+              "logoId": "81",
+              "gameplayTeamId": "1181"
+            },
+            "recruitId": "rank:1919",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -104470,7 +106653,7 @@
             "recruitId": "rank:1923"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1924"
           },
           {
@@ -104498,7 +106681,7 @@
             "recruitId": "rank:1927"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1928"
           },
           {
@@ -104532,8 +106715,14 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1932"
+            "stage": 4,
+            "school": {
+              "name": "Charlotte",
+              "logoId": "19",
+              "gameplayTeamId": "1119"
+            },
+            "recruitId": "rank:1932",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -104574,7 +106763,7 @@
             "recruitId": "rank:1937"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1938"
           },
           {
@@ -104606,7 +106795,7 @@
             "recruitId": "rank:1942"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1943"
           },
           {
@@ -104696,12 +106885,18 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1955"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1956"
+            "stage": 4,
+            "school": {
+              "name": "San Diego St.",
+              "logoId": "91",
+              "gameplayTeamId": "1191"
+            },
+            "recruitId": "rank:1956",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 4,
@@ -104714,8 +106909,14 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1958"
+            "stage": 4,
+            "school": {
+              "name": "UTSA",
+              "logoId": "121",
+              "gameplayTeamId": "1221"
+            },
+            "recruitId": "rank:1958",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 4,
@@ -104786,7 +106987,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1967"
           },
           {
@@ -104904,7 +107105,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1983"
           },
           {
@@ -104932,15 +107133,21 @@
             "recruitId": "rank:1986"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1987"
+            "stage": 4,
+            "school": {
+              "name": "Tulane",
+              "logoId": "108",
+              "gameplayTeamId": "1208"
+            },
+            "recruitId": "rank:1987",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
             "recruitId": "rank:1988"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Missouri State",
               "logoId": "135",
@@ -104950,7 +107157,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1990"
           },
           {
@@ -104968,8 +107175,14 @@
             "recruitId": "rank:1992"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1993"
+            "stage": 4,
+            "school": {
+              "name": "Old Dominion",
+              "logoId": "81",
+              "gameplayTeamId": "1181"
+            },
+            "recruitId": "rank:1993",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 2,
@@ -104986,7 +107199,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1996"
           },
           {
@@ -105066,7 +107279,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2007"
           },
           {
@@ -105084,7 +107297,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "North Carolina",
               "logoId": "72",
@@ -105128,7 +107341,7 @@
             "recruitId": "rank:2017"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2018"
           },
           {
@@ -105260,7 +107473,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2036"
           },
           {
@@ -105294,8 +107507,14 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2040"
+            "stage": 4,
+            "school": {
+              "name": "Air Force",
+              "logoId": "0",
+              "gameplayTeamId": "1100"
+            },
+            "recruitId": "rank:2040",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -105410,8 +107629,14 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2054"
+            "stage": 4,
+            "school": {
+              "name": "Vanderbilt",
+              "logoId": "122",
+              "gameplayTeamId": "1222"
+            },
+            "recruitId": "rank:2054",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -105486,7 +107711,7 @@
             "recruitId": "rank:2063"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "NIU",
               "logoId": "74",
@@ -105516,16 +107741,22 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2067"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2068"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2069"
+            "stage": 4,
+            "school": {
+              "name": "Kansas State",
+              "logoId": "47",
+              "gameplayTeamId": "1147"
+            },
+            "recruitId": "rank:2069",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -105542,7 +107773,7 @@
             "recruitId": "rank:2071"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:2072"
           },
           {
@@ -105556,7 +107787,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Fresno State",
               "logoId": "33",
@@ -105580,7 +107811,7 @@
             "recruitId": "rank:2076"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2077"
           },
           {
@@ -105630,8 +107861,14 @@
             "recruitId": "rank:2084"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2085"
+            "stage": 4,
+            "school": {
+              "name": "Vanderbilt",
+              "logoId": "122",
+              "gameplayTeamId": "1222"
+            },
+            "recruitId": "rank:2085",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -105652,7 +107889,7 @@
             "recruitId": "rank:2088"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2089"
           },
           {
@@ -105690,8 +107927,14 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2094"
+            "stage": 4,
+            "school": {
+              "name": "Colorado State",
+              "logoId": "24",
+              "gameplayTeamId": "1124"
+            },
+            "recruitId": "rank:2094",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 4,
@@ -105724,7 +107967,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2098"
           },
           {
@@ -105790,7 +108033,7 @@
             "recruitId": "rank:2106"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2107"
           },
           {
@@ -105798,11 +108041,11 @@
             "recruitId": "rank:2108"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2109"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2110"
           },
           {
@@ -105824,11 +108067,11 @@
             "recruitId": "rank:2113"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2114"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2115"
           },
           {
@@ -105956,8 +108199,14 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2132"
+            "stage": 4,
+            "school": {
+              "name": "Ball State",
+              "logoId": "10",
+              "gameplayTeamId": "1110"
+            },
+            "recruitId": "rank:2132",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -105974,7 +108223,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Army",
               "logoId": "8",
@@ -105994,7 +108243,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Hawai'i",
               "logoId": "38",
@@ -106004,7 +108253,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Air Force",
               "logoId": "0",
@@ -106058,7 +108307,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Missouri State",
               "logoId": "135",
@@ -106106,7 +108355,7 @@
             "recruitId": "rank:2149"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2150"
           },
           {
@@ -106130,7 +108379,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Southern Miss",
               "logoId": "96",
@@ -106150,7 +108399,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2155"
           },
           {
@@ -106178,8 +108427,14 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2159"
+            "stage": 4,
+            "school": {
+              "name": "James Madison",
+              "logoId": "45",
+              "gameplayTeamId": "1145"
+            },
+            "recruitId": "rank:2159",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -106220,7 +108475,7 @@
             "recruitId": "rank:2164"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2165"
           },
           {
@@ -106394,11 +108649,11 @@
             "recruitId": "rank:2188"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2189"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Missouri State",
               "logoId": "135",
@@ -106428,7 +108683,7 @@
             "recruitId": "rank:2195"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2196"
           },
           {
@@ -106462,7 +108717,7 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Arizona",
               "logoId": "4",
@@ -106512,16 +108767,28 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2205"
+            "stage": 4,
+            "school": {
+              "name": "Louisiana Tech",
+              "logoId": "52",
+              "gameplayTeamId": "1152"
+            },
+            "recruitId": "rank:2205",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:2206"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2207"
+            "stage": 4,
+            "school": {
+              "name": "Miami (OH)",
+              "logoId": "59",
+              "gameplayTeamId": "1159"
+            },
+            "recruitId": "rank:2207",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -106544,7 +108811,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2210"
           },
           {
@@ -106574,7 +108841,7 @@
             "recruitId": "rank:2215"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Maryland",
               "logoId": "56",
@@ -106594,7 +108861,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Louisiana Tech",
               "logoId": "52",
@@ -106604,7 +108871,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2219"
           },
           {
@@ -106642,8 +108909,14 @@
             "recruitId": "rank:2223"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2224"
+            "stage": 4,
+            "school": {
+              "name": "Fresno State",
+              "logoId": "33",
+              "gameplayTeamId": "1133"
+            },
+            "recruitId": "rank:2224",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -106660,7 +108933,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2227"
           },
           {
@@ -106692,8 +108965,14 @@
             "recruitId": "rank:2231"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2232"
+            "stage": 4,
+            "school": {
+              "name": "Ga Southern",
+              "logoId": "35",
+              "gameplayTeamId": "1135"
+            },
+            "recruitId": "rank:2232",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -106714,7 +108993,7 @@
             "recruitId": "rank:2235"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2236"
           },
           {
@@ -106790,7 +109069,7 @@
             "recruitId": "rank:2245"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2246"
           },
           {
@@ -106808,7 +109087,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Southern Miss",
               "logoId": "96",
@@ -106880,7 +109159,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2258"
           },
           {
@@ -106976,8 +109255,14 @@
             "recruitId": "rank:2269"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2270"
+            "stage": 4,
+            "school": {
+              "name": "Northwestern",
+              "logoId": "75",
+              "gameplayTeamId": "1175"
+            },
+            "recruitId": "rank:2270",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -107000,7 +109285,7 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:2273"
           },
           {
@@ -107008,7 +109293,7 @@
             "recruitId": "rank:2274"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2275"
           },
           {
@@ -107082,8 +109367,14 @@
             "recruitId": "rank:2285"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2286"
+            "stage": 4,
+            "school": {
+              "name": "Colorado State",
+              "logoId": "24",
+              "gameplayTeamId": "1124"
+            },
+            "recruitId": "rank:2286",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -107164,8 +109455,14 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2296"
+            "stage": 4,
+            "school": {
+              "name": "Arkansas State",
+              "logoId": "7",
+              "gameplayTeamId": "1107"
+            },
+            "recruitId": "rank:2296",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
@@ -107214,7 +109511,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2304"
           },
           {
@@ -107222,7 +109519,7 @@
             "recruitId": "rank:2305"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2306"
           },
           {
@@ -107230,7 +109527,7 @@
             "recruitId": "rank:2307"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2308"
           },
           {
@@ -107252,7 +109549,7 @@
             "recruitId": "rank:2311"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "UAB",
               "logoId": "110",
@@ -107340,7 +109637,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Georgia State",
               "logoId": "36",
@@ -107360,7 +109657,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Fresno State",
               "logoId": "33",
@@ -107380,11 +109677,17 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2326"
+            "stage": 4,
+            "school": {
+              "name": "Missouri State",
+              "logoId": "135",
+              "gameplayTeamId": "1235"
+            },
+            "recruitId": "rank:2326",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2327"
           },
           {
@@ -107470,7 +109773,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2338"
           },
           {
@@ -107478,8 +109781,14 @@
             "recruitId": "rank:2339"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2340"
+            "stage": 4,
+            "school": {
+              "name": "UTEP",
+              "logoId": "120",
+              "gameplayTeamId": "1220"
+            },
+            "recruitId": "rank:2340",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
@@ -107490,7 +109799,7 @@
             "recruitId": "rank:2342"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "San Diego St.",
               "logoId": "91",
@@ -107500,7 +109809,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "South Alabama",
               "logoId": "94",
@@ -107520,7 +109829,7 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "FIU",
               "logoId": "29",
@@ -107582,11 +109891,11 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2354"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Louisiana",
               "logoId": "51",
@@ -107596,8 +109905,14 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2356"
+            "stage": 4,
+            "school": {
+              "name": "Tulane",
+              "logoId": "108",
+              "gameplayTeamId": "1208"
+            },
+            "recruitId": "rank:2356",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -107610,7 +109925,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "New Mexico St.",
               "logoId": "71",
@@ -107624,8 +109939,14 @@
             "recruitId": "rank:2359"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2360"
+            "stage": 4,
+            "school": {
+              "name": "Toledo",
+              "logoId": "106",
+              "gameplayTeamId": "1206"
+            },
+            "recruitId": "rank:2360",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
@@ -107690,8 +110011,14 @@
             "committedSince": "2026 Wk 5"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2369"
+            "stage": 4,
+            "school": {
+              "name": "Mississippi St",
+              "logoId": "64",
+              "gameplayTeamId": "1164"
+            },
+            "recruitId": "rank:2369",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -107712,7 +110039,7 @@
             "recruitId": "rank:2372"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2373"
           },
           {
@@ -107740,7 +110067,7 @@
             "recruitId": "rank:2376"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2377"
           },
           {
@@ -107886,8 +110213,14 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2397"
+            "stage": 4,
+            "school": {
+              "name": "Arkansas State",
+              "logoId": "7",
+              "gameplayTeamId": "1107"
+            },
+            "recruitId": "rank:2397",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -107960,7 +110293,7 @@
             "recruitId": "rank:2407"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2408"
           },
           {
@@ -108004,7 +110337,7 @@
             "recruitId": "rank:2415"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2416"
           },
           {
@@ -108018,16 +110351,28 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2418"
+            "stage": 4,
+            "school": {
+              "name": "NC State",
+              "logoId": "67",
+              "gameplayTeamId": "1167"
+            },
+            "recruitId": "rank:2418",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2419"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2420"
+            "stage": 4,
+            "school": {
+              "name": "New Mexico",
+              "logoId": "70",
+              "gameplayTeamId": "1170"
+            },
+            "recruitId": "rank:2420",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -108068,7 +110413,7 @@
             "recruitId": "rank:2425"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2426"
           },
           {
@@ -108306,8 +110651,14 @@
             "recruitId": "rank:2456"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2457"
+            "stage": 4,
+            "school": {
+              "name": "Tulane",
+              "logoId": "108",
+              "gameplayTeamId": "1208"
+            },
+            "recruitId": "rank:2457",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -108320,7 +110671,7 @@
             "committedSince": "2026 Wk 7"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2459"
           },
           {
@@ -108354,7 +110705,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2463"
           },
           {
@@ -108400,7 +110751,7 @@
             "recruitId": "rank:2469"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2470"
           },
           {
@@ -108492,7 +110843,7 @@
             "recruitId": "rank:2483"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2484"
           },
           {
@@ -108552,8 +110903,14 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2493"
+            "stage": 4,
+            "school": {
+              "name": "Ga Southern",
+              "logoId": "35",
+              "gameplayTeamId": "1135"
+            },
+            "recruitId": "rank:2493",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -108570,11 +110927,11 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2496"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2497"
           },
           {
@@ -108612,7 +110969,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2502"
           },
           {
@@ -108630,7 +110987,7 @@
             "recruitId": "rank:2504"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2505"
           },
           {
@@ -108692,7 +111049,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2513"
           },
           {
@@ -108736,7 +111093,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2518"
           },
           {
@@ -108750,7 +111107,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2520"
           },
           {
@@ -108798,7 +111155,7 @@
             "recruitId": "rank:2528"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Miami (OH)",
               "logoId": "59",
@@ -108808,11 +111165,11 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2530"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Ohio",
               "logoId": "77",
@@ -108842,7 +111199,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Charlotte",
               "logoId": "19",
@@ -108890,7 +111247,7 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2540"
           },
           {
@@ -108984,11 +111341,17 @@
             "recruitId": "rank:2555"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2556"
+            "stage": 4,
+            "school": {
+              "name": "Utah",
+              "logoId": "118",
+              "gameplayTeamId": "1218"
+            },
+            "recruitId": "rank:2556",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2557"
           },
           {
@@ -109016,7 +111379,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2561"
           },
           {
@@ -109074,7 +111437,7 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2568"
           },
           {
@@ -109106,7 +111469,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2573"
           },
           {
@@ -109124,7 +111487,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2576"
           },
           {
@@ -109312,7 +111675,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2602"
           },
           {
@@ -109320,7 +111683,7 @@
             "recruitId": "rank:2603"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2604"
           },
           {
@@ -109366,7 +111729,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2611"
           },
           {
@@ -109394,7 +111757,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Louisiana Tech",
               "logoId": "52",
@@ -109582,7 +111945,7 @@
             "recruitId": "rank:2640"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2641"
           },
           {
@@ -109658,8 +112021,14 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 3,
-            "recruitId": "rank:2651"
+            "stage": 5,
+            "school": {
+              "name": "Houston",
+              "logoId": "39",
+              "gameplayTeamId": "1139"
+            },
+            "recruitId": "rank:2651",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -109710,7 +112079,7 @@
             "committedSince": "2026 Wk 12"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2658"
           },
           {
@@ -109728,12 +112097,18 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2661"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2662"
+            "stage": 4,
+            "school": {
+              "name": "Utah State",
+              "logoId": "119",
+              "gameplayTeamId": "1219"
+            },
+            "recruitId": "rank:2662",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -109814,7 +112189,7 @@
             "recruitId": "rank:2671"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2672"
           },
           {
@@ -110058,7 +112433,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2700"
           },
           {
@@ -110066,7 +112441,7 @@
             "recruitId": "rank:2701"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2702"
           },
           {
@@ -110074,7 +112449,7 @@
             "recruitId": "rank:2703"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Air Force",
               "logoId": "0",
@@ -110094,7 +112469,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Louisiana",
               "logoId": "51",
@@ -110128,7 +112503,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Charlotte",
               "logoId": "19",
@@ -110172,7 +112547,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2715"
           },
           {
@@ -110208,7 +112583,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2721"
           },
           {
@@ -110254,7 +112629,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2728"
           },
           {
@@ -110268,7 +112643,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "NIU",
               "logoId": "74",
@@ -110310,7 +112685,7 @@
             "recruitId": "rank:2735"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2736"
           },
           {
@@ -110318,7 +112693,7 @@
             "recruitId": "rank:2737"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2738"
           },
           {
@@ -110332,15 +112707,21 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2740"
+            "stage": 4,
+            "school": {
+              "name": "Rice",
+              "logoId": "88",
+              "gameplayTeamId": "1188"
+            },
+            "recruitId": "rank:2740",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 2,
             "recruitId": "rank:2741"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2742"
           },
           {
@@ -110382,7 +112763,7 @@
             "recruitId": "rank:2747"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2748"
           },
           {
@@ -110442,7 +112823,7 @@
             "recruitId": "rank:2756"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2757"
           },
           {
@@ -110466,8 +112847,14 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2760"
+            "stage": 4,
+            "school": {
+              "name": "James Madison",
+              "logoId": "45",
+              "gameplayTeamId": "1145"
+            },
+            "recruitId": "rank:2760",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -110584,7 +112971,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2776"
           },
           {
@@ -110628,11 +113015,17 @@
             "recruitId": "rank:2783"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2784"
+            "stage": 4,
+            "school": {
+              "name": "Iowa State",
+              "logoId": "43",
+              "gameplayTeamId": "1143"
+            },
+            "recruitId": "rank:2784",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2785"
           },
           {
@@ -110694,7 +113087,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2793"
           },
           {
@@ -110754,11 +113147,17 @@
             "recruitId": "rank:2801"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2802"
+            "stage": 4,
+            "school": {
+              "name": "Boston College",
+              "logoId": "13",
+              "gameplayTeamId": "1113"
+            },
+            "recruitId": "rank:2802",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:2803"
           },
           {
@@ -110798,7 +113197,7 @@
             "recruitId": "rank:2809"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2810"
           },
           {
@@ -110832,11 +113231,17 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2814"
+            "stage": 4,
+            "school": {
+              "name": "MTSU",
+              "logoId": "62",
+              "gameplayTeamId": "1162"
+            },
+            "recruitId": "rank:2814",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "MTSU",
               "logoId": "62",
@@ -110880,8 +113285,14 @@
             "recruitId": "rank:2819"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2820"
+            "stage": 4,
+            "school": {
+              "name": "Missouri State",
+              "logoId": "135",
+              "gameplayTeamId": "1235"
+            },
+            "recruitId": "rank:2820",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -110904,7 +113315,7 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2823"
           },
           {
@@ -110956,7 +113367,7 @@
             "recruitId": "rank:2829"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2830"
           },
           {
@@ -110992,7 +113403,7 @@
             "recruitId": "rank:2835"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2836"
           },
           {
@@ -111030,7 +113441,7 @@
             "committedSince": "2026 Wk 13"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2841"
           },
           {
@@ -111106,7 +113517,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2854"
           },
           {
@@ -111154,7 +113565,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2860"
           },
           {
@@ -111212,7 +113623,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Liberty",
               "logoId": "50",
@@ -111232,7 +113643,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Rice",
               "logoId": "88",
@@ -111266,8 +113677,14 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2873"
+            "stage": 4,
+            "school": {
+              "name": "Louisiana",
+              "logoId": "51",
+              "gameplayTeamId": "1151"
+            },
+            "recruitId": "rank:2873",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -111282,7 +113699,7 @@
             "recruitId": "rank:2876"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "E. Michigan",
               "logoId": "27",
@@ -111338,7 +113755,7 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "New Mexico St.",
               "logoId": "71",
@@ -111362,8 +113779,14 @@
             "recruitId": "rank:2887"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2888"
+            "stage": 4,
+            "school": {
+              "name": "App St.",
+              "logoId": "3",
+              "gameplayTeamId": "1103"
+            },
+            "recruitId": "rank:2888",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -111400,7 +113823,7 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2893"
           },
           {
@@ -111432,7 +113855,7 @@
             "recruitId": "rank:2897"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "W. Kentucky",
               "logoId": "129",
@@ -111518,7 +113941,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "W. Michigan",
               "logoId": "130",
@@ -111546,7 +113969,7 @@
             "recruitId": "rank:2912"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "NIU",
               "logoId": "74",
@@ -111612,8 +114035,14 @@
             "committedSince": "2026 Wk 8"
           },
           {
-            "stage": 3,
-            "recruitId": "rank:2922"
+            "stage": 5,
+            "school": {
+              "name": "Kansas",
+              "logoId": "46",
+              "gameplayTeamId": "1146"
+            },
+            "recruitId": "rank:2922",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -111656,7 +114085,7 @@
             "recruitId": "rank:2929"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Baylor",
               "logoId": "11",
@@ -111666,7 +114095,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2931"
           },
           {
@@ -111680,7 +114109,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2933"
           },
           {
@@ -111716,15 +114145,27 @@
             "recruitId": "rank:2938"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2939"
+            "stage": 4,
+            "school": {
+              "name": "Fresno State",
+              "logoId": "33",
+              "gameplayTeamId": "1133"
+            },
+            "recruitId": "rank:2939",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2940"
+            "stage": 4,
+            "school": {
+              "name": "North Texas",
+              "logoId": "73",
+              "gameplayTeamId": "1173"
+            },
+            "recruitId": "rank:2940",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2941"
           },
           {
@@ -111732,7 +114173,7 @@
             "recruitId": "rank:2942"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Ga Southern",
               "logoId": "35",
@@ -111762,16 +114203,22 @@
             "committedSince": "2026 Wk 11"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2946"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2947"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2948"
+            "stage": 4,
+            "school": {
+              "name": "Arizona",
+              "logoId": "4",
+              "gameplayTeamId": "1104"
+            },
+            "recruitId": "rank:2948",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -111824,8 +114271,14 @@
             "recruitId": "rank:2956"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2957"
+            "stage": 4,
+            "school": {
+              "name": "Louisiana Tech",
+              "logoId": "52",
+              "gameplayTeamId": "1152"
+            },
+            "recruitId": "rank:2957",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -111916,7 +114369,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2968"
           },
           {
@@ -112066,7 +114519,7 @@
             "recruitId": "rank:2991"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Marshall",
               "logoId": "55",
@@ -112232,8 +114685,14 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 3,
-            "recruitId": "rank:3011"
+            "stage": 5,
+            "school": {
+              "name": "UNLV",
+              "logoId": "115",
+              "gameplayTeamId": "1215"
+            },
+            "recruitId": "rank:3011",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 4,
@@ -112246,7 +114705,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3013"
           },
           {
@@ -112408,7 +114867,7 @@
             "committedSince": "2026 Wk 14"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3037"
           },
           {
@@ -112486,8 +114945,14 @@
             "recruitId": "rank:3048"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3049"
+            "stage": 4,
+            "school": {
+              "name": "California",
+              "logoId": "17",
+              "gameplayTeamId": "1117"
+            },
+            "recruitId": "rank:3049",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -112552,7 +115017,7 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3058"
           },
           {
@@ -112560,11 +115025,11 @@
             "recruitId": "rank:3059"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3060"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3061"
           },
           {
@@ -112578,15 +115043,27 @@
             "committedSince": "2026 Wk 5"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3063"
+            "stage": 4,
+            "school": {
+              "name": "Troy",
+              "logoId": "107",
+              "gameplayTeamId": "1207"
+            },
+            "recruitId": "rank:3063",
+            "committedSince": "2026 Wk 16"
+          },
+          {
+            "stage": 4,
+            "school": {
+              "name": "Georgia Tech",
+              "logoId": "37",
+              "gameplayTeamId": "1137"
+            },
+            "recruitId": "rank:3064",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 2,
-            "recruitId": "rank:3064"
-          },
-          {
-            "stage": 1,
             "recruitId": "rank:3065"
           },
           {
@@ -112704,7 +115181,7 @@
             "committedSince": "2026 Wk 9"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Arkansas State",
               "logoId": "7",
@@ -112738,8 +115215,14 @@
             "committedSince": "2026 Wk 5"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3088"
+            "stage": 4,
+            "school": {
+              "name": "USF",
+              "logoId": "117",
+              "gameplayTeamId": "1217"
+            },
+            "recruitId": "rank:3088",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
@@ -112776,8 +115259,14 @@
             "committedSince": "2026 Wk 10"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3093"
+            "stage": 4,
+            "school": {
+              "name": "Boise State",
+              "logoId": "12",
+              "gameplayTeamId": "1112"
+            },
+            "recruitId": "rank:3093",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -112808,7 +115297,7 @@
             "recruitId": "rank:3097"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3098"
           },
           {
@@ -112860,7 +115349,7 @@
             "recruitId": "rank:3104"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Georgia State",
               "logoId": "36",
@@ -112898,7 +115387,7 @@
             "committedSince": "2026 Wk 6"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Baylor",
               "logoId": "11",
@@ -112940,11 +115429,11 @@
             "recruitId": "rank:3115"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3116"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3117"
           },
           {
@@ -113030,8 +115519,14 @@
             "recruitId": "rank:3127"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3128"
+            "stage": 4,
+            "school": {
+              "name": "UCLA",
+              "logoId": "112",
+              "gameplayTeamId": "1212"
+            },
+            "recruitId": "rank:3128",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 5,
@@ -113114,7 +115609,7 @@
             "recruitId": "rank:3139"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3140"
           },
           {
@@ -113144,7 +115639,7 @@
             "recruitId": "rank:3145"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3146"
           },
           {
@@ -113152,7 +115647,7 @@
             "recruitId": "rank:3147"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "James Madison",
               "logoId": "45",
@@ -113174,7 +115669,7 @@
             "recruitId": "rank:3151"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3152"
           },
           {
@@ -113282,7 +115777,7 @@
             "recruitId": "rank:3178"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3179"
           },
           {
@@ -113338,7 +115833,7 @@
             "recruitId": "rank:3192"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "North Texas",
               "logoId": "73",
@@ -113436,11 +115931,17 @@
             "recruitId": "rank:3212"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3213"
+            "stage": 4,
+            "school": {
+              "name": "James Madison",
+              "logoId": "45",
+              "gameplayTeamId": "1145"
+            },
+            "recruitId": "rank:3213",
+            "committedSince": "2026 Wk 16"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3214"
           },
           {
@@ -113488,7 +115989,7 @@
             "recruitId": "rank:3225"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3226"
           },
           {
@@ -113500,7 +116001,7 @@
             "recruitId": "rank:3228"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3229"
           },
           {
@@ -113520,7 +116021,7 @@
             "recruitId": "rank:3233"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3234"
           },
           {
@@ -113620,7 +116121,7 @@
             "recruitId": "rank:3255"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3256"
           },
           {
@@ -113644,7 +116145,7 @@
             "recruitId": "rank:3261"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Marshall",
               "logoId": "55",
@@ -113784,7 +116285,7 @@
             "recruitId": "rank:3290"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Louisiana",
               "logoId": "51",
@@ -113806,7 +116307,7 @@
             "recruitId": "rank:3294"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3295"
           },
           {
@@ -113854,7 +116355,7 @@
             "recruitId": "rank:3306"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3307"
           },
           {
@@ -113988,11 +116489,11 @@
             "recruitId": "rank:3338"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3339"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3340"
           },
           {
@@ -114034,8 +116535,14 @@
             "recruitId": "rank:3348"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:3349"
+            "stage": 4,
+            "school": {
+              "name": "App St.",
+              "logoId": "3",
+              "gameplayTeamId": "1103"
+            },
+            "recruitId": "rank:3349",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 1,
@@ -114098,7 +116605,7 @@
             "recruitId": "rank:3361"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3362"
           },
           {
@@ -114122,11 +116629,11 @@
             "recruitId": "rank:3367"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3368"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3369"
           },
           {
@@ -114158,7 +116665,7 @@
             "recruitId": "rank:3376"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "South Alabama",
               "logoId": "94",
@@ -114168,7 +116675,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3378"
           },
           {
@@ -114192,7 +116699,7 @@
             "recruitId": "rank:3383"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3384"
           },
           {
@@ -114300,7 +116807,7 @@
             "recruitId": "rank:3407"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3408"
           },
           {
@@ -114330,7 +116837,7 @@
             "recruitId": "rank:3413"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3414"
           },
           {
@@ -114386,7 +116893,7 @@
             "recruitId": "rank:3427"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Kansas",
               "logoId": "46",
@@ -114396,7 +116903,7 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "North Texas",
               "logoId": "73",
@@ -114418,7 +116925,7 @@
             "recruitId": "rank:3432"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3433"
           },
           {
@@ -114438,7 +116945,7 @@
             "recruitId": "rank:3437"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3438"
           },
           {
@@ -114462,7 +116969,7 @@
             "recruitId": "rank:3443"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3444"
           },
           {
@@ -114584,7 +117091,7 @@
             "recruitId": "rank:3469"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3470"
           },
           {
@@ -114608,7 +117115,7 @@
             "recruitId": "rank:3475"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Toledo",
               "logoId": "106",
@@ -114646,7 +117153,7 @@
             "recruitId": "rank:3483"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3484"
           },
           {
@@ -114670,8 +117177,14 @@
             "recruitId": "rank:3489"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3490"
+            "stage": 4,
+            "school": {
+              "name": "UAB",
+              "logoId": "110",
+              "gameplayTeamId": "1210"
+            },
+            "recruitId": "rank:3490",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -114770,8 +117283,14 @@
             "recruitId": "rank:3511"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3512"
+            "stage": 4,
+            "school": {
+              "name": "Hawai'i",
+              "logoId": "38",
+              "gameplayTeamId": "1138"
+            },
+            "recruitId": "rank:3512",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -114806,8 +117325,14 @@
             "recruitId": "rank:3520"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3521"
+            "stage": 4,
+            "school": {
+              "name": "Air Force",
+              "logoId": "0",
+              "gameplayTeamId": "1100"
+            },
+            "recruitId": "rank:3521",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -114840,11 +117365,11 @@
             "recruitId": "rank:3527"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3528"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3529"
           },
           {
@@ -114856,8 +117381,14 @@
             "recruitId": "rank:3531"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3532"
+            "stage": 4,
+            "school": {
+              "name": "UConn",
+              "logoId": "25",
+              "gameplayTeamId": "1125"
+            },
+            "recruitId": "rank:3532",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -114934,7 +117465,7 @@
             "recruitId": "rank:3549"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3550"
           },
           {
@@ -114984,7 +117515,7 @@
             "recruitId": "rank:3560"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Nevada",
               "logoId": "69",
@@ -115110,7 +117641,7 @@
             "recruitId": "rank:3587"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "USF",
               "logoId": "117",
@@ -115246,12 +117777,18 @@
             "recruitId": "rank:3618"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3619"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3620"
+            "stage": 4,
+            "school": {
+              "name": "Rice",
+              "logoId": "88",
+              "gameplayTeamId": "1188"
+            },
+            "recruitId": "rank:3620",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -115324,7 +117861,7 @@
             "recruitId": "rank:3636"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3637"
           },
           {
@@ -115400,7 +117937,7 @@
             "recruitId": "rank:3652"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3653"
           },
           {
@@ -115490,15 +118027,21 @@
             "recruitId": "rank:3673"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3674"
+            "stage": 4,
+            "school": {
+              "name": "North Texas",
+              "logoId": "73",
+              "gameplayTeamId": "1173"
+            },
+            "recruitId": "rank:3674",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
             "recruitId": "rank:3675"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "South Alabama",
               "logoId": "94",
@@ -115516,7 +118059,7 @@
             "recruitId": "rank:3678"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3679"
           },
           {
@@ -115540,8 +118083,14 @@
             "recruitId": "rank:3684"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3685"
+            "stage": 4,
+            "school": {
+              "name": "South Alabama",
+              "logoId": "94",
+              "gameplayTeamId": "1194"
+            },
+            "recruitId": "rank:3685",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -115604,7 +118153,7 @@
             "recruitId": "rank:3700"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3701"
           },
           {
@@ -115738,11 +118287,11 @@
             "recruitId": "rank:3726"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3727"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3728"
           },
           {
@@ -115750,8 +118299,14 @@
             "recruitId": "rank:3729"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3730"
+            "stage": 4,
+            "school": {
+              "name": "Marshall",
+              "logoId": "55",
+              "gameplayTeamId": "1155"
+            },
+            "recruitId": "rank:3730",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -115948,7 +118503,7 @@
             "recruitId": "rank:3765"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3766"
           },
           {
@@ -115974,7 +118529,7 @@
             "recruitId": "rank:3770"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3771"
           },
           {
@@ -116128,7 +118683,7 @@
             "recruitId": "rank:3807"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3808"
           },
           {
@@ -116198,7 +118753,7 @@
             "recruitId": "rank:3823"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3824"
           },
           {
@@ -116240,7 +118795,7 @@
             "recruitId": "rank:3832"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3833"
           },
           {
@@ -116252,7 +118807,7 @@
             "recruitId": "rank:3835"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3836"
           },
           {
@@ -116310,8 +118865,14 @@
             "recruitId": "rank:3848"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3849"
+            "stage": 4,
+            "school": {
+              "name": "Ga Southern",
+              "logoId": "35",
+              "gameplayTeamId": "1135"
+            },
+            "recruitId": "rank:3849",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -116350,7 +118911,7 @@
             "recruitId": "rank:3858"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3859"
           },
           {
@@ -116496,7 +119057,7 @@
             "recruitId": "rank:3890"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3891"
           },
           {
@@ -116604,7 +119165,7 @@
             "recruitId": "rank:3914"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3915"
           },
           {
@@ -116636,7 +119197,7 @@
             "recruitId": "rank:3922"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3923"
           },
           {
@@ -116674,7 +119235,7 @@
             "recruitId": "rank:3930"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "Louisiana",
               "logoId": "51",
@@ -116716,8 +119277,14 @@
             "recruitId": "rank:3939"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:3940"
+            "stage": 4,
+            "school": {
+              "name": "Kansas",
+              "logoId": "46",
+              "gameplayTeamId": "1146"
+            },
+            "recruitId": "rank:3940",
+            "committedSince": "2026 Wk 16"
           },
           {
             "stage": 0,
@@ -116756,7 +119323,7 @@
             "recruitId": "rank:3949"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3950"
           },
           {
@@ -116788,7 +119355,7 @@
             "recruitId": "rank:3957"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3958"
           },
           {
@@ -116884,7 +119451,7 @@
             "recruitId": "rank:3981"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "North Texas",
               "logoId": "73",
@@ -116938,7 +119505,7 @@
             "recruitId": "rank:3990"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3991"
           },
           {
@@ -117138,7 +119705,7 @@
             "recruitId": "rank:4034"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:4035"
           },
           {
@@ -117376,11 +119943,11 @@
             "committedSince": "2026 Wk 15"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:4090"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:4091"
           },
           {
