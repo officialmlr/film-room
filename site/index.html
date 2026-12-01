@@ -471,7 +471,27 @@ function leaguePage() {
   const confs = [...new Set(D.teams.filter((t) => !t.fcs).map((t) => t.conf))].sort();
   return `<div class="row"><section class="card" style="flex:1 1 440px"><div class="hd"><h2>Standings</h2><select id="confSel" aria-label="Conference">${confs.map((c) => `<option ${c === conf ? "selected" : ""}>${esc(c)}</option>`).join("")}</select></div><div id="standings"></div></section>
     <section class="card" style="flex:1 1 360px"><div class="hd"><h2>Top 25</h2><div class="personas" role="group" aria-label="Poll" style="margin:0"><button data-poll="media" aria-pressed="${pollKind === "media"}">Media</button><button data-poll="coaches" aria-pressed="${pollKind === "coaches"}">Coaches</button></div></div><div id="poll"></div></section></div>
-    ${awardsCard()}`;
+    ${seasonAwardsCard()}${awardsCard()}`;
+}
+// Season awards, as the game hands them out at the end of the regular season.
+const AWARD_ORDER = ["Heisman Trophy", "Maxwell Award", "Walter Camp Award"];
+function seasonAwardsCard() {
+  const A = D.awards || [];
+  if (!A.length) return "";
+  const ord = (x) => (x.t === U || x.mine ? -100 : 0) + (AWARD_ORDER.includes(x.a) ? AWARD_ORDER.indexOf(x.a) - 50 : 0) + (x.coach ? 50 : 0);
+  const list = [...A].sort((a, b) => ord(a) - ord(b) || a.a.localeCompare(b.a));
+  const mine = A.filter((x) => x.t === U || x.mine);
+  return `<section class="card" aria-label="Season awards"><div class="hd"><h2>Season awards</h2><span class="note">${A.length} awards</span></div>
+    <p class="note" style="margin-top:0">${mine.length ? `${esc(T[U].name)}: ${mine.map((x) => `<b style="color:var(--team)">${esc(x.w)}</b>, ${esc(x.a)}`).join("; ")}.` : `No ${esc(T[U].name)} winners this season.`}</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>Award</th><th>Winner</th><th>Pos</th><th>School</th></tr></thead><tbody>
+    ${list.map((x) => `<tr${x.t === U || x.mine ? ' style="background:color-mix(in srgb,var(--team) 9%,transparent)"' : ""}><td><b>${esc(x.a)}</b></td><td>${esc(x.w)}</td><td>${esc(x.pos)}</td><td><span style="display:inline-flex;gap:6px;align-items:center">${x.t ? badge(x.t, 20) : ""}${esc(x.s)}</span></td></tr>`).join("")}
+    </tbody></table></div></section>`;
+}
+function seasonAwardsFacts() {
+  const A = D.awards || [];
+  if (!A.length) return "";
+  const mine = A.filter((x) => x.t === U || x.mine), heis = A.find((x) => x.a === "Heisman Trophy");
+  return `Season awards (announced by the game at the end of the regular season): ${mine.length ? `${T[U].name} winners: ${mine.map((x) => `${x.w} (${x.pos}) won the ${x.a}`).join("; ")}.` : `no ${T[U].name} winners.`}${heis ? ` Heisman Trophy: ${heis.w} (${heis.pos}, ${heis.s}).` : ""}`;
 }
 // Players of the week, as the game names them each week. National first, then every conference, with the user's conference first.
 let awardWeek = null;
@@ -1069,6 +1089,7 @@ function factsFor(b) {
   const wl = (gs) => `${gs.filter((g) => g.us > g.them).length}-${gs.filter((g) => g.us < g.them).length}`;
   const latest = upto >= 0 && all.slice(upto + 1).some((g) => g.final) ? false : true;
   lines.push(`Context: ${me.name} (${me.conf}) is coached by ${D.coach?.name || "the user"}; record after this game ${wl(done)}, conference ${wl(done.filter(isConf))}. Season results so far: ${done.map((g) => `${g.week} ${g.home ? "vs" : "at"} ${T[g.opp]?.name || g.oppName} ${g.us}-${g.them} (${T[g.opp]?.conf && T[g.opp].conf === me.conf ? "conference" : "non-conference"})`).join("; ")}. Only conference games count toward the conference record and the pyramid.`);
+  const sa = latest ? seasonAwardsFacts() : ""; if (sa) lines.push(sa);
   const pz = latest ? pyramidStatus() : "";
   if (pz) lines.push(pz);
   if (!latest) lines.push("This coverage is written about an earlier game: describe the season only as it stood right after this game, and do not mention any later game or result.");
