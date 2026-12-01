@@ -32,6 +32,9 @@ const rankings = (await tryJ(join(dir, "rankings.json")))?.data;
 const recruiting = (await tryJ(join(dir, "recruiting.json")))?.data;
 const coaches = (await tryJ(join(dir, "coaches.json")))?.data;
 const awards = (await tryJ(join(dir, "awards.json")))?.data;
+const postseason = (await tryJ(join(dir, "postseason.json")))?.data;
+// Playoff and bowl games by game id: name, seeds, site.
+const post = Object.fromEntries((postseason?.slots || []).map((s, i) => [s.gameId, { bowl: s.bowl || s.game?.bowlName || "", slot: s.slot ?? i, sa: s.awaySeed ?? null, sh: s.homeSeed ?? null, site: s.stadium || "" }]));
 
 const rename = (gameId, name) => overrides[gameId]?.[name] ?? name;
 const userTeam = schedule.teams.find((t) => t.userControlled) || null;
@@ -63,7 +66,8 @@ const weeks = schedule.weeks.map((w) => ({
     id: g.gameId, st: g.status,
     a: idFor(g.gameId, g.awayTeamId, g.awayName), h: idFor(g.gameId, g.homeTeamId, g.homeName),
     an: rename(g.gameId, g.awayName), hn: rename(g.gameId, g.homeName),
-    as: g.awayScore, hs: g.homeScore, au: !!g.awayUserControlled, hu: !!g.homeUserControlled
+    as: g.awayScore, hs: g.homeScore, au: !!g.awayUserControlled, hu: !!g.homeUserControlled,
+    ...(post[g.gameId] ? { post: post[g.gameId] } : {})
   }))
 }));
 
@@ -105,7 +109,8 @@ for (const f of boxFiles) {
     a: idFor(g.gameId, g.awayTeamId, g.awayName), h: idFor(g.gameId, g.homeTeamId, g.homeName),
     aRaw: g.awayTeamId, hRaw: g.homeTeamId,
     an: rename(g.gameId, g.awayName), hn: rename(g.gameId, g.homeName), as: g.awayScore, hs: g.homeScore,
-    away: pick(b.away, T) || {}, home: pick(b.home, T) || {}, players
+    away: pick(b.away, T) || {}, home: pick(b.home, T) || {}, players,
+    ...(post[g.gameId] ? { post: post[g.gameId] } : {})
   });
 }
 
@@ -185,6 +190,8 @@ const out = {
   teams, weeks, boxes, polls, classes, classesWeek, classHistory, recruits, commits, stageCounts, recruitingWeek, rosters, topPlayers,
   awards: (awards?.winners || []).map((w) => ({ a: w.award, w: w.winner, s: w.school, t: w.teamId || teamByName[w.school] || null, pos: w.position, coach: w.recipientKind === "coach_role", mine: !!w.userControlled })),
   // Weekly players of the week: national plus one per conference, offense and defense.
+  bracket: (postseason?.slots || []).map((s, i) => ({ id: s.gameId, bowl: s.bowl || s.game?.bowlName || "", slot: s.slot ?? i, sa: s.awaySeed ?? null, sh: s.homeSeed ?? null, site: s.stadium || "",
+    a: s.game?.awayTeamId || null, h: s.game?.homeTeamId || null, an: s.game?.awayName || "", hn: s.game?.homeName || "", as: s.game?.awayScore ?? null, hs: s.game?.homeScore ?? null, st: s.game?.status || "" })),
   weeklyAwards: (awards?.weekly || []).map((wk) => ({ label: wk.label, week: wk.week, list: (wk.awards || []).map((x) => ({ type: /Defens/.test(x.award) ? "def" : "off", conf: x.conference, n: x.name, pos: x.position, s: x.school, t: x.teamId, res: x.result, line: String(x.statLine || "").trim().replace(/\s*\n\s*/g, " · ") })) })).sort((a, b) => a.week - b.week)
 };
 out.cfg = { label: cfg.label, status: cfg.status, legacy: !!cfg.legacy, pyramid: cfg.pyramid || null, ledgerStart: cfg.ledgerStart || [], canon: cfg.canon ? await readFile(cfg.canon, "utf8").catch(() => "") : "" };

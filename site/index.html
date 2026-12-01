@@ -164,7 +164,7 @@ function myGames() {
     if (g.a !== U && g.h !== U) return;
     const home = g.h === U;
     out.push({ week: w.label, current: w.current, id: g.id, home, opp: home ? g.a : g.h, oppName: home ? g.an : g.hn,
-      us: home ? g.hs : g.as, them: home ? g.as : g.hs, final: g.st === "final", box: D.boxes.find((b) => b.id === g.id) });
+      us: home ? g.hs : g.as, them: home ? g.as : g.hs, final: g.st === "final", box: D.boxes.find((b) => b.id === g.id), post: g.post || null });
   }));
   return out;
 }
@@ -423,7 +423,7 @@ function schedulePage() {
   const games = myGames();
   const wk = Math.max(0, D.weeks.findIndex((w) => w.current) - 1);
   return `<section class="card"><div class="hd"><h2>${esc(T[U].name)} schedule</h2></div><div class="scroll"><table class="stack" data-nosort><thead><tr><th>Week</th><th>Opponent</th><th>Their record</th><th class="n">Result</th></tr></thead><tbody>
-    ${games.map((g) => `<tr><td>${esc(g.week)}</td><td><span style="display:inline-flex;gap:8px;align-items:center">${badge(g.opp, 26)}<span>${g.home ? "vs" : "at"} <b>${nm(g.opp, g.oppName)}</b></span></span></td><td>${esc(T[g.opp]?.rec || "")}</td><td class="n">${g.final ? `<a href="#game-${esc(g.id)}">${g.us > g.them ? "W" : "L"} ${g.us}–${g.them}</a>` : '<span class="muted">–</span>'}</td></tr>`).join("")}
+    ${games.map((g) => `<tr><td>${g.post?.bowl ? `<b>${esc(g.post.bowl)}</b>` : esc(g.week)}</td><td><span style="display:inline-flex;gap:8px;align-items:center">${badge(g.opp, 26)}<span>${g.home ? "vs" : "at"} <b>${nm(g.opp, g.oppName)}</b></span></span></td><td>${esc(T[g.opp]?.rec || "")}</td><td class="n">${g.final ? `<a href="#game-${esc(g.id)}">${g.us > g.them ? "W" : "L"} ${g.us}–${g.them}</a>` : '<span class="muted">–</span>'}</td></tr>`).join("")}
   </tbody></table></div></section>
   <section class="card"><div class="hd"><h2>National scoreboard</h2><label class="note">Week <select id="wkSel">${D.weeks.map((w, i) => `<option value="${i}" ${i === wk ? "selected" : ""}>${esc(w.label)}</option>`).join("")}</select></label></div><div id="board"></div></section>`;
 }
@@ -471,7 +471,18 @@ function leaguePage() {
   const confs = [...new Set(D.teams.filter((t) => !t.fcs).map((t) => t.conf))].sort();
   return `<div class="row"><section class="card" style="flex:1 1 440px"><div class="hd"><h2>Standings</h2><select id="confSel" aria-label="Conference">${confs.map((c) => `<option ${c === conf ? "selected" : ""}>${esc(c)}</option>`).join("")}</select></div><div id="standings"></div></section>
     <section class="card" style="flex:1 1 360px"><div class="hd"><h2>Top 25</h2><div class="personas" role="group" aria-label="Poll" style="margin:0"><button data-poll="media" aria-pressed="${pollKind === "media"}">Media</button><button data-poll="coaches" aria-pressed="${pollKind === "coaches"}">Coaches</button></div></div><div id="poll"></div></section></div>
-    ${seasonAwardsCard()}${awardsCard()}`;
+    ${bracketCard()}${seasonAwardsCard()}${awardsCard()}`;
+}
+// College Football Playoff bracket, round by round, as Rewired captures it.
+function bracketCard() {
+  const B = (D.bracket || []).filter((g) => g.id);
+  if (!B.length) return "";
+  const round = (g) => /First Round/i.test(g.bowl) ? 0 : /National Championship/i.test(g.bowl) ? 3 : g.bowl ? 1 : 2;
+  const names = ["First round", "Quarterfinals", "Semifinals", "National championship"];
+  const side = (t, n, seed, pts, won) => `<div style="display:flex;align-items:center;gap:8px;padding:4px 0${t === U ? ";color:var(--team);font-weight:700" : ""}${won === false ? ";opacity:.55" : ""}">${t ? badge(t, 22) : '<span style="width:22px"></span>'}<span class="note" style="width:18px;text-align:right">${seed ?? ""}</span><span style="flex:1">${esc(t ? nm(t, n) : n || "TBD")}</span><span class="num" style="font-size:18px">${pts ?? ""}</span></div>`;
+  const cardFor = (g) => { const fin = g.st === "final" && g.as != null; return `<div style="border:1px solid var(--rule);border-radius:12px;padding:8px 10px;background:var(--card)${g.a === U || g.h === U ? ";border-color:var(--team);border-width:2px" : ""}"><div class="lab" style="margin-bottom:2px">${esc(g.bowl || "Semifinal")}${g.site && g.site !== g.bowl ? ` · ${esc(g.site)}` : ""}</div>${side(g.a, g.an, g.sa, fin ? g.as : null, fin ? g.as > g.hs : null)}${side(g.h, g.hn, g.sh, fin ? g.hs : null, fin ? g.hs > g.as : null)}</div>`; };
+  return `<section class="card" aria-label="College Football Playoff"><div class="hd"><h2>College Football Playoff</h2><span class="note">Seeds as the game set them</span></div>
+    ${[0, 1, 2, 3].map((r) => { const gs = B.filter((g) => round(g) === r).sort((a, b) => a.slot - b.slot); return gs.length ? `<h3 style="margin:14px 0 8px;font:700 13px/1 'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)">${names[r]}</h3><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px">${gs.map(cardFor).join("")}</div>` : ""; }).join("")}</section>`;
 }
 // Season awards, as the game hands them out at the end of the regular season.
 const AWARD_ORDER = ["Heisman Trophy", "Maxwell Award", "Walter Camp Award"];
@@ -1070,12 +1081,18 @@ function gameType(a, h) {
   if (ta.conf && ta.conf === th.conf) return `Game type: CONFERENCE game (both teams are in ${ta.conf}). It counts in the ${ta.conf} standings and the pyramid.`;
   return `Game type: NON-CONFERENCE game (${ta.name} plays in ${ta.conf || "no conference"}, ${th.name} plays in ${th.conf || "no conference"}). It does NOT count in either conference's standings or in the pyramid; never call it a conference game.`;
 }
+function postType(b) {
+  const p = b.post, cfp = /CFP|Playoff|National Championship/i.test(p.bowl) || p.sa != null;
+  const seeds = p.sa != null && p.sh != null ? ` No. ${p.sa} seed ${b.an} at No. ${p.sh} seed ${b.hn}${p.site ? ` (played at ${p.site})` : ""}.` : "";
+  return cfp ? `Game type: COLLEGE FOOTBALL PLAYOFF game, ${p.bowl}.${seeds} This is a playoff game, not a bowl game: the winner advances in the playoff bracket and the loser's season is over. It does not count in any conference standings or the pyramid.`
+    : `Game type: ${p.bowl}, a postseason bowl game. It does not count in any conference standings or the pyramid.`;
+}
 function canonBlock() { return D.cfg?.canon ? `\n\nPROGRAM CANON (fictional background for this dynasty; use it for color and continuity, never contradict it, never present it as real history, never quote real people named in it):\n${D.cfg.canon}` : ""; }
 function factsFor(b) {
   const lines = [];
   const side = (s, name) => `${name}: ${s.pts ?? ""} points (quarters ${[s.q1, s.q2, s.q3, s.q4].map((x) => x || 0).join("-")}${s.ot ? ", OT " + s.ot : ""}), ${s.yds || 0} total yards (${s.passYds || 0} pass, ${s.rushYds || 0} rush), ${s.firstDowns || 0} first downs, third downs ${s.thirdConv || 0}/${s.thirdAtt || 0}, turnovers ${s.turnovers || 0}, penalties ${s.pen || 0} for ${s.penYds || 0} yards.`;
   lines.push(`${b.week}. ${b.an} at ${b.hn}. Final: ${b.an} ${b.as}, ${b.hn} ${b.hs}.`);
-  lines.push(gameType(b.a, b.h));
+  lines.push(b.post?.bowl ? postType(b) : gameType(b.a, b.h));
   for (const [sd, name] of [[b.away, b.an], [b.home, b.hn]]) lines.push(hasStats(sd) ? side(sd, name) : `${name}: ${sd.pts ?? ""} points (quarters ${[sd.q1, sd.q2, sd.q3, sd.q4].map((x) => x || 0).join("-")}). The game recorded NO team or player stats for ${name} (an FCS opponent): do not state, estimate or imply their yards, players or other numbers.`);
   for (const [team, name] of [[b.aRaw, b.an], [b.hRaw, b.hn]]) {
     const ps = b.players.filter((p) => p.t === team);
