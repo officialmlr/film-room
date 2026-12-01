@@ -1063,12 +1063,17 @@ function factsFor(b) {
     lines.push(`${name} players:\n` + ps.map((p) => `- ${p.n} (${p.pos}): ${f(p)}`).filter((l) => !l.endsWith(": ")).join("\n"));
   }
   const me = T[U];
-  const done = myGames().filter((g) => g.final);
-  lines.push(`Context: ${me.name} (${me.conf}) is coached by ${D.coach?.name || "the user"}; season record now ${me.rec}, conference ${me.confRec}. Season results so far: ${done.map((g) => `${g.week} ${g.home ? "vs" : "at"} ${T[g.opp]?.name || g.oppName} ${g.us}-${g.them} (${T[g.opp]?.conf && T[g.opp].conf === me.conf ? "conference" : "non-conference"})`).join("; ")}. Only conference games count toward the conference record and the pyramid.`);
-  const pz = pyramidStatus();
+  // Everything here is as of this game, so coverage written later never leaks later results.
+  const all = myGames(), upto = all.findIndex((g) => g.id === b.id), done = all.filter((g, i) => g.final && (upto < 0 || i <= upto));
+  const isConf = (g) => T[g.opp]?.conf && T[g.opp].conf === me.conf && !/championship/i.test(g.week);
+  const wl = (gs) => `${gs.filter((g) => g.us > g.them).length}-${gs.filter((g) => g.us < g.them).length}`;
+  const latest = upto >= 0 && all.slice(upto + 1).some((g) => g.final) ? false : true;
+  lines.push(`Context: ${me.name} (${me.conf}) is coached by ${D.coach?.name || "the user"}; record after this game ${wl(done)}, conference ${wl(done.filter(isConf))}. Season results so far: ${done.map((g) => `${g.week} ${g.home ? "vs" : "at"} ${T[g.opp]?.name || g.oppName} ${g.us}-${g.them} (${T[g.opp]?.conf && T[g.opp].conf === me.conf ? "conference" : "non-conference"})`).join("; ")}. Only conference games count toward the conference record and the pyramid.`);
+  const pz = latest ? pyramidStatus() : "";
   if (pz) lines.push(pz);
-  const nx = myGames().find((g) => !g.final);
-  if (nx) lines.push(`Next game: ${nx.week} ${nx.home ? "vs" : "at"} ${T[nx.opp]?.name || nx.oppName} (${T[nx.opp]?.rec || ""}).`);
+  if (!latest) lines.push("This coverage is written about an earlier game: describe the season only as it stood right after this game, and do not mention any later game or result.");
+  const nx = upto >= 0 ? all.slice(upto + 1)[0] : all.find((g) => !g.final);
+  if (nx) lines.push(`Next game: ${nx.week} ${nx.home ? "vs" : "at"} ${T[nx.opp]?.name || nx.oppName} ${latest && T[nx.opp]?.rec ? ` (${T[nx.opp].rec})` : ""}.`);
   const aw = awardsFor(b); if (aw) lines.push(aw);
   const nt = notes[b.id]?.text?.trim();
   if (nt) lines.push(`COACH'S GAME NOTES (written by the person playing; treat as true, and these are the only details beyond the numbers you may use, including weather or injuries; use them as written and add no detail they do not state): ${nt}`);
