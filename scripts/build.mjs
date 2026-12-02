@@ -37,9 +37,15 @@ const postseason = (await tryJ(join(dir, "postseason.json")))?.data;
 const post = Object.fromEntries((postseason?.slots || []).map((s, i) => [s.gameId, { bowl: s.bowl || s.game?.bowlName || "", slot: s.slot ?? i, sa: s.awaySeed ?? null, sh: s.homeSeed ?? null, site: s.stadium || "" }]));
 
 const rename = (gameId, name) => overrides[gameId]?.[name] ?? name;
-const userTeam = schedule.teams.find((t) => t.userControlled) || null;
+// After the season ends Rewired's schedule stops listing teams. Keep the last full list and fall back to it.
+const cachePath = join(dir, "teams-cache.json");
+let teamList = schedule.teams || [];
+const fromCache = !teamList.length;
+if (fromCache) teamList = (await tryJ(cachePath)) || [];
+else { const fresh = JSON.stringify(teamList); if ((await readFile(cachePath, "utf8").catch(() => "")) !== fresh) await writeFile(cachePath, fresh); }
+const userTeam = teamList.find((t) => t.userControlled) || null;
 
-const teams = schedule.teams.map((t) => {
+const teams = teamList.map((t) => {
   const [abbr, color] = teamInfo[t.name] || [t.name.replace(/[^A-Z]/g, "").slice(0, 4) || t.name.slice(0, 4).toUpperCase(), null];
   return {
     id: t.teamId, name: t.name, abbr, color, conf: t.conference, rec: t.record, confRec: t.conferenceRecord,
@@ -70,6 +76,16 @@ const weeks = schedule.weeks.map((w) => ({
     ...(post[g.gameId] ? { post: post[g.gameId] } : {})
   }))
 }));
+
+if (fromCache) {
+  // The cached list predates the postseason: recount overall records from every final game.
+  const wl = {};
+  for (const w of weeks) for (const g of w.games) if (g.st === "final" && g.as != null) {
+    const [win, loss] = g.as > g.hs ? [g.a, g.h] : [g.h, g.a];
+    (wl[win] ||= [0, 0])[0]++; (wl[loss] ||= [0, 0])[1]++;
+  }
+  for (const t of teams) if (wl[t.id]) { [t.w, t.l] = wl[t.id]; t.rec = `${t.w}-${t.l}`; }
+}
 
 // Player stat codes worth showing, grouped the way a box score reads.
 const P = {
@@ -133,7 +149,7 @@ const classHistory = caps.filter((c) => c.dataset === "top_classes" && c.classes
 // Latest status for each recruit: 0 top 10, 1 top 5, 2 top 3, 3 battle, 4 soft commit, 5 hard commit, 6 signed.
 const statusCap = caps.filter((c) => c.dataset === "recruit_status" && c.status?.length).at(-1);
 const statusById = Object.fromEntries((statusCap?.status || []).map((s) => [s.recruitId, s]));
-const teamByName = Object.fromEntries(schedule.teams.map((t) => [t.name, t.teamId]));
+const teamByName = Object.fromEntries(teamList.map((t) => [t.name, t.teamId]));
 const slimRecruit = (r) => {
   const st = statusById[r.recruitId];
   return { id: r.recruitId, r: r.rank, n: r.name, s: r.stars, pos: r.position, from: [r.hometown, r.state].filter(Boolean).join(", "), arch: r.archetype,
@@ -149,7 +165,7 @@ const recruitingWeek = statusCap?.stage?.label || classesWeek;
 const RATE_KEYS = ["PSPD", "PACC", "PAGI", "PSTR", "PAWR", "PTHP", "PTHA", "PTUP", "PCAR", "PBCV", "PBTK", "PCTH", "PRRS", "PRRM", "PRRD", "PPBK", "PRBK", "PTAK", "PBSG", "PLPU", "PLPR", "PLMC", "PLZC", "PKPR", "PKAC"];
 const rosters = {};
 const topPlayers = {};
-for (const t of schedule.teams) {
+for (const t of teamList) {
   const r = (await tryJ(join(dir, "rosters", `${t.teamId}.json`)))?.data;
   if (!r) continue;
   const slim = (p, full) => {
@@ -176,7 +192,7 @@ for (const w of schedule.weeks) for (const g of w.games) {
   }
 }
 const nilTotals = {};
-for (const t of schedule.teams) {
+for (const t of teamList) {
   const r = (await tryJ(join(dir, "rosters", `${t.teamId}.json`)))?.data;
   if (r) nilTotals[t.teamId] = r.players.reduce((a, p) => a + (p.nilCompensation || 0), 0);
 }
