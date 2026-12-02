@@ -716,12 +716,41 @@ function recruitingPage() {
     <section class="card" style="flex:1 1 300px"><h2 style="margin-bottom:10px">Your commits</h2>${myCommits.length ? myCommits.map((c) => `<div style="padding:8px 0;border-top:1px solid var(--rule)"><b>${esc(c.n)}</b> <span class="muted">${esc(c.pos)} · ${"★".repeat(c.s)}</span><div class="note">No. ${c.r} nationally · ${esc(c.from)} · ${esc(STAGES[c.stage] || "")}${c.since ? " since " + esc(c.since) : ""}</div></div>`).join("") : '<p class="muted">No commitments yet. They show up here the week after a recruit commits.</p>'}
       <div class="lab" style="margin-top:14px">Where the ${D.recruits.length ? "nation's" : ""} recruits stand</div>${D.stageCounts.map((n, i) => (n ? `<div class="brow" style="grid-template-columns:100px minmax(0,1fr) 50px"><span style="font-size:13px">${STAGES[i]}</span><div class="bar"><i class="o" style="width:${pct(n, Math.max(...D.stageCounts))}%"></i></div><span class="num">${n}</span></div>` : "")).join("")}</section></div>
   ${boardSection()}
+  ${portalSection()}
   <section class="card story"><div class="hd"><div><div class="lab">${esc(RECRUITER.name)} · ${esc(RECRUITER.outlet)} · ${esc(D.recruitingWeek || "")}</div></div></div>
     ${col ? `<h3>${esc(col.headline)}</h3>${col.dek ? `<p class="dek">${esc(col.dek)}</p>` : ""}${String(col.body).split(/\n+/).map((x) => `<p>${esc(x)}</p>`).join("")}` : `<p class="muted">${sample ? "No column yet this week." : "The column can be written when Film Room is opened as your Claude page."}</p>`}
     ${sample ? `<button class="btn ${col ? "" : "solid"}" data-column="1">${col ? "Regenerate column" : "Write this week's column"}</button>` : ""}<p class="note" id="status-column"></p></section>
   <div class="row"><section class="card" style="flex:1 1 440px"><div class="hd"><h2>Class rankings</h2><span class="note">${esc(D.classesWeek || "")} · stars of committed recruits</span></div><div id="classes"></div></section>
     <section class="card" style="flex:1 1 360px"><div class="hd"><h2>Latest commitments</h2><span class="note">Nationwide, by recruit rank</span></div>${recent.length ? recent.map((c) => `<div style="display:flex;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--rule)">${badge(c.t, 26)}<div style="flex:1"><b style="font-size:14px">${esc(c.n)}</b> <span class="note">${esc(c.pos)} · ${"★".repeat(c.s)} · No. ${c.r}</span><div class="note">${esc(c.sch)} · ${esc(STAGES[c.stage])}</div></div></div>`).join("") : '<p class="muted">None yet.</p>'}</section></div>
   <section class="card"><div class="hd"><h2>Top recruits</h2><label class="note">Position <select id="recSel">${["All", ...new Set(D.recruits.map((r) => r.pos))].map((p) => `<option ${p === recFilter ? "selected" : ""}>${esc(p)}</option>`).join("")}</select></label></div><div id="recruitTable"></div></section>`;
+}
+// Transfer portal: who's leaving, who's coming, and portal players with FIU on their list.
+let portalView = "interest";
+function portalSection() {
+  const P = D.portal;
+  if (!P) return "";
+  const out = P.rows.filter((r) => r.from === U), inn = P.rows.filter((r) => r.to === U), want = P.rows.filter((r) => r.inf != null && r.to !== U && r.from !== U);
+  const top = P.rows.filter((r) => r.nr <= 100);
+  const status = (r) => r.to ? `${r.to === U ? "<b style='color:var(--team)'>Committed to " + esc(T[U].abbr) + "</b>" : "Committed to " + esc(T[r.to]?.name || "another school")}${r.since ? ` <span class="note">(${esc(r.since)})</span>` : ""}` : '<span class="muted">Still in the portal</span>';
+  const row = (r, extra) => `<tr><td class="n">${r.nr}</td><td><b>${esc(r.n)}</b></td><td>${esc(r.pos)}</td><td>${esc(r.yr)}</td><td class="n">${r.ovr ?? ""}</td><td class="n">${r.s}★</td><td>${r.from ? badge(r.from, 22) : ""}</td><td>${extra(r)}</td></tr>`;
+  const table = (rows, last, extra) => rows.length ? `<div class="scroll" style="max-height:520px;overflow-y:auto"><table class="stack"><thead><tr><th class="n">Rank</th><th>Player</th><th>Pos</th><th>Yr</th><th class="n">OVR</th><th class="n">Stars</th><th>From</th><th>${last}</th></tr></thead><tbody>${rows.map((r) => row(r, extra)).join("")}</tbody></table></div>` : '<p class="muted">None.</p>';
+  const views = { interest: ["Interested in " + T[U].abbr, want.length], out: ["Leaving " + T[U].abbr, out.length], in: ["Committed to " + T[U].abbr, inn.length], top: ["Top 100", top.length] };
+  const body = portalView === "out" ? table(out, "Status", status) : portalView === "in" ? table(inn, "Status", status) : portalView === "top" ? table(top, "Status", status)
+    : table(want, `${esc(T[U].abbr)} on his list`, (r) => `No. ${r.rank} of ${r.of || 10} <span class="note">(influence ${r.inf})</span>${r.to ? "<br>" + status(r) : ""}`);
+  return `<section class="card" aria-label="Transfer portal"><div class="hd"><h2>Transfer portal</h2><span class="note">${esc(P.stage || "")} · ${P.total} players, ${P.committed} committed</span></div>
+    <div class="personas" style="margin:0 0 10px">${Object.entries(views).map(([k, [l, n]]) => `<button data-portal="${k}"${k === portalView ? ' aria-pressed="true" style="background:var(--ink);color:var(--bg)"' : ""}>${esc(l)} · ${n}</button>`).join("")}</div>
+    ${body}
+    <p class="note">"${esc(T[U].abbr)} on his list" is where your school sits among the ten schools each player is most interested in, as the game reports it. Ratings are from the last roster capture.</p></section>`;
+}
+function portalFacts() {
+  const P = D.portal;
+  if (!P) return "";
+  const out = P.rows.filter((r) => r.from === U), inn = P.rows.filter((r) => r.to === U), want = P.rows.filter((r) => r.inf != null && !r.to).sort((a, b) => a.rank - b.rank || a.nr - b.nr).slice(0, 8);
+  const line = (r) => `${r.n} (${r.pos}, ${r.ovr ?? "?"} overall, ${r.s}-star, portal No. ${r.nr}, from ${T[r.from]?.name || "?"})`;
+  return `\nTRANSFER PORTAL (${P.stage}; ${P.total} players in the portal, ${P.committed} committed so far):
+Leaving ${T[U].name} via the portal: ${out.length ? out.map(line).join("; ") : "nobody"}.
+Portal players committed to ${T[U].name}: ${inn.length ? inn.map(line).join("; ") : "none yet"}.
+Uncommitted portal players with ${T[U].name} among their top schools: ${want.length ? want.map((r) => `${line(r)}, ${T[U].name} No. ${r.rank} on his list`).join("; ") : "none"}.`;
 }
 function recruitTable() {
   const rs = D.recruits.filter((r) => recFilter === "All" || r.pos === recFilter);
@@ -747,7 +776,7 @@ Team record ${T[U].rec}. Coach ${D.coach?.name || ""}.
 National top 10 classes: ${top}.
 Recruit pool status counts: ${D.stageCounts.map((n, i) => STAGES[i] + " " + n).join(", ")}.
 Notable commitments:
-${notable || "none yet"}${canonBlock()}${latestBoard() ? `\n${T[U].name}'S OWN RECRUITING BOARD (${latestBoard().week}, from the coach's board; the column may report this chase):\n${boardLines(latestBoard())}${latestBoard().notes?.length ? "\nCoach's notes this week: " + latestBoard().notes.join(" / ") : ""}${prevBoard() ? `\nPrevious board (${prevBoard().week}):\n${boardLines(prevBoard())}` : ""}` : ""}`;
+${notable || "none yet"}${portalFacts()}${canonBlock()}${latestBoard() ? `\n${T[U].name}'S OWN RECRUITING BOARD (${latestBoard().week}, from the coach's board; the column may report this chase):\n${boardLines(latestBoard())}${latestBoard().notes?.length ? "\nCoach's notes this week: " + latestBoard().notes.join(" / ") : ""}${prevBoard() ? `\nPrevious board (${prevBoard().week}):\n${boardLines(prevBoard())}` : ""}` : ""}`;
   try {
     const res = await sample.json(prompt, { modelTier: "default", cache: false });
     if (!res?.headline || !res?.body) throw { message: "The column came back empty." };
@@ -1196,6 +1225,7 @@ app.addEventListener("click", (e) => {
   if (e.target.closest("[data-intro-edit]")) { pressers.intro.done = false; route(); return; }
   if (e.target.closest("[data-intro-back]")) { const p = introDoc(); return saveIntro({ ...p, qa: [], done: false }).then(route); }
   if (e.target.closest("[data-intro-story]") && sample) { e.target.closest("button").disabled = true; return introStory(); }
+  const pv = e.target.closest("[data-portal]"); if (pv) { portalView = pv.dataset.portal; route(); return; }
   const ns = e.target.closest("[data-note-save]"); if (ns) return saveNote(ns.dataset.noteSave);
   const fd = e.target.closest("[data-feed]"); if (fd && sample) { fd.disabled = true; return makeFeed(fd.dataset.feed); }
   const cl = e.target.closest("[data-column]"); if (cl && sample) { cl.disabled = true; return writeColumn(); }

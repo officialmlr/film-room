@@ -165,6 +165,7 @@ const recruitingWeek = statusCap?.stage?.label || classesWeek;
 const RATE_KEYS = ["PSPD", "PACC", "PAGI", "PSTR", "PAWR", "PTHP", "PTHA", "PTUP", "PCAR", "PBCV", "PBTK", "PCTH", "PRRS", "PRRM", "PRRD", "PPBK", "PRBK", "PTAK", "PBSG", "PLPU", "PLPR", "PLMC", "PLZC", "PKPR", "PKAC"];
 const rosters = {};
 const topPlayers = {};
+const byPid = {}; // every rostered player, for the transfer portal
 for (const t of teamList) {
   const r = (await tryJ(join(dir, "rosters", `${t.teamId}.json`)))?.data;
   if (!r) continue;
@@ -177,9 +178,31 @@ for (const t of teamList) {
     }
     return o;
   };
+  for (const p of r.players) byPid[p.playerId] = { n: p.name, pos: p.position, yr: p.year, ovr: p.overall, t: t.teamId };
   const sorted = [...r.players].sort((a, b) => b.overall - a.overall);
   if (t.userControlled) rosters[t.teamId] = sorted.map((p) => slim(p, true));
   topPlayers[t.teamId] = sorted.slice(0, 6).map((p) => slim(p, false));
+}
+
+// Transfer portal. Entries carry a player id and the game's own team index; names come from the rosters,
+// and the index-to-school map is learned from where each portal player is rostered (cached for later stages).
+const portalCap = caps.filter((c) => c.dataset === "transfer_portal" && Array.isArray(c.portal) && c.portal.length).at(-1);
+let portal = null;
+if (portalCap) {
+  const idxPath = join(dir, "portal-index.json");
+  const idx = (await tryJ(idxPath)) || {};
+  for (const x of portalCap.portal) { const p = byPid[x.playerId]; if (p && idx[x.previousTeamIndex] == null) idx[x.previousTeamIndex] = p.t; }
+  const fresh = JSON.stringify(idx); if ((await readFile(idxPath, "utf8").catch(() => "")) !== fresh) await writeFile(idxPath, fresh);
+  const U = userTeam?.teamId;
+  const rows = portalCap.portal.map((x) => {
+    const p = byPid[x.playerId] || {};
+    const fiu = (x.targets || []).find((t) => idx[t.teamIndex] === U);
+    return { id: x.playerId, n: p.n || "Unknown player", pos: p.pos || "", yr: p.yr || "", ovr: p.ovr ?? null, s: x.stars, nr: x.nationalRank, pr: x.positionRank,
+      from: p.t || idx[x.previousTeamIndex] || null, to: x.committedTeamIndex != null ? idx[x.committedTeamIndex] || null : null, since: x.committedSince || null,
+      stage: x.stage, of: (x.targets || []).length, inf: fiu ? fiu.influence : null, rank: fiu ? (x.targets || []).indexOf(fiu) + 1 : null };
+  });
+  const keep = rows.filter((r) => r.nr <= 100 || r.from === U || r.to === U || r.inf != null).sort((a, b) => a.nr - b.nr);
+  portal = { stage: portalCap.stage?.label || null, total: rows.length, committed: rows.filter((r) => r.to).length, rows: keep };
 }
 
 // National scoring table from every final game in the schedule (all 138 schools).
@@ -206,6 +229,7 @@ const out = {
   teams, weeks, boxes, polls, classes, classesWeek, classHistory, recruits, commits, stageCounts, recruitingWeek, rosters, topPlayers,
   awards: (awards?.winners || []).map((w) => ({ a: w.award, w: w.winner, s: w.school, t: w.teamId || teamByName[w.school] || null, pos: w.position, coach: w.recipientKind === "coach_role", mine: !!w.userControlled })),
   // Weekly players of the week: national plus one per conference, offense and defense.
+  portal,
   bracket: (postseason?.slots || []).map((s, i) => ({ id: s.gameId, bowl: s.bowl || s.game?.bowlName || "", slot: s.slot ?? i, sa: s.awaySeed ?? null, sh: s.homeSeed ?? null, site: s.stadium || "",
     a: s.game?.awayTeamId || null, h: s.game?.homeTeamId || null, an: s.game?.awayName || "", hn: s.game?.homeName || "", as: s.game?.awayScore ?? null, hs: s.game?.homeScore ?? null, st: s.game?.status || "" })),
   weeklyAwards: (awards?.weekly || []).map((wk) => ({ label: wk.label, week: wk.week, list: (wk.awards || []).map((x) => ({ type: /Defens/.test(x.award) ? "def" : "off", conf: x.conference, n: x.name, pos: x.position, s: x.school, t: x.teamId, res: x.result, line: String(x.statLine || "").trim().replace(/\s*\n\s*/g, " · ") })) })).sort((a, b) => a.week - b.week)
