@@ -11,21 +11,22 @@
     "role": "owner",
     "visibility": "private",
     "trackingState": "active",
-    "currentSeason": 2026,
+    "currentSeason": 2027,
     "lastCaptureAt": null,
     "access": "active",
     "seasons": [
+      2027,
       2026
     ],
     "stage": {
-      "key": "[\"hub\",2026,0,6,8,8]",
-      "label": "Training Results",
-      "year": 2026,
-      "phase": "offseason",
-      "week": null
+      "key": "[\"hub\",2027,1,0,0,1]",
+      "label": "Preseason Week 0",
+      "year": 2027,
+      "phase": "preseason",
+      "week": 0
     },
     "stageState": "stable",
-    "stageObservedAt": 1796198341908,
+    "stageObservedAt": 1796198884369,
     "datasets": [
       "schedule",
       "rankings",
