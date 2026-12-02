@@ -9,20 +9,27 @@ const built = [];
 for (const cfg of config) {
   if (cfg.hidden) { console.log(`${cfg.id}: hidden, skipped`); continue; }
   try { await readFile(join("data", cfg.id, "league.json")); } catch { console.log(`${cfg.id}: no data yet, skipped`); continue; }
-  built.push(await buildOne(cfg.id, cfg));
+  // Every season gets its own file; the current one keeps the plain name.
+  const root = join("data", cfg.id);
+  const league = JSON.parse(await readFile(join(root, "league.json"), "utf8"));
+  const seasons = (await readdir(root, { withFileTypes: true })).filter((d) => d.isDirectory() && /^\d{4}$/.test(d.name)).map((d) => d.name).sort();
+  const current = String(league?.data?.currentSeason ?? seasons.at(-1));
+  for (const s of seasons) if (s !== current) await buildOne(cfg.id, cfg, s, false);
+  const entry = await buildOne(cfg.id, cfg, current, true);
+  built.push({ ...entry, seasons: seasons.map(Number) });
 }
 await mkdir("site", { recursive: true });
 await writeFile("site/leagues.json", JSON.stringify({ leagues: built }));
 console.log(`site/leagues.json: ${built.map((b) => b.label).join(", ")}`);
 
-async function buildOne(LEAGUE, cfg) {
+async function buildOne(LEAGUE, cfg, seasonArg, isCurrent) {
 const root = join("data", LEAGUE);
 const J = async (f) => JSON.parse(await readFile(f, "utf8"));
 const tryJ = async (f) => { try { return await J(f); } catch { return null; } };
 
 const league = await J(join(root, "league.json"));
 const seasons = (await readdir(root, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name).sort();
-const season = String(league?.data?.currentSeason ?? seasons.at(-1));
+const season = String(seasonArg ?? league?.data?.currentSeason ?? seasons.at(-1));
 const dir = join(root, season);
 const teamInfo = await J("config/teams.json");
 const overrides = (await tryJ("config/overrides.json"))?.games || {};
@@ -223,7 +230,8 @@ for (const t of teams) { if (scoring[t.id]) t.sc = scoring[t.id]; if (nilTotals[
 
 const out = {
   builtAt: Math.max(schedule.capturedAt || 0, schedule.teamsCapturedAt || 0, ...boxes.map(() => 0)) || null,
-  league: { id: LEAGUE, name: league?.data?.name, season: Number(season), stage: league?.data?.stage?.label || schedule.currentStage?.label, lastCapture: league?.data?.lastCaptureAt },
+  league: { id: LEAGUE, name: league?.data?.name, season: Number(season), stage: isCurrent ? league?.data?.stage?.label || schedule.currentStage?.label : "Final", current: isCurrent, lastCapture: league?.data?.lastCaptureAt },
+  firstSeason: Number(seasons[0]), seasons: seasons.map(Number),
   user: userTeam ? userTeam.teamId : null,
   coach: coaches?.active?.find((c) => c.role === "HC" && c.userControlled) || null,
   teams, weeks, boxes, polls, classes, classesWeek, classHistory, recruits, commits, stageCounts, recruitingWeek, rosters, topPlayers,
@@ -237,8 +245,9 @@ const out = {
 out.cfg = { label: cfg.label, status: cfg.status, legacy: !!cfg.legacy, pyramid: cfg.pyramid || null, ledgerStart: cfg.ledgerStart || [], canon: cfg.canon ? await readFile(cfg.canon, "utf8").catch(() => "") : "" };
 await mkdir("site/data", { recursive: true });
 const text = JSON.stringify(out);
-await writeFile(`site/data/${LEAGUE}.json`, text);
-console.log(`site/data/${LEAGUE}.json: ${(text.length / 1024).toFixed(0)} KB, ${boxes.length} box scores, ${teams.length} teams`);
+const outName = isCurrent ? `${LEAGUE}.json` : `${LEAGUE}-${season}.json`;
+await writeFile(`site/data/${outName}`, text);
+console.log(`site/data/${outName}: ${(text.length / 1024).toFixed(0)} KB, ${boxes.length} box scores, ${teams.length} teams`);
 return { id: LEAGUE, label: cfg.label, status: cfg.status, team: userTeam?.name || null, season: Number(season), stage: out.league.stage };
 
 }

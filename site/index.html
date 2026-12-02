@@ -97,7 +97,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
 <header class="mast"><div class="wrap">
   <div class="mtop">
     <div class="brand"><span id="mBadge"></span><div><div class="wordmark">Film Room</div><div class="sub" id="mSub">Loading your dynasty…</div></div></div>
-    <div class="kpis"><label class="kpi" id="lgWrap" hidden><span>Dynasty</span><select id="lgSel" aria-label="Dynasty" style="display:block;margin-top:4px"></select></label><div class="kpi"><span id="kRecLab">Record</span><b id="kRec">–</b></div><div class="kpi"><span>Now</span><b id="kStage">–</b></div></div>
+    <div class="kpis"><label class="kpi" id="lgWrap" hidden><span>Dynasty</span><select id="lgSel" aria-label="Dynasty" style="display:block;margin-top:4px"></select></label><label class="kpi" id="seaWrap" hidden><span>Season</span><select id="seaSel" aria-label="Season" style="display:block;margin-top:4px"></select></label><div class="kpi"><span id="kRecLab">Record</span><b id="kRec">–</b></div><div class="kpi"><span>Now</span><b id="kStage">–</b></div></div>
   </div>
   <nav class="tabs" aria-label="Sections">
     <a href="#home">Home</a><a href="#pyramid" id="pyrTab" hidden>Pyramid</a><a href="#schedule">Schedule</a><a href="#stats">Stats</a><a href="#roster">Roster</a><a href="#recruiting">Recruiting</a><a href="#league">League</a><a href="#newsroom">Newsroom</a>
@@ -355,7 +355,7 @@ function home() {
   const last = [...games].reverse().find((g) => g.final && g.box);
   const next = games.find((g) => !g.final);
   return `${scheduleStrip(games)}
-  <div class="row"><div class="main" style="display:flex;flex-direction:column;gap:24px">${last ? lastGameCard(last) : `<section class="card" aria-label="Introductory press conference"><div class="hd"><h2>Introductory press conference</h2>${introDoc()?.done ? '<span class="note">The writers can quote you</span>' : ""}</div>${introBlock()}</section>`}<div class="row"><div style="flex:1 1 300px">${quarterChart(games)}</div><div style="flex:1 1 300px">${yardsChart(games)}</div></div>${leadersCard()}</div>
+  <div class="row"><div class="main" style="display:flex;flex-direction:column;gap:24px">${last ? lastGameCard(last) : D.league.season !== (D.firstSeason ?? D.league.season) ? `<section class="card"><h2>No games yet this season</h2><p class="muted">The ${D.league.season} schedule shows up here once Rewired captures it. Last season is under Season in the header.</p></section>` : `<section class="card" aria-label="Introductory press conference"><div class="hd"><h2>Introductory press conference</h2>${introDoc()?.done ? '<span class="note">The writers can quote you</span>' : ""}</div>${introBlock()}</section>`}<div class="row"><div style="flex:1 1 300px">${quarterChart(games)}</div><div style="flex:1 1 300px">${yardsChart(games)}</div></div>${leadersCard()}</div>
   <aside class="side">${nextGameCard(next)}${last && feeds[last.id] ? `<section class="card"><div class="hd"><h2>The feed</h2><a class="lab" href="#game-${esc(last.id)}">All posts</a></div>${feedBlock(last.id, 4)}</section>` : ""}${recruitMini()}${snapshot(games)}${trenches()}${topPoll()}</aside></div>`;
 }
 function recruitMini() {
@@ -544,6 +544,8 @@ function classesTable() {
 // My board: the recruits the coach is chasing, read from photos of the in-game board or typed in.
 const boardKey = (w) => String(w || "").replace(/[^A-Za-z0-9_-]/g, "-") || "week";
 function boardsSorted() { return Object.values(boards).sort((a, b) => (a.at || 0) - (b.at || 0)); }
+const seasonTag = () => (D.league.season === (D.firstSeason ?? D.league.season) ? "" : D.league.season + "-");
+const inSeason = (v) => (v.season ?? D.firstSeason ?? D.league.season) === D.league.season;
 function latestBoard() { return boardsSorted().at(-1) || null; }
 function prevBoard() { return boardsSorted().at(-2) || null; }
 function boardLines(bd) { return (bd?.entries || []).map((e) => `${e.name}${e.pos ? " (" + e.pos + ")" : ""}${e.stars ? ", " + e.stars + "-star" : ""}${e.rank ? ", No. " + e.rank : ""}${e.stage ? ", stage: " + e.stage : ""}${e.spot ? ", " + T[U].name + " is No. " + e.spot + " on his list" : ""}${e.trend && e.trend !== "same" ? " (" + e.trend + " this week)" : ""}${e.interest ? ", interest: " + e.interest : ""}${e.schools ? ", also on his list: " + e.schools : ""}${e.note ? ", note: " + e.note : ""}`).join("\n"); }
@@ -583,8 +585,8 @@ function boardSection() {
 async function saveBoard(entries, note) {
   const key = boardKey(boardWeek);
   const notes = [...(boards[key]?.notes || []), ...(note ? [note] : [])];
-  boards[key] = { week: boardWeek, entries, notes, at: boards[key]?.at || Date.now() };
-  const ok = await saveDoc("boards/" + key, boards[key]);
+  boards[key] = { week: boardWeek, season: D.league.season, entries, notes, at: boards[key]?.at || Date.now() };
+  const ok = await saveDoc("boards/" + seasonTag() + key, boards[key]);
   route();
   if (!ok && db) document.getElementById("status-board").textContent = "Shown here, but it could not be saved.";
   return ok;
@@ -780,9 +782,9 @@ ${notable || "none yet"}${portalFacts()}${canonBlock()}${latestBoard() ? `\n${T[
   try {
     const res = await sample.json(prompt, { modelTier: "default", cache: false });
     if (!res?.headline || !res?.body) throw { message: "The column came back empty." };
-    const doc = { week: D.recruitingWeek, headline: String(res.headline), dek: String(res.dek || ""), body: String(res.body), at: Date.now() };
+    const doc = { week: D.recruitingWeek, season: D.league.season, headline: String(res.headline), dek: String(res.dek || ""), body: String(res.body), at: Date.now() };
     columns[D.recruitingWeek] = doc;
-    await saveDoc("columns/" + D.recruitingWeek.replace(/[^A-Za-z0-9_-]/g, "-"), doc);
+    await saveDoc("columns/" + seasonTag() + D.recruitingWeek.replace(/[^A-Za-z0-9_-]/g, "-"), doc);
     route();
   } catch (e) { st.textContent = e?.code === "rate_limited" ? "Claude is busy. Try again in a minute." : "That did not work: " + (e?.message || "unknown error"); }
 }
@@ -1295,16 +1297,21 @@ function loadStore() {
     load("stories", (v) => { if (v.gameId) stories[v.gameId + "-" + v.persona] = v; }),
     load("pressers", (v) => { if (v.gameId) pressers[v.gameId] = v; }),
     load("feed", (v) => { if (v.gameId) feeds[v.gameId] = v; }),
-    load("columns", (v) => { if (v.week) columns[v.week] = v; }),
-    load("boards", (v) => { if (v.week) boards[boardKey(v.week)] = v; }),
+    load("columns", (v) => { if (v.week && inSeason(v)) columns[v.week] = v; }),
+    load("boards", (v) => { if (v.week && inSeason(v)) boards[boardKey(v.week)] = v; }),
     load("ledger", (v) => { if (v.season) ledger[v.season] = v; }),
     load("notes", (v) => { if (v.gameId) notes[v.gameId] = v; })
   ]).then(() => { clearTimeout(timer); if (!document.activeElement?.matches?.("textarea")) route(); });
 }
-function openLeague(id) {
+function openLeague(id, season) {
   L = LEAGUES.find((l) => l.id === id) || LEAGUES[0];
   try { localStorage.setItem("filmroom-league", L.id); } catch {}
-  return fetch(`data/${L.id}.json`).then((r) => r.json()).then((d) => {
+  const past = season && season !== L.season;
+  const ss = document.getElementById("seaSel"), list = [...(L.seasons || [L.season])].sort((a, b) => b - a);
+  ss.innerHTML = list.map((y) => `<option value="${y}">${y}${y === L.season ? " (current)" : ""}</option>`).join("");
+  ss.value = String(past ? season : L.season);
+  document.getElementById("seaWrap").hidden = list.length < 2;
+  return fetch(past ? `data/${L.id}-${season}.json` : `data/${L.id}.json`).then((r) => r.json()).then((d) => {
     D = d; U = d.user; T = Object.fromEntries(d.teams.map((t) => [t.id, t])); UT = T[U];
     L.legacy = !!d.cfg?.legacy;
     conf = null; boardWeek = null; rosterFilter = "All"; recFilter = "All";
@@ -1322,6 +1329,7 @@ fetch("leagues.json").then((r) => r.json()).then((list) => {
   sel.value = first.id;
   document.getElementById("lgWrap").hidden = LEAGUES.length < 2;
   sel.addEventListener("change", () => { openLeague(sel.value).then(() => { location.hash = "#home"; }); });
+  document.getElementById("seaSel").addEventListener("change", (e) => { openLeague(L.id, +e.target.value).then(() => { location.hash = "#home"; route(); }); });
   return openLeague(first.id);
 }).catch(() => { app.innerHTML = '<section class="card empty">Could not load the dynasty data.</section>'; });
 

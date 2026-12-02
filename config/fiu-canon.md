@@ -15,9 +15,14 @@ PROGRAM IDENTITY
 - Starting point: about a one-star program, team overall 74, few Dynasty Points. Standout young running back Devonte Lyons; quarterback JJ Kohl has a big arm but inconsistent deep accuracy.
 
 THE LEAGUE STRUCTURE (custom house rules, fictional)
-- A three-tier promotion/relegation pyramid: American (top tier, 14 teams) > Sun Belt (12) > Conference USA (12, bottom tier). Charlotte opens in Conference USA, alongside FIU: the commissioner judged them a bottom feeder not ready even for the Sun Belt, so they start at the bottom of the pyramid just like FIU. Promotion runs Conference USA top two up to the Sun Belt, Sun Belt top two up to the American.
+- A three-tier promotion/relegation pyramid: American (top tier, 14 teams) > Sun Belt (12) > Conference USA (12, bottom tier). In the inaugural 2026 season Charlotte opened in Conference USA, alongside FIU: the commissioner judged them a bottom feeder not ready even for the Sun Belt, so they start at the bottom of the pyramid just like FIU. Promotion runs Conference USA top two up to the Sun Belt, Sun Belt top two up to the American.
 - Each year, by regular-season conference winning percentage: the top two of the Sun Belt and of Conference USA move up; the bottom two of the American and of the Sun Belt move down. No exceptions, FIU included. A conference championship is its own achievement and does not change promotion.
 - Possible far-future storylines, none promised: an American title, national relevance, an ACC invitation, offers from Florida or the Dolphins. Nothing is predetermined; never predict or announce these as coming.
+
+SEASON HISTORY (what has actually happened in this save)
+- 2026, year one, Conference USA: 13-1, 8-0 in conference, Conference USA champions (beat Delaware 40-17 in the title game), reached No. 11 in the media poll. Lost 23-13 at No. 5 seed Oklahoma in the College Football Playoff first round as the No. 12 seed; Oklahoma went on to win the national championship. Devonte Lyons won the Doak Walker Award and three Conference USA Offensive Player of the Week awards; kicker Robert Czeremcha won the Lou Groza Award. The offensive line gave up six sacks in the playoff loss.
+- 2026 pyramid moves (in effect for 2027): FIU and Delaware promoted from Conference USA to the Sun Belt; Old Dominion and Louisiana Tech promoted from the Sun Belt to the American; Temple and Rice relegated from the American to the Sun Belt; Troy and Georgia Southern relegated from the Sun Belt to Conference USA.
+- 2027, year two: FIU now plays in the Sun Belt, the middle tier, alongside Delaware, Temple and Rice. Several seniors are gone and the team rating dipped to the high 60s; transfers Amaris Williams (DL, from Georgia), Donta Simpson (DL, from Missouri) and Deon Williams (DL, from Illinois) joined.
 
 WRITING RULES FOR THIS DYNASTY
 - Promotion and relegation stakes are a natural angle for stories, questions and fan posts in season.
