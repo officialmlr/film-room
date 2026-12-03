@@ -68771,23 +68771,1834 @@
         ]
       },
       {
-        "dataset": "recruit_status",
+        "dataset": "top_classes",
         "stage": {
-          "key": "[\"hub\",2027,1,1,2,3]",
-          "label": "Week 2",
+          "key": "[\"hub\",2027,1,1,3,4]",
+          "label": "Week 3",
           "year": 2027,
           "phase": "season",
-          "week": 2
+          "week": 3
+        },
+        "classYear": 2027,
+        "state": "available",
+        "finalized": false,
+        "capturedAt": 1796279181417,
+        "recruits": [],
+        "classes": [
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 1,
+            "three": 3,
+            "points": 44.54999923706055,
+            "school": "Auburn",
+            "teamId": "832438281",
+            "commits": 3,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 2,
+            "three": 2,
+            "points": 29.850000381469727,
+            "school": "Clemson",
+            "teamId": "832438293",
+            "commits": 2,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 3,
+            "three": 2,
+            "points": 29.850000381469727,
+            "school": "Virginia Tech",
+            "teamId": "832438406",
+            "commits": 2,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 4,
+            "three": 2,
+            "points": 29.850000381469727,
+            "school": "Oregon",
+            "teamId": "832438364",
+            "commits": 2,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 5,
+            "three": 2,
+            "points": 29.850000381469727,
+            "school": "Texas A&M",
+            "teamId": "832438385",
+            "commits": 2,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 6,
+            "three": 2,
+            "points": 29.850000381469727,
+            "school": "Oklahoma State",
+            "teamId": "832438361",
+            "commits": 2,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 7,
+            "three": 1,
+            "points": 15,
+            "school": "USC",
+            "teamId": "832438398",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 8,
+            "three": 1,
+            "points": 15,
+            "school": "Purdue",
+            "teamId": "832438368",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 9,
+            "three": 1,
+            "points": 15,
+            "school": "Iowa",
+            "teamId": "832438320",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 10,
+            "three": 1,
+            "points": 15,
+            "school": "Penn State",
+            "teamId": "832438366",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 11,
+            "three": 1,
+            "points": 15,
+            "school": "Michigan State",
+            "teamId": "832438340",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 12,
+            "three": 1,
+            "points": 15,
+            "school": "Florida",
+            "teamId": "832438308",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 13,
+            "three": 1,
+            "points": 15,
+            "school": "Alabama",
+            "teamId": "832438274",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 14,
+            "three": 1,
+            "points": 15,
+            "school": "Oklahoma",
+            "teamId": "832438360",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 15,
+            "three": 1,
+            "points": 15,
+            "school": "Texas",
+            "teamId": "832438384",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 16,
+            "three": 1,
+            "points": 15,
+            "school": "Texas Tech",
+            "teamId": "832438387",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 17,
+            "three": 1,
+            "points": 15,
+            "school": "Iowa State",
+            "teamId": "832438321",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 18,
+            "three": 1,
+            "points": 15,
+            "school": "BYU",
+            "teamId": "832438288",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 19,
+            "three": 1,
+            "points": 15,
+            "school": "Army",
+            "teamId": "832438280",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 20,
+            "three": 1,
+            "points": 15,
+            "school": "Wake Forest",
+            "teamId": "832438407",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 21,
+            "three": 1,
+            "points": 15,
+            "school": "Florida State",
+            "teamId": "832438310",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 22,
+            "three": 1,
+            "points": 15,
+            "school": "FLA Atlantic",
+            "teamId": "832438309",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 1,
+            "five": 0,
+            "four": 0,
+            "rank": 23,
+            "three": 0,
+            "points": 10,
+            "school": "USF",
+            "teamId": "832438399",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 1,
+            "five": 0,
+            "four": 0,
+            "rank": 24,
+            "three": 0,
+            "points": 10,
+            "school": "Tulane",
+            "teamId": "832438390",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 1,
+            "five": 0,
+            "four": 0,
+            "rank": 25,
+            "three": 0,
+            "points": 10,
+            "school": "Tulsa",
+            "teamId": "832438391",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 1,
+            "five": 0,
+            "four": 0,
+            "rank": 26,
+            "three": 0,
+            "points": 10,
+            "school": "Syracuse",
+            "teamId": "832438380",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 1,
+            "five": 0,
+            "four": 0,
+            "rank": 27,
+            "three": 0,
+            "points": 10,
+            "school": "West Virginia",
+            "teamId": "832438410",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 1,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 28,
+            "three": 0,
+            "points": 5,
+            "school": "W. Michigan",
+            "teamId": "832438412",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 1,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 29,
+            "three": 0,
+            "points": 5,
+            "school": "Texas State",
+            "teamId": "832438386",
+            "commits": 1,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 30,
+            "three": 0,
+            "points": 0,
+            "school": "Ole Miss",
+            "teamId": "832438363",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 31,
+            "three": 0,
+            "points": 0,
+            "school": "Akron",
+            "teamId": "832438273",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 32,
+            "three": 0,
+            "points": 0,
+            "school": "Ball State",
+            "teamId": "832438282",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 33,
+            "three": 0,
+            "points": 0,
+            "school": "Bowling Green",
+            "teamId": "832438286",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 34,
+            "three": 0,
+            "points": 0,
+            "school": "Buffalo",
+            "teamId": "832438287",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 35,
+            "three": 0,
+            "points": 0,
+            "school": "C. Michigan",
+            "teamId": "832438290",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 36,
+            "three": 0,
+            "points": 0,
+            "school": "E. Michigan",
+            "teamId": "832438300",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 37,
+            "three": 0,
+            "points": 0,
+            "school": "Kent State",
+            "teamId": "832438327",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 38,
+            "three": 0,
+            "points": 0,
+            "school": "Miami (OH)",
+            "teamId": "832438338",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 39,
+            "three": 0,
+            "points": 0,
+            "school": "Ohio",
+            "teamId": "832438358",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 40,
+            "three": 0,
+            "points": 0,
+            "school": "Sac State",
+            "teamId": "832438371",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 41,
+            "three": 0,
+            "points": 0,
+            "school": "Toledo",
+            "teamId": "832438388",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 42,
+            "three": 0,
+            "points": 0,
+            "school": "Massachusetts",
+            "teamId": "832438396",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 43,
+            "three": 0,
+            "points": 0,
+            "school": "Air Force",
+            "teamId": "832438272",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 44,
+            "three": 0,
+            "points": 0,
+            "school": "Hawai'i",
+            "teamId": "832438316",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 45,
+            "three": 0,
+            "points": 0,
+            "school": "Nevada",
+            "teamId": "832438349",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 46,
+            "three": 0,
+            "points": 0,
+            "school": "New Mexico",
+            "teamId": "832438350",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 47,
+            "three": 0,
+            "points": 0,
+            "school": "NDSU",
+            "teamId": "832438353",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 48,
+            "three": 0,
+            "points": 0,
+            "school": "NIU",
+            "teamId": "832438355",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 49,
+            "three": 0,
+            "points": 0,
+            "school": "San Jose State",
+            "teamId": "832438374",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 50,
+            "three": 0,
+            "points": 0,
+            "school": "UNLV",
+            "teamId": "832438397",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 51,
+            "three": 0,
+            "points": 0,
+            "school": "UTEP",
+            "teamId": "832438402",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 52,
+            "three": 0,
+            "points": 0,
+            "school": "Wyoming",
+            "teamId": "832438414",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 53,
+            "three": 0,
+            "points": 0,
+            "school": "Mississippi St",
+            "teamId": "832438343",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 54,
+            "three": 0,
+            "points": 0,
+            "school": "Boise State",
+            "teamId": "832438284",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 55,
+            "three": 0,
+            "points": 0,
+            "school": "Colorado State",
+            "teamId": "832438296",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 56,
+            "three": 0,
+            "points": 0,
+            "school": "Fresno State",
+            "teamId": "832438311",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 57,
+            "three": 0,
+            "points": 0,
+            "school": "LSU",
+            "teamId": "832438333",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 58,
+            "three": 0,
+            "points": 0,
+            "school": "Arkansas",
+            "teamId": "832438278",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 59,
+            "three": 0,
+            "points": 0,
+            "school": "Vanderbilt",
+            "teamId": "832438404",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 60,
+            "three": 0,
+            "points": 0,
+            "school": "FIU",
+            "teamId": "832438307",
+            "commits": 0,
+            "userControlled": true
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 61,
+            "three": 0,
+            "points": 0,
+            "school": "Southern Miss",
+            "teamId": "832438378",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 62,
+            "three": 0,
+            "points": 0,
+            "school": "South Alabama",
+            "teamId": "832438376",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 63,
+            "three": 0,
+            "points": 0,
+            "school": "Oregon State",
+            "teamId": "832438365",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 64,
+            "three": 0,
+            "points": 0,
+            "school": "San Diego St.",
+            "teamId": "832438373",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 65,
+            "three": 0,
+            "points": 0,
+            "school": "Utah State",
+            "teamId": "832438401",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 66,
+            "three": 0,
+            "points": 0,
+            "school": "Washington St.",
+            "teamId": "832438409",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 67,
+            "three": 0,
+            "points": 0,
+            "school": "Rice",
+            "teamId": "832438369",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 68,
+            "three": 0,
+            "points": 0,
+            "school": "Louisiana",
+            "teamId": "832438330",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 69,
+            "three": 0,
+            "points": 0,
+            "school": "Arkansas State",
+            "teamId": "832438279",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 70,
+            "three": 0,
+            "points": 0,
+            "school": "Marshall",
+            "teamId": "832438334",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 71,
+            "three": 0,
+            "points": 0,
+            "school": "Temple",
+            "teamId": "832438382",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 72,
+            "three": 0,
+            "points": 0,
+            "school": "Georgia State",
+            "teamId": "832438314",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 73,
+            "three": 0,
+            "points": 0,
+            "school": "Georgia",
+            "teamId": "832438312",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 74,
+            "three": 0,
+            "points": 0,
+            "school": "Tennessee",
+            "teamId": "832438383",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 75,
+            "three": 0,
+            "points": 0,
+            "school": "Delaware",
+            "teamId": "832438298",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 76,
+            "three": 0,
+            "points": 0,
+            "school": "C. Carolina",
+            "teamId": "832438294",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 77,
+            "three": 0,
+            "points": 0,
+            "school": "App St.",
+            "teamId": "832438275",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 78,
+            "three": 0,
+            "points": 0,
+            "school": "South Carolina",
+            "teamId": "832438377",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 79,
+            "three": 0,
+            "points": 0,
+            "school": "Kentucky",
+            "teamId": "832438328",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 80,
+            "three": 0,
+            "points": 0,
+            "school": "Missouri",
+            "teamId": "832438344",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 81,
+            "three": 0,
+            "points": 0,
+            "school": "Kansas State",
+            "teamId": "832438325",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 82,
+            "three": 0,
+            "points": 0,
+            "school": "Kansas",
+            "teamId": "832438324",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 83,
+            "three": 0,
+            "points": 0,
+            "school": "Houston",
+            "teamId": "832438317",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 84,
+            "three": 0,
+            "points": 0,
+            "school": "Colorado",
+            "teamId": "832438295",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 85,
+            "three": 0,
+            "points": 0,
+            "school": "Cincinnati",
+            "teamId": "832438292",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 86,
+            "three": 0,
+            "points": 0,
+            "school": "Baylor",
+            "teamId": "832438283",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 87,
+            "three": 0,
+            "points": 0,
+            "school": "Arizona State",
+            "teamId": "832438277",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 88,
+            "three": 0,
+            "points": 0,
+            "school": "Arizona",
+            "teamId": "832438276",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 89,
+            "three": 0,
+            "points": 0,
+            "school": "James Madison",
+            "teamId": "832438323",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 90,
+            "three": 0,
+            "points": 0,
+            "school": "UAB",
+            "teamId": "832438392",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 91,
+            "three": 0,
+            "points": 0,
+            "school": "Louisiana Tech",
+            "teamId": "832438331",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 92,
+            "three": 0,
+            "points": 0,
+            "school": "UTSA",
+            "teamId": "832438403",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 93,
+            "three": 0,
+            "points": 0,
+            "school": "North Texas",
+            "teamId": "832438354",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 94,
+            "three": 0,
+            "points": 0,
+            "school": "Old Dominion",
+            "teamId": "832438362",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 95,
+            "three": 0,
+            "points": 0,
+            "school": "Navy",
+            "teamId": "832438346",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 96,
+            "three": 0,
+            "points": 0,
+            "school": "Memphis",
+            "teamId": "832438336",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 97,
+            "three": 0,
+            "points": 0,
+            "school": "East Carolina",
+            "teamId": "832438301",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 98,
+            "three": 0,
+            "points": 0,
+            "school": "Stanford",
+            "teamId": "832438379",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 99,
+            "three": 0,
+            "points": 0,
+            "school": "California",
+            "teamId": "832438289",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 100,
+            "three": 0,
+            "points": 0,
+            "school": "SMU",
+            "teamId": "832438375",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 101,
+            "three": 0,
+            "points": 0,
+            "school": "Virginia",
+            "teamId": "832438405",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 102,
+            "three": 0,
+            "points": 0,
+            "school": "Pittsburgh",
+            "teamId": "832438367",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 103,
+            "three": 0,
+            "points": 0,
+            "school": "North Carolina",
+            "teamId": "832438352",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 104,
+            "three": 0,
+            "points": 0,
+            "school": "Miami",
+            "teamId": "832438337",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 105,
+            "three": 0,
+            "points": 0,
+            "school": "Georgia Tech",
+            "teamId": "832438315",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 106,
+            "three": 0,
+            "points": 0,
+            "school": "Duke",
+            "teamId": "832438299",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 107,
+            "three": 0,
+            "points": 0,
+            "school": "Louisville",
+            "teamId": "832438332",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 108,
+            "three": 0,
+            "points": 0,
+            "school": "Boston College",
+            "teamId": "832438285",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 109,
+            "three": 0,
+            "points": 0,
+            "school": "NC State",
+            "teamId": "832438347",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 110,
+            "three": 0,
+            "points": 0,
+            "school": "Notre Dame",
+            "teamId": "832438357",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 111,
+            "three": 0,
+            "points": 0,
+            "school": "UConn",
+            "teamId": "832438297",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 112,
+            "three": 0,
+            "points": 0,
+            "school": "UL Monroe",
+            "teamId": "832438395",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 113,
+            "three": 0,
+            "points": 0,
+            "school": "Charlotte",
+            "teamId": "832438291",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 114,
+            "three": 0,
+            "points": 0,
+            "school": "W. Kentucky",
+            "teamId": "832438411",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 115,
+            "three": 0,
+            "points": 0,
+            "school": "Sam Houston",
+            "teamId": "832438372",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 116,
+            "three": 0,
+            "points": 0,
+            "school": "New Mexico St.",
+            "teamId": "832438351",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 117,
+            "three": 0,
+            "points": 0,
+            "school": "Missouri State",
+            "teamId": "832438345",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 118,
+            "three": 0,
+            "points": 0,
+            "school": "MTSU",
+            "teamId": "832438341",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 119,
+            "three": 0,
+            "points": 0,
+            "school": "Liberty",
+            "teamId": "832438329",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 120,
+            "three": 0,
+            "points": 0,
+            "school": "Kennesaw St.",
+            "teamId": "832438326",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 121,
+            "three": 0,
+            "points": 0,
+            "school": "Jax State",
+            "teamId": "832438322",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 122,
+            "three": 0,
+            "points": 0,
+            "school": "Troy",
+            "teamId": "832438389",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 123,
+            "three": 0,
+            "points": 0,
+            "school": "Ga Southern",
+            "teamId": "832438313",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 124,
+            "three": 0,
+            "points": 0,
+            "school": "UCLA",
+            "teamId": "832438394",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 125,
+            "three": 0,
+            "points": 0,
+            "school": "Wisconsin",
+            "teamId": "832438413",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 126,
+            "three": 0,
+            "points": 0,
+            "school": "Washington",
+            "teamId": "832438408",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 127,
+            "three": 0,
+            "points": 0,
+            "school": "Northwestern",
+            "teamId": "832438356",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 128,
+            "three": 0,
+            "points": 0,
+            "school": "Nebraska",
+            "teamId": "832438348",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 129,
+            "three": 0,
+            "points": 0,
+            "school": "Minnesota",
+            "teamId": "832438342",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 130,
+            "three": 0,
+            "points": 0,
+            "school": "Illinois",
+            "teamId": "832438318",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 131,
+            "three": 0,
+            "points": 0,
+            "school": "Rutgers",
+            "teamId": "832438370",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 132,
+            "three": 0,
+            "points": 0,
+            "school": "Ohio State",
+            "teamId": "832438359",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 133,
+            "three": 0,
+            "points": 0,
+            "school": "Michigan",
+            "teamId": "832438339",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 134,
+            "three": 0,
+            "points": 0,
+            "school": "Maryland",
+            "teamId": "832438335",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 135,
+            "three": 0,
+            "points": 0,
+            "school": "Indiana",
+            "teamId": "832438319",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 136,
+            "three": 0,
+            "points": 0,
+            "school": "UCF",
+            "teamId": "832438393",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 137,
+            "three": 0,
+            "points": 0,
+            "school": "Utah",
+            "teamId": "832438400",
+            "commits": 0,
+            "userControlled": false
+          },
+          {
+            "one": 0,
+            "two": 0,
+            "five": 0,
+            "four": 0,
+            "rank": 138,
+            "three": 0,
+            "points": 0,
+            "school": "TCU",
+            "teamId": "832438381",
+            "commits": 0,
+            "userControlled": false
+          }
+        ]
+      },
+      {
+        "dataset": "recruit_status",
+        "stage": {
+          "key": "[\"hub\",2027,1,1,3,4]",
+          "label": "Week 3",
+          "year": 2027,
+          "phase": "season",
+          "week": 3
         },
         "classYear": null,
         "state": "available",
         "finalized": false,
-        "capturedAt": 1796278995824,
+        "capturedAt": 1796279184690,
         "recruits": [],
         "classes": [],
         "status": [
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1"
           },
           {
@@ -68795,11 +70606,11 @@
             "recruitId": "rank:2"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:4"
           },
           {
@@ -68811,11 +70622,11 @@
             "recruitId": "rank:6"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:7"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:8"
           },
           {
@@ -68823,11 +70634,11 @@
             "recruitId": "rank:9"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:10"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:11"
           },
           {
@@ -68835,15 +70646,15 @@
             "recruitId": "rank:12"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:13"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:14"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:15"
           },
           {
@@ -68851,7 +70662,7 @@
             "recruitId": "rank:16"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:17"
           },
           {
@@ -68863,7 +70674,7 @@
             "recruitId": "rank:19"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:20"
           },
           {
@@ -68891,7 +70702,7 @@
             "recruitId": "rank:26"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:27"
           },
           {
@@ -68911,7 +70722,7 @@
             "recruitId": "rank:31"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:32"
           },
           {
@@ -68935,7 +70746,7 @@
             "recruitId": "rank:37"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:38"
           },
           {
@@ -68975,7 +70786,7 @@
             "recruitId": "rank:47"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:48"
           },
           {
@@ -69015,7 +70826,7 @@
             "recruitId": "rank:57"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:58"
           },
           {
@@ -69043,7 +70854,7 @@
             "recruitId": "rank:64"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:65"
           },
           {
@@ -69071,11 +70882,11 @@
             "recruitId": "rank:71"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:72"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:73"
           },
           {
@@ -69083,7 +70894,7 @@
             "recruitId": "rank:74"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:75"
           },
           {
@@ -69111,11 +70922,11 @@
             "recruitId": "rank:81"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:82"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:83"
           },
           {
@@ -69147,7 +70958,7 @@
             "recruitId": "rank:90"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:91"
           },
           {
@@ -69155,7 +70966,7 @@
             "recruitId": "rank:92"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:93"
           },
           {
@@ -69175,7 +70986,7 @@
             "recruitId": "rank:97"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:98"
           },
           {
@@ -69191,7 +71002,7 @@
             "recruitId": "rank:101"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:102"
           },
           {
@@ -69231,7 +71042,7 @@
             "recruitId": "rank:111"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:112"
           },
           {
@@ -69255,7 +71066,7 @@
             "recruitId": "rank:117"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:118"
           },
           {
@@ -69295,7 +71106,7 @@
             "recruitId": "rank:127"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:128"
           },
           {
@@ -69335,7 +71146,7 @@
             "recruitId": "rank:137"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:138"
           },
           {
@@ -69351,7 +71162,7 @@
             "recruitId": "rank:141"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:142"
           },
           {
@@ -69375,7 +71186,7 @@
             "recruitId": "rank:147"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:148"
           },
           {
@@ -69411,7 +71222,7 @@
             "recruitId": "rank:156"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:157"
           },
           {
@@ -69447,7 +71258,7 @@
             "recruitId": "rank:165"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:166"
           },
           {
@@ -69495,11 +71306,11 @@
             "recruitId": "rank:177"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:178"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:179"
           },
           {
@@ -69547,11 +71358,11 @@
             "recruitId": "rank:190"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:191"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:192"
           },
           {
@@ -69563,7 +71374,7 @@
             "recruitId": "rank:194"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:195"
           },
           {
@@ -69571,7 +71382,7 @@
             "recruitId": "rank:196"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:197"
           },
           {
@@ -69623,15 +71434,15 @@
             "recruitId": "rank:209"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:210"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:211"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:212"
           },
           {
@@ -69667,11 +71478,11 @@
             "recruitId": "rank:220"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:221"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:222"
           },
           {
@@ -69683,7 +71494,7 @@
             "recruitId": "rank:224"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:225"
           },
           {
@@ -69707,7 +71518,7 @@
             "recruitId": "rank:230"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:231"
           },
           {
@@ -69715,7 +71526,7 @@
             "recruitId": "rank:232"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:233"
           },
           {
@@ -69727,7 +71538,7 @@
             "recruitId": "rank:235"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:236"
           },
           {
@@ -69779,7 +71590,7 @@
             "recruitId": "rank:248"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:249"
           },
           {
@@ -69859,11 +71670,11 @@
             "recruitId": "rank:268"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:269"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:270"
           },
           {
@@ -69911,7 +71722,7 @@
             "recruitId": "rank:281"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:282"
           },
           {
@@ -69923,11 +71734,11 @@
             "recruitId": "rank:284"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:285"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:286"
           },
           {
@@ -69943,7 +71754,7 @@
             "recruitId": "rank:289"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:290"
           },
           {
@@ -69971,7 +71782,7 @@
             "recruitId": "rank:296"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:297"
           },
           {
@@ -69979,7 +71790,7 @@
             "recruitId": "rank:298"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:299"
           },
           {
@@ -70027,7 +71838,7 @@
             "recruitId": "rank:310"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:311"
           },
           {
@@ -70071,7 +71882,7 @@
             "recruitId": "rank:321"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:322"
           },
           {
@@ -70087,7 +71898,7 @@
             "recruitId": "rank:325"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:326"
           },
           {
@@ -70099,7 +71910,7 @@
             "recruitId": "rank:328"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:329"
           },
           {
@@ -70123,12 +71934,18 @@
             "recruitId": "rank:334"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:335"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:336"
+            "stage": 4,
+            "school": {
+              "name": "Clemson",
+              "logoId": "21",
+              "gameplayTeamId": "1121"
+            },
+            "recruitId": "rank:336",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -70155,7 +71972,7 @@
             "recruitId": "rank:342"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:343"
           },
           {
@@ -70167,7 +71984,7 @@
             "recruitId": "rank:345"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:346"
           },
           {
@@ -70247,7 +72064,7 @@
             "recruitId": "rank:365"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:366"
           },
           {
@@ -70283,11 +72100,11 @@
             "recruitId": "rank:374"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:375"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:376"
           },
           {
@@ -70307,11 +72124,11 @@
             "recruitId": "rank:380"
           },
           {
-            "stage": 1,
+            "stage": 3,
             "recruitId": "rank:381"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:382"
           },
           {
@@ -70347,8 +72164,14 @@
             "recruitId": "rank:390"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:391"
+            "stage": 5,
+            "school": {
+              "name": "Penn State",
+              "logoId": "85",
+              "gameplayTeamId": "1185"
+            },
+            "recruitId": "rank:391",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 1,
@@ -70367,7 +72190,7 @@
             "recruitId": "rank:395"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:396"
           },
           {
@@ -70375,7 +72198,7 @@
             "recruitId": "rank:397"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:398"
           },
           {
@@ -70395,7 +72218,7 @@
             "recruitId": "rank:402"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:403"
           },
           {
@@ -70419,7 +72242,7 @@
             "recruitId": "rank:408"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:409"
           },
           {
@@ -70455,7 +72278,7 @@
             "recruitId": "rank:417"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:418"
           },
           {
@@ -70467,15 +72290,21 @@
             "recruitId": "rank:420"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:421"
+            "stage": 4,
+            "school": {
+              "name": "Texas A&M",
+              "logoId": "103",
+              "gameplayTeamId": "1203"
+            },
+            "recruitId": "rank:421",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
             "recruitId": "rank:422"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:423"
           },
           {
@@ -70483,7 +72312,7 @@
             "recruitId": "rank:424"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:425"
           },
           {
@@ -70511,7 +72340,7 @@
             "recruitId": "rank:431"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:432"
           },
           {
@@ -70535,11 +72364,11 @@
             "recruitId": "rank:437"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:438"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:439"
           },
           {
@@ -70547,7 +72376,7 @@
             "recruitId": "rank:440"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:441"
           },
           {
@@ -70563,7 +72392,7 @@
             "recruitId": "rank:444"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:445"
           },
           {
@@ -70611,11 +72440,11 @@
             "recruitId": "rank:456"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:457"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:458"
           },
           {
@@ -70663,7 +72492,7 @@
             "recruitId": "rank:469"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:470"
           },
           {
@@ -70703,7 +72532,7 @@
             "recruitId": "rank:479"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:480"
           },
           {
@@ -70735,7 +72564,7 @@
             "recruitId": "rank:487"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:488"
           },
           {
@@ -70743,7 +72572,7 @@
             "recruitId": "rank:489"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:490"
           },
           {
@@ -70759,7 +72588,7 @@
             "recruitId": "rank:493"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:494"
           },
           {
@@ -70787,7 +72616,7 @@
             "recruitId": "rank:500"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:501"
           },
           {
@@ -70835,7 +72664,7 @@
             "recruitId": "rank:512"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:513"
           },
           {
@@ -70891,7 +72720,7 @@
             "recruitId": "rank:526"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:527"
           },
           {
@@ -70935,7 +72764,7 @@
             "recruitId": "rank:537"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:538"
           },
           {
@@ -70947,7 +72776,7 @@
             "recruitId": "rank:540"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:541"
           },
           {
@@ -70963,7 +72792,7 @@
             "recruitId": "rank:544"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:545"
           },
           {
@@ -70983,7 +72812,7 @@
             "recruitId": "rank:549"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:550"
           },
           {
@@ -71027,7 +72856,7 @@
             "recruitId": "rank:560"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:561"
           },
           {
@@ -71071,7 +72900,7 @@
             "recruitId": "rank:571"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:572"
           },
           {
@@ -71083,15 +72912,21 @@
             "recruitId": "rank:574"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:575"
+            "stage": 4,
+            "school": {
+              "name": "Iowa State",
+              "logoId": "43",
+              "gameplayTeamId": "1143"
+            },
+            "recruitId": "rank:575",
+            "committedSince": "2027 Wk 4"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:576"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:577"
           },
           {
@@ -71123,7 +72958,7 @@
             "recruitId": "rank:584"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:585"
           },
           {
@@ -71139,11 +72974,11 @@
             "recruitId": "rank:588"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:589"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:590"
           },
           {
@@ -71167,11 +73002,17 @@
             "recruitId": "rank:595"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:596"
+            "stage": 4,
+            "school": {
+              "name": "Army",
+              "logoId": "8",
+              "gameplayTeamId": "1108"
+            },
+            "recruitId": "rank:596",
+            "committedSince": "2027 Wk 4"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:597"
           },
           {
@@ -71191,7 +73032,7 @@
             "recruitId": "rank:601"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:602"
           },
           {
@@ -71223,7 +73064,7 @@
             "recruitId": "rank:609"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:610"
           },
           {
@@ -71267,11 +73108,11 @@
             "recruitId": "rank:620"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:621"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:622"
           },
           {
@@ -71315,7 +73156,7 @@
             "recruitId": "rank:632"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:633"
           },
           {
@@ -71335,11 +73176,11 @@
             "recruitId": "rank:637"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:638"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:639"
           },
           {
@@ -71347,7 +73188,7 @@
             "recruitId": "rank:640"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:641"
           },
           {
@@ -71419,11 +73260,11 @@
             "recruitId": "rank:658"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:659"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:660"
           },
           {
@@ -71431,11 +73272,11 @@
             "recruitId": "rank:661"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:662"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:663"
           },
           {
@@ -71463,15 +73304,21 @@
             "recruitId": "rank:669"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:670"
+            "stage": 4,
+            "school": {
+              "name": "Florida",
+              "logoId": "30",
+              "gameplayTeamId": "1130"
+            },
+            "recruitId": "rank:670",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
             "recruitId": "rank:671"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:672"
           },
           {
@@ -71479,7 +73326,7 @@
             "recruitId": "rank:673"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:674"
           },
           {
@@ -71515,8 +73362,14 @@
             "recruitId": "rank:682"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:683"
+            "stage": 4,
+            "school": {
+              "name": "Oklahoma",
+              "logoId": "79",
+              "gameplayTeamId": "1179"
+            },
+            "recruitId": "rank:683",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -71555,7 +73408,7 @@
             "recruitId": "rank:692"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:693"
           },
           {
@@ -71591,7 +73444,7 @@
             "recruitId": "rank:701"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:702"
           },
           {
@@ -71603,7 +73456,7 @@
             "recruitId": "rank:704"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:705"
           },
           {
@@ -71639,7 +73492,7 @@
             "recruitId": "rank:713"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:714"
           },
           {
@@ -71647,7 +73500,7 @@
             "recruitId": "rank:715"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:716"
           },
           {
@@ -71675,7 +73528,7 @@
             "recruitId": "rank:722"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:723"
           },
           {
@@ -71731,7 +73584,7 @@
             "recruitId": "rank:736"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:737"
           },
           {
@@ -71747,11 +73600,11 @@
             "recruitId": "rank:740"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:741"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:742"
           },
           {
@@ -71759,7 +73612,7 @@
             "recruitId": "rank:743"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:744"
           },
           {
@@ -71767,7 +73620,7 @@
             "recruitId": "rank:745"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:746"
           },
           {
@@ -71779,7 +73632,7 @@
             "recruitId": "rank:748"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:749"
           },
           {
@@ -71787,7 +73640,7 @@
             "recruitId": "rank:750"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:751"
           },
           {
@@ -71815,7 +73668,7 @@
             "recruitId": "rank:757"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:758"
           },
           {
@@ -71823,7 +73676,7 @@
             "recruitId": "rank:759"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:760"
           },
           {
@@ -71831,16 +73684,28 @@
             "recruitId": "rank:761"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:762"
+            "stage": 4,
+            "school": {
+              "name": "Oklahoma State",
+              "logoId": "80",
+              "gameplayTeamId": "1180"
+            },
+            "recruitId": "rank:762",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 1,
             "recruitId": "rank:763"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:764"
+            "stage": 5,
+            "school": {
+              "name": "Florida State",
+              "logoId": "32",
+              "gameplayTeamId": "1132"
+            },
+            "recruitId": "rank:764",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -71851,28 +73716,40 @@
             "recruitId": "rank:766"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:767"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:768"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:769"
+            "stage": 4,
+            "school": {
+              "name": "Purdue",
+              "logoId": "87",
+              "gameplayTeamId": "1187"
+            },
+            "recruitId": "rank:769",
+            "committedSince": "2027 Wk 4"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:770"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:771"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:772"
+            "stage": 4,
+            "school": {
+              "name": "Alabama",
+              "logoId": "2",
+              "gameplayTeamId": "1102"
+            },
+            "recruitId": "rank:772",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 1,
@@ -71883,7 +73760,7 @@
             "recruitId": "rank:774"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:775"
           },
           {
@@ -71891,7 +73768,7 @@
             "recruitId": "rank:776"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:777"
           },
           {
@@ -71899,11 +73776,11 @@
             "recruitId": "rank:778"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:779"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:780"
           },
           {
@@ -71915,7 +73792,7 @@
             "recruitId": "rank:782"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:783"
           },
           {
@@ -71927,7 +73804,7 @@
             "recruitId": "rank:785"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:786"
           },
           {
@@ -71947,7 +73824,7 @@
             "recruitId": "rank:790"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:791"
           },
           {
@@ -71959,11 +73836,11 @@
             "recruitId": "rank:793"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:794"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:795"
           },
           {
@@ -71975,11 +73852,17 @@
             "recruitId": "rank:797"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:798"
+            "stage": 4,
+            "school": {
+              "name": "Oregon",
+              "logoId": "83",
+              "gameplayTeamId": "1183"
+            },
+            "recruitId": "rank:798",
+            "committedSince": "2027 Wk 4"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:799"
           },
           {
@@ -71987,11 +73870,11 @@
             "recruitId": "rank:800"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:801"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:802"
           },
           {
@@ -72019,11 +73902,17 @@
             "recruitId": "rank:808"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:809"
+            "stage": 4,
+            "school": {
+              "name": "BYU",
+              "logoId": "16",
+              "gameplayTeamId": "1116"
+            },
+            "recruitId": "rank:809",
+            "committedSince": "2027 Wk 4"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:810"
           },
           {
@@ -72031,16 +73920,28 @@
             "recruitId": "rank:811"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:812"
-          },
-          {
-            "stage": 0,
-            "recruitId": "rank:813"
+            "stage": 4,
+            "school": {
+              "name": "Oregon",
+              "logoId": "83",
+              "gameplayTeamId": "1183"
+            },
+            "recruitId": "rank:812",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 1,
-            "recruitId": "rank:814"
+            "recruitId": "rank:813"
+          },
+          {
+            "stage": 4,
+            "school": {
+              "name": "Michigan State",
+              "logoId": "61",
+              "gameplayTeamId": "1161"
+            },
+            "recruitId": "rank:814",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 1,
@@ -72059,7 +73960,7 @@
             "recruitId": "rank:818"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:819"
           },
           {
@@ -72075,16 +73976,22 @@
             "recruitId": "rank:822"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:823"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:824"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:825"
+            "stage": 4,
+            "school": {
+              "name": "FLA Atlantic",
+              "logoId": "31",
+              "gameplayTeamId": "1131"
+            },
+            "recruitId": "rank:825",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -72095,7 +74002,7 @@
             "recruitId": "rank:827"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:828"
           },
           {
@@ -72123,7 +74030,7 @@
             "recruitId": "rank:834"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:835"
           },
           {
@@ -72139,8 +74046,14 @@
             "recruitId": "rank:838"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:839"
+            "stage": 4,
+            "school": {
+              "name": "Wake Forest",
+              "logoId": "125",
+              "gameplayTeamId": "1225"
+            },
+            "recruitId": "rank:839",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 1,
@@ -72171,7 +74084,7 @@
             "recruitId": "rank:846"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:847"
           },
           {
@@ -72187,7 +74100,7 @@
             "recruitId": "rank:850"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:851"
           },
           {
@@ -72203,7 +74116,7 @@
             "recruitId": "rank:854"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:855"
           },
           {
@@ -72211,11 +74124,11 @@
             "recruitId": "rank:856"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:857"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:858"
           },
           {
@@ -72243,7 +74156,7 @@
             "recruitId": "rank:864"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:865"
           },
           {
@@ -72251,7 +74164,7 @@
             "recruitId": "rank:866"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:867"
           },
           {
@@ -72259,19 +74172,25 @@
             "recruitId": "rank:868"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:869"
+            "stage": 5,
+            "school": {
+              "name": "Texas Tech",
+              "logoId": "105",
+              "gameplayTeamId": "1205"
+            },
+            "recruitId": "rank:869",
+            "committedSince": "2027 Wk 4"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:870"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:871"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:872"
           },
           {
@@ -72295,7 +74214,7 @@
             "recruitId": "rank:877"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:878"
           },
           {
@@ -72303,12 +74222,18 @@
             "recruitId": "rank:879"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:880"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:881"
+            "stage": 4,
+            "school": {
+              "name": "Texas",
+              "logoId": "102",
+              "gameplayTeamId": "1202"
+            },
+            "recruitId": "rank:881",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -72323,7 +74248,7 @@
             "recruitId": "rank:884"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:885"
           },
           {
@@ -72335,7 +74260,7 @@
             "recruitId": "rank:887"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:888"
           },
           {
@@ -72351,7 +74276,7 @@
             "recruitId": "rank:891"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:892"
           },
           {
@@ -72375,11 +74300,11 @@
             "recruitId": "rank:897"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:898"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:899"
           },
           {
@@ -72387,7 +74312,7 @@
             "recruitId": "rank:900"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:901"
           },
           {
@@ -72403,7 +74328,7 @@
             "recruitId": "rank:904"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:905"
           },
           {
@@ -72431,7 +74356,7 @@
             "recruitId": "rank:911"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:912"
           },
           {
@@ -72443,11 +74368,11 @@
             "recruitId": "rank:914"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:915"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:916"
           },
           {
@@ -72455,7 +74380,7 @@
             "recruitId": "rank:917"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:918"
           },
           {
@@ -72471,8 +74396,14 @@
             "recruitId": "rank:921"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:922"
+            "stage": 4,
+            "school": {
+              "name": "Virginia Tech",
+              "logoId": "124",
+              "gameplayTeamId": "1224"
+            },
+            "recruitId": "rank:922",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -72483,11 +74414,11 @@
             "recruitId": "rank:924"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:925"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:926"
           },
           {
@@ -72507,7 +74438,7 @@
             "recruitId": "rank:930"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:931"
           },
           {
@@ -72523,7 +74454,7 @@
             "recruitId": "rank:934"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:935"
           },
           {
@@ -72531,7 +74462,7 @@
             "recruitId": "rank:936"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:937"
           },
           {
@@ -72539,7 +74470,7 @@
             "recruitId": "rank:938"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:939"
           },
           {
@@ -72547,7 +74478,7 @@
             "recruitId": "rank:940"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:941"
           },
           {
@@ -72579,7 +74510,7 @@
             "recruitId": "rank:948"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:949"
           },
           {
@@ -72603,11 +74534,11 @@
             "recruitId": "rank:954"
           },
           {
-            "stage": 1,
+            "stage": 3,
             "recruitId": "rank:955"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:956"
           },
           {
@@ -72643,7 +74574,7 @@
             "recruitId": "rank:964"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:965"
           },
           {
@@ -72659,7 +74590,7 @@
             "recruitId": "rank:968"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:969"
           },
           {
@@ -72695,11 +74626,11 @@
             "recruitId": "rank:977"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:978"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:979"
           },
           {
@@ -72707,7 +74638,7 @@
             "recruitId": "rank:980"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:981"
           },
           {
@@ -72719,7 +74650,7 @@
             "recruitId": "rank:983"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:984"
           },
           {
@@ -72731,8 +74662,14 @@
             "recruitId": "rank:986"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:987"
+            "stage": 4,
+            "school": {
+              "name": "Clemson",
+              "logoId": "21",
+              "gameplayTeamId": "1121"
+            },
+            "recruitId": "rank:987",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -72751,7 +74688,7 @@
             "recruitId": "rank:991"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:992"
           },
           {
@@ -72763,7 +74700,7 @@
             "recruitId": "rank:994"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:995"
           },
           {
@@ -72779,7 +74716,7 @@
             "recruitId": "rank:998"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:999"
           },
           {
@@ -72787,7 +74724,7 @@
             "recruitId": "rank:1000"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1001"
           },
           {
@@ -72795,11 +74732,11 @@
             "recruitId": "rank:1002"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1003"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1004"
           },
           {
@@ -72819,7 +74756,7 @@
             "recruitId": "rank:1008"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1009"
           },
           {
@@ -72847,7 +74784,7 @@
             "recruitId": "rank:1015"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1016"
           },
           {
@@ -72855,7 +74792,7 @@
             "recruitId": "rank:1017"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1018"
           },
           {
@@ -72887,8 +74824,14 @@
             "recruitId": "rank:1025"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1026"
+            "stage": 4,
+            "school": {
+              "name": "Texas A&M",
+              "logoId": "103",
+              "gameplayTeamId": "1203"
+            },
+            "recruitId": "rank:1026",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -72923,7 +74866,7 @@
             "recruitId": "rank:1034"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1035"
           },
           {
@@ -72943,8 +74886,14 @@
             "recruitId": "rank:1039"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:1040"
+            "stage": 4,
+            "school": {
+              "name": "Iowa",
+              "logoId": "42",
+              "gameplayTeamId": "1142"
+            },
+            "recruitId": "rank:1040",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -72955,7 +74904,7 @@
             "recruitId": "rank:1042"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1043"
           },
           {
@@ -72987,15 +74936,21 @@
             "recruitId": "rank:1050"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1051"
+            "stage": 4,
+            "school": {
+              "name": "Auburn",
+              "logoId": "9",
+              "gameplayTeamId": "1109"
+            },
+            "recruitId": "rank:1051",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
             "recruitId": "rank:1052"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1053"
           },
           {
@@ -73015,8 +74970,14 @@
             "recruitId": "rank:1057"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1058"
+            "stage": 4,
+            "school": {
+              "name": "USC",
+              "logoId": "116",
+              "gameplayTeamId": "1216"
+            },
+            "recruitId": "rank:1058",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 1,
@@ -73027,11 +74988,11 @@
             "recruitId": "rank:1060"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1061"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1062"
           },
           {
@@ -73063,12 +75024,18 @@
             "recruitId": "rank:1069"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1070"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1071"
+            "stage": 4,
+            "school": {
+              "name": "Oklahoma State",
+              "logoId": "80",
+              "gameplayTeamId": "1180"
+            },
+            "recruitId": "rank:1071",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 1,
@@ -73095,7 +75062,7 @@
             "recruitId": "rank:1077"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1078"
           },
           {
@@ -73131,15 +75098,15 @@
             "recruitId": "rank:1086"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1087"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1088"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1089"
           },
           {
@@ -73147,7 +75114,7 @@
             "recruitId": "rank:1090"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1091"
           },
           {
@@ -73163,15 +75130,15 @@
             "recruitId": "rank:1094"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1095"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1096"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1097"
           },
           {
@@ -73179,19 +75146,25 @@
             "recruitId": "rank:1098"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:1099"
+            "stage": 4,
+            "school": {
+              "name": "Virginia Tech",
+              "logoId": "124",
+              "gameplayTeamId": "1224"
+            },
+            "recruitId": "rank:1099",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
             "recruitId": "rank:1100"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1101"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1102"
           },
           {
@@ -73211,7 +75184,7 @@
             "recruitId": "rank:1106"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1107"
           },
           {
@@ -73223,7 +75196,7 @@
             "recruitId": "rank:1109"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1110"
           },
           {
@@ -73231,7 +75204,7 @@
             "recruitId": "rank:1111"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1112"
           },
           {
@@ -73243,7 +75216,7 @@
             "recruitId": "rank:1114"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1115"
           },
           {
@@ -73271,7 +75244,7 @@
             "recruitId": "rank:1121"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1122"
           },
           {
@@ -73295,11 +75268,11 @@
             "recruitId": "rank:1127"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1128"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1129"
           },
           {
@@ -73319,7 +75292,7 @@
             "recruitId": "rank:1133"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1134"
           },
           {
@@ -73339,8 +75312,14 @@
             "recruitId": "rank:1138"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:1139"
+            "stage": 4,
+            "school": {
+              "name": "Auburn",
+              "logoId": "9",
+              "gameplayTeamId": "1109"
+            },
+            "recruitId": "rank:1139",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -73363,11 +75342,11 @@
             "recruitId": "rank:1144"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1145"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1146"
           },
           {
@@ -73375,11 +75354,11 @@
             "recruitId": "rank:1147"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1148"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1149"
           },
           {
@@ -73395,7 +75374,7 @@
             "recruitId": "rank:1152"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1153"
           },
           {
@@ -73415,11 +75394,11 @@
             "recruitId": "rank:1157"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1158"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1159"
           },
           {
@@ -73435,7 +75414,7 @@
             "recruitId": "rank:1162"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1163"
           },
           {
@@ -73463,7 +75442,7 @@
             "recruitId": "rank:1169"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1170"
           },
           {
@@ -73487,7 +75466,7 @@
             "recruitId": "rank:1175"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1176"
           },
           {
@@ -73503,11 +75482,11 @@
             "recruitId": "rank:1179"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1180"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1181"
           },
           {
@@ -73547,7 +75526,7 @@
             "recruitId": "rank:1190"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1191"
           },
           {
@@ -73579,7 +75558,7 @@
             "recruitId": "rank:1198"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1199"
           },
           {
@@ -73587,7 +75566,7 @@
             "recruitId": "rank:1200"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1201"
           },
           {
@@ -73603,11 +75582,11 @@
             "recruitId": "rank:1204"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1205"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1206"
           },
           {
@@ -73635,7 +75614,7 @@
             "recruitId": "rank:1212"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1213"
           },
           {
@@ -73651,7 +75630,7 @@
             "recruitId": "rank:1216"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1217"
           },
           {
@@ -73671,7 +75650,7 @@
             "recruitId": "rank:1221"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1222"
           },
           {
@@ -73687,20 +75666,26 @@
             "recruitId": "rank:1225"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1226"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1227"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1228"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:1229"
+            "stage": 4,
+            "school": {
+              "name": "Auburn",
+              "logoId": "9",
+              "gameplayTeamId": "1109"
+            },
+            "recruitId": "rank:1229",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 1,
@@ -73719,11 +75704,11 @@
             "recruitId": "rank:1233"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1234"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1235"
           },
           {
@@ -73747,7 +75732,7 @@
             "recruitId": "rank:1240"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1241"
           },
           {
@@ -73783,7 +75768,7 @@
             "recruitId": "rank:1249"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1250"
           },
           {
@@ -73795,7 +75780,7 @@
             "recruitId": "rank:1252"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1253"
           },
           {
@@ -73807,7 +75792,7 @@
             "recruitId": "rank:1255"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1256"
           },
           {
@@ -73819,7 +75804,7 @@
             "recruitId": "rank:1258"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1259"
           },
           {
@@ -73843,11 +75828,11 @@
             "recruitId": "rank:1264"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1265"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1266"
           },
           {
@@ -73855,7 +75840,7 @@
             "recruitId": "rank:1267"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1268"
           },
           {
@@ -73871,7 +75856,7 @@
             "recruitId": "rank:1271"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1272"
           },
           {
@@ -73879,11 +75864,11 @@
             "recruitId": "rank:1273"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1274"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1275"
           },
           {
@@ -73891,7 +75876,7 @@
             "recruitId": "rank:1276"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1277"
           },
           {
@@ -73903,7 +75888,7 @@
             "recruitId": "rank:1279"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1280"
           },
           {
@@ -73927,7 +75912,7 @@
             "recruitId": "rank:1285"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1286"
           },
           {
@@ -73943,7 +75928,7 @@
             "recruitId": "rank:1289"
           },
           {
-            "stage": 2,
+            "stage": 3,
             "recruitId": "rank:1290"
           },
           {
@@ -73979,7 +75964,7 @@
             "recruitId": "rank:1298"
           },
           {
-            "stage": 1,
+            "stage": 3,
             "recruitId": "rank:1299"
           },
           {
@@ -73995,7 +75980,7 @@
             "recruitId": "rank:1302"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1303"
           },
           {
@@ -74035,7 +76020,7 @@
             "recruitId": "rank:1312"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1313"
           },
           {
@@ -74055,7 +76040,7 @@
             "recruitId": "rank:1317"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1318"
           },
           {
@@ -74063,7 +76048,7 @@
             "recruitId": "rank:1319"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1320"
           },
           {
@@ -74079,7 +76064,7 @@
             "recruitId": "rank:1323"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1324"
           },
           {
@@ -74095,7 +76080,7 @@
             "recruitId": "rank:1327"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1328"
           },
           {
@@ -74163,7 +76148,7 @@
             "recruitId": "rank:1344"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1345"
           },
           {
@@ -74191,7 +76176,7 @@
             "recruitId": "rank:1351"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1352"
           },
           {
@@ -74215,11 +76200,11 @@
             "recruitId": "rank:1357"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1358"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1359"
           },
           {
@@ -74271,7 +76256,7 @@
             "recruitId": "rank:1371"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1372"
           },
           {
@@ -74315,7 +76300,7 @@
             "recruitId": "rank:1382"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1383"
           },
           {
@@ -74343,23 +76328,23 @@
             "recruitId": "rank:1389"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1390"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1391"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1392"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1393"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1394"
           },
           {
@@ -74391,7 +76376,7 @@
             "recruitId": "rank:1401"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1402"
           },
           {
@@ -74451,7 +76436,7 @@
             "recruitId": "rank:1416"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1417"
           },
           {
@@ -74483,7 +76468,7 @@
             "recruitId": "rank:1424"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1425"
           },
           {
@@ -74499,7 +76484,7 @@
             "recruitId": "rank:1428"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1429"
           },
           {
@@ -74527,7 +76512,7 @@
             "recruitId": "rank:1435"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1436"
           },
           {
@@ -74535,7 +76520,7 @@
             "recruitId": "rank:1437"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1438"
           },
           {
@@ -74595,7 +76580,7 @@
             "recruitId": "rank:1452"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1453"
           },
           {
@@ -74627,7 +76612,7 @@
             "recruitId": "rank:1460"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1461"
           },
           {
@@ -74683,7 +76668,7 @@
             "recruitId": "rank:1474"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1475"
           },
           {
@@ -74691,7 +76676,7 @@
             "recruitId": "rank:1476"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1477"
           },
           {
@@ -74751,7 +76736,7 @@
             "recruitId": "rank:1491"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1492"
           },
           {
@@ -74819,7 +76804,7 @@
             "recruitId": "rank:1508"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1509"
           },
           {
@@ -74855,7 +76840,7 @@
             "recruitId": "rank:1517"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1518"
           },
           {
@@ -74875,7 +76860,7 @@
             "recruitId": "rank:1522"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1523"
           },
           {
@@ -74891,7 +76876,7 @@
             "recruitId": "rank:1526"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1527"
           },
           {
@@ -74915,7 +76900,7 @@
             "recruitId": "rank:1532"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1533"
           },
           {
@@ -74963,7 +76948,7 @@
             "recruitId": "rank:1544"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1545"
           },
           {
@@ -74971,7 +76956,7 @@
             "recruitId": "rank:1546"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1547"
           },
           {
@@ -75031,7 +77016,7 @@
             "recruitId": "rank:1561"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1562"
           },
           {
@@ -75047,7 +77032,7 @@
             "recruitId": "rank:1565"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1566"
           },
           {
@@ -75087,7 +77072,7 @@
             "recruitId": "rank:1575"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1576"
           },
           {
@@ -75103,7 +77088,7 @@
             "recruitId": "rank:1579"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1580"
           },
           {
@@ -75111,7 +77096,7 @@
             "recruitId": "rank:1581"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1582"
           },
           {
@@ -75195,7 +77180,7 @@
             "recruitId": "rank:1602"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1603"
           },
           {
@@ -75235,7 +77220,7 @@
             "recruitId": "rank:1612"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1613"
           },
           {
@@ -75319,7 +77304,7 @@
             "recruitId": "rank:1633"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1634"
           },
           {
@@ -75335,7 +77320,7 @@
             "recruitId": "rank:1637"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1638"
           },
           {
@@ -75347,7 +77332,7 @@
             "recruitId": "rank:1640"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1641"
           },
           {
@@ -75431,7 +77416,7 @@
             "recruitId": "rank:1661"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1662"
           },
           {
@@ -75499,7 +77484,7 @@
             "recruitId": "rank:1678"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1679"
           },
           {
@@ -75523,11 +77508,11 @@
             "recruitId": "rank:1684"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1685"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1686"
           },
           {
@@ -75543,7 +77528,7 @@
             "recruitId": "rank:1689"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1690"
           },
           {
@@ -75551,7 +77536,7 @@
             "recruitId": "rank:1691"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1692"
           },
           {
@@ -75619,7 +77604,7 @@
             "recruitId": "rank:1708"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1709"
           },
           {
@@ -75643,7 +77628,7 @@
             "recruitId": "rank:1714"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1715"
           },
           {
@@ -75667,7 +77652,7 @@
             "recruitId": "rank:1720"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1721"
           },
           {
@@ -75739,7 +77724,7 @@
             "recruitId": "rank:1738"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1739"
           },
           {
@@ -75747,7 +77732,7 @@
             "recruitId": "rank:1740"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1741"
           },
           {
@@ -75767,8 +77752,14 @@
             "recruitId": "rank:1745"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:1746"
+            "stage": 4,
+            "school": {
+              "name": "USF",
+              "logoId": "117",
+              "gameplayTeamId": "1217"
+            },
+            "recruitId": "rank:1746",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -75799,7 +77790,7 @@
             "recruitId": "rank:1753"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1754"
           },
           {
@@ -75835,7 +77826,7 @@
             "recruitId": "rank:1762"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1763"
           },
           {
@@ -75847,7 +77838,7 @@
             "recruitId": "rank:1765"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1766"
           },
           {
@@ -75867,7 +77858,7 @@
             "recruitId": "rank:1770"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1771"
           },
           {
@@ -75895,7 +77886,7 @@
             "recruitId": "rank:1777"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1778"
           },
           {
@@ -75911,7 +77902,7 @@
             "recruitId": "rank:1781"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1782"
           },
           {
@@ -75955,7 +77946,7 @@
             "recruitId": "rank:1792"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1793"
           },
           {
@@ -75987,19 +77978,25 @@
             "recruitId": "rank:1800"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1801"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:1802"
+            "stage": 4,
+            "school": {
+              "name": "Syracuse",
+              "logoId": "98",
+              "gameplayTeamId": "1198"
+            },
+            "recruitId": "rank:1802",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
             "recruitId": "rank:1803"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1804"
           },
           {
@@ -76015,7 +78012,7 @@
             "recruitId": "rank:1807"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1808"
           },
           {
@@ -76047,7 +78044,7 @@
             "recruitId": "rank:1815"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1816"
           },
           {
@@ -76059,7 +78056,7 @@
             "recruitId": "rank:1818"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1819"
           },
           {
@@ -76079,7 +78076,7 @@
             "recruitId": "rank:1823"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1824"
           },
           {
@@ -76099,7 +78096,7 @@
             "recruitId": "rank:1828"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1829"
           },
           {
@@ -76139,7 +78136,7 @@
             "recruitId": "rank:1838"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1839"
           },
           {
@@ -76147,7 +78144,7 @@
             "recruitId": "rank:1840"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1841"
           },
           {
@@ -76155,7 +78152,7 @@
             "recruitId": "rank:1842"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1843"
           },
           {
@@ -76167,11 +78164,11 @@
             "recruitId": "rank:1845"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1846"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1847"
           },
           {
@@ -76195,7 +78192,7 @@
             "recruitId": "rank:1852"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1853"
           },
           {
@@ -76231,7 +78228,7 @@
             "recruitId": "rank:1861"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1862"
           },
           {
@@ -76255,7 +78252,7 @@
             "recruitId": "rank:1867"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1868"
           },
           {
@@ -76267,7 +78264,7 @@
             "recruitId": "rank:1870"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1871"
           },
           {
@@ -76351,7 +78348,7 @@
             "recruitId": "rank:1891"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1892"
           },
           {
@@ -76387,7 +78384,7 @@
             "recruitId": "rank:1900"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1901"
           },
           {
@@ -76483,7 +78480,7 @@
             "recruitId": "rank:1924"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:1925"
           },
           {
@@ -76559,7 +78556,7 @@
             "recruitId": "rank:1943"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1944"
           },
           {
@@ -76603,7 +78600,7 @@
             "recruitId": "rank:1954"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1955"
           },
           {
@@ -76647,7 +78644,7 @@
             "recruitId": "rank:1965"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1966"
           },
           {
@@ -76675,7 +78672,7 @@
             "recruitId": "rank:1972"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1973"
           },
           {
@@ -76691,7 +78688,7 @@
             "recruitId": "rank:1976"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1977"
           },
           {
@@ -76727,11 +78724,11 @@
             "recruitId": "rank:1985"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1986"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1987"
           },
           {
@@ -76743,7 +78740,7 @@
             "recruitId": "rank:1989"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:1990"
           },
           {
@@ -76807,7 +78804,7 @@
             "recruitId": "rank:2005"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2006"
           },
           {
@@ -76875,7 +78872,7 @@
             "recruitId": "rank:2022"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2023"
           },
           {
@@ -77019,7 +79016,7 @@
             "recruitId": "rank:2058"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2059"
           },
           {
@@ -77047,7 +79044,7 @@
             "recruitId": "rank:2065"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2066"
           },
           {
@@ -77071,7 +79068,7 @@
             "recruitId": "rank:2071"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2072"
           },
           {
@@ -77095,7 +79092,7 @@
             "recruitId": "rank:2077"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2078"
           },
           {
@@ -77223,7 +79220,7 @@
             "recruitId": "rank:2109"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2110"
           },
           {
@@ -77231,7 +79228,7 @@
             "recruitId": "rank:2111"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2112"
           },
           {
@@ -77255,7 +79252,7 @@
             "recruitId": "rank:2117"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2118"
           },
           {
@@ -77283,7 +79280,7 @@
             "recruitId": "rank:2124"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2125"
           },
           {
@@ -77307,7 +79304,7 @@
             "recruitId": "rank:2130"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2131"
           },
           {
@@ -77375,7 +79372,7 @@
             "recruitId": "rank:2147"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2148"
           },
           {
@@ -77383,7 +79380,7 @@
             "recruitId": "rank:2149"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2150"
           },
           {
@@ -77459,7 +79456,7 @@
             "recruitId": "rank:2168"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2169"
           },
           {
@@ -77487,7 +79484,7 @@
             "recruitId": "rank:2175"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2176"
           },
           {
@@ -77563,7 +79560,7 @@
             "recruitId": "rank:2194"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2195"
           },
           {
@@ -77575,7 +79572,7 @@
             "recruitId": "rank:2197"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2198"
           },
           {
@@ -77611,7 +79608,7 @@
             "recruitId": "rank:2206"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2207"
           },
           {
@@ -77643,11 +79640,11 @@
             "recruitId": "rank:2214"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2215"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2216"
           },
           {
@@ -77659,7 +79656,7 @@
             "recruitId": "rank:2218"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2219"
           },
           {
@@ -77751,7 +79748,7 @@
             "recruitId": "rank:2241"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2242"
           },
           {
@@ -77763,11 +79760,11 @@
             "recruitId": "rank:2244"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2245"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2246"
           },
           {
@@ -77783,11 +79780,11 @@
             "recruitId": "rank:2249"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2250"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2251"
           },
           {
@@ -77871,7 +79868,7 @@
             "recruitId": "rank:2271"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2272"
           },
           {
@@ -77947,7 +79944,7 @@
             "recruitId": "rank:2290"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2291"
           },
           {
@@ -77963,7 +79960,7 @@
             "recruitId": "rank:2294"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2295"
           },
           {
@@ -77987,11 +79984,11 @@
             "recruitId": "rank:2300"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2301"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2302"
           },
           {
@@ -78095,7 +80092,7 @@
             "recruitId": "rank:2327"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2328"
           },
           {
@@ -78111,7 +80108,7 @@
             "recruitId": "rank:2331"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2332"
           },
           {
@@ -78143,7 +80140,7 @@
             "recruitId": "rank:2339"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2340"
           },
           {
@@ -78191,7 +80188,7 @@
             "recruitId": "rank:2351"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2352"
           },
           {
@@ -78207,7 +80204,7 @@
             "recruitId": "rank:2355"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2356"
           },
           {
@@ -78231,7 +80228,7 @@
             "recruitId": "rank:2361"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2362"
           },
           {
@@ -78331,7 +80328,7 @@
             "recruitId": "rank:2386"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2387"
           },
           {
@@ -78379,7 +80376,7 @@
             "recruitId": "rank:2398"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2399"
           },
           {
@@ -78391,7 +80388,7 @@
             "recruitId": "rank:2401"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2402"
           },
           {
@@ -78411,7 +80408,7 @@
             "recruitId": "rank:2406"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2407"
           },
           {
@@ -78471,7 +80468,7 @@
             "recruitId": "rank:2421"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2422"
           },
           {
@@ -78583,7 +80580,7 @@
             "recruitId": "rank:2449"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2450"
           },
           {
@@ -78667,7 +80664,7 @@
             "recruitId": "rank:2470"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2471"
           },
           {
@@ -78767,7 +80764,7 @@
             "recruitId": "rank:2495"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2496"
           },
           {
@@ -78799,8 +80796,14 @@
             "recruitId": "rank:2503"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:2504"
+            "stage": 4,
+            "school": {
+              "name": "Tulsa",
+              "logoId": "109",
+              "gameplayTeamId": "1209"
+            },
+            "recruitId": "rank:2504",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 1,
@@ -78839,7 +80842,7 @@
             "recruitId": "rank:2513"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2514"
           },
           {
@@ -78955,11 +80958,11 @@
             "recruitId": "rank:2542"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2543"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2544"
           },
           {
@@ -79091,7 +81094,7 @@
             "recruitId": "rank:2576"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2577"
           },
           {
@@ -79115,11 +81118,11 @@
             "recruitId": "rank:2582"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2583"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2584"
           },
           {
@@ -79131,7 +81134,7 @@
             "recruitId": "rank:2586"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2587"
           },
           {
@@ -79143,8 +81146,14 @@
             "recruitId": "rank:2589"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2590"
+            "stage": 4,
+            "school": {
+              "name": "Tulane",
+              "logoId": "108",
+              "gameplayTeamId": "1208"
+            },
+            "recruitId": "rank:2590",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -79159,7 +81168,7 @@
             "recruitId": "rank:2593"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2594"
           },
           {
@@ -79227,7 +81236,7 @@
             "recruitId": "rank:2610"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2611"
           },
           {
@@ -79279,7 +81288,7 @@
             "recruitId": "rank:2623"
           },
           {
-            "stage": 1,
+            "stage": 3,
             "recruitId": "rank:2624"
           },
           {
@@ -79331,7 +81340,7 @@
             "recruitId": "rank:2636"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2637"
           },
           {
@@ -79375,7 +81384,7 @@
             "recruitId": "rank:2647"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2648"
           },
           {
@@ -79459,7 +81468,7 @@
             "recruitId": "rank:2668"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2669"
           },
           {
@@ -79483,11 +81492,11 @@
             "recruitId": "rank:2674"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2675"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2676"
           },
           {
@@ -79523,11 +81532,11 @@
             "recruitId": "rank:2684"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2685"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2686"
           },
           {
@@ -79639,7 +81648,7 @@
             "recruitId": "rank:2713"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2714"
           },
           {
@@ -79711,7 +81720,7 @@
             "recruitId": "rank:2731"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2732"
           },
           {
@@ -79759,7 +81768,7 @@
             "recruitId": "rank:2743"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2744"
           },
           {
@@ -79779,7 +81788,7 @@
             "recruitId": "rank:2748"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2749"
           },
           {
@@ -79803,15 +81812,15 @@
             "recruitId": "rank:2754"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2755"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2756"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2757"
           },
           {
@@ -79827,7 +81836,7 @@
             "recruitId": "rank:2760"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2761"
           },
           {
@@ -79915,7 +81924,7 @@
             "recruitId": "rank:2782"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2783"
           },
           {
@@ -79947,7 +81956,7 @@
             "recruitId": "rank:2790"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2791"
           },
           {
@@ -80063,7 +82072,7 @@
             "recruitId": "rank:2819"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2820"
           },
           {
@@ -80099,11 +82108,11 @@
             "recruitId": "rank:2828"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2829"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2830"
           },
           {
@@ -80131,7 +82140,7 @@
             "recruitId": "rank:2836"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2837"
           },
           {
@@ -80183,7 +82192,7 @@
             "recruitId": "rank:2849"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2850"
           },
           {
@@ -80191,7 +82200,7 @@
             "recruitId": "rank:2851"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2852"
           },
           {
@@ -80211,7 +82220,7 @@
             "recruitId": "rank:2856"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2857"
           },
           {
@@ -80223,7 +82232,7 @@
             "recruitId": "rank:2859"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2860"
           },
           {
@@ -80235,7 +82244,7 @@
             "recruitId": "rank:2862"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2863"
           },
           {
@@ -80251,7 +82260,7 @@
             "recruitId": "rank:2866"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2867"
           },
           {
@@ -80283,7 +82292,7 @@
             "recruitId": "rank:2874"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2875"
           },
           {
@@ -80399,7 +82408,7 @@
             "recruitId": "rank:2903"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2904"
           },
           {
@@ -80447,11 +82456,11 @@
             "recruitId": "rank:2915"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2916"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2917"
           },
           {
@@ -80471,7 +82480,7 @@
             "recruitId": "rank:2921"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2922"
           },
           {
@@ -80519,7 +82528,7 @@
             "recruitId": "rank:2933"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:2934"
           },
           {
@@ -80535,7 +82544,7 @@
             "recruitId": "rank:2937"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2938"
           },
           {
@@ -80543,7 +82552,7 @@
             "recruitId": "rank:2939"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2940"
           },
           {
@@ -80591,7 +82600,7 @@
             "recruitId": "rank:2951"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2952"
           },
           {
@@ -80651,7 +82660,7 @@
             "recruitId": "rank:2966"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2967"
           },
           {
@@ -80691,7 +82700,7 @@
             "recruitId": "rank:2976"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2977"
           },
           {
@@ -80711,7 +82720,7 @@
             "recruitId": "rank:2981"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:2982"
           },
           {
@@ -80735,8 +82744,14 @@
             "recruitId": "rank:2987"
           },
           {
-            "stage": 2,
-            "recruitId": "rank:2988"
+            "stage": 4,
+            "school": {
+              "name": "West Virginia",
+              "logoId": "128",
+              "gameplayTeamId": "1228"
+            },
+            "recruitId": "rank:2988",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -80875,7 +82890,7 @@
             "recruitId": "rank:3022"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3023"
           },
           {
@@ -80911,7 +82926,7 @@
             "recruitId": "rank:3031"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3032"
           },
           {
@@ -80943,7 +82958,7 @@
             "recruitId": "rank:3039"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3040"
           },
           {
@@ -80955,7 +82970,7 @@
             "recruitId": "rank:3042"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3043"
           },
           {
@@ -80975,7 +82990,7 @@
             "recruitId": "rank:3047"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3048"
           },
           {
@@ -80987,7 +83002,7 @@
             "recruitId": "rank:3050"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3051"
           },
           {
@@ -81019,7 +83034,7 @@
             "recruitId": "rank:3058"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3059"
           },
           {
@@ -81063,7 +83078,7 @@
             "recruitId": "rank:3069"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3070"
           },
           {
@@ -81075,11 +83090,11 @@
             "recruitId": "rank:3072"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3073"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3074"
           },
           {
@@ -81455,7 +83470,7 @@
             "recruitId": "rank:3167"
           },
           {
-            "stage": 1,
+            "stage": 2,
             "recruitId": "rank:3168"
           },
           {
@@ -83087,7 +85102,7 @@
             "recruitId": "rank:3575"
           },
           {
-            "stage": 4,
+            "stage": 5,
             "school": {
               "name": "W. Michigan",
               "logoId": "130",
@@ -83341,7 +85356,7 @@
             "recruitId": "rank:3637"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3638"
           },
           {
@@ -84077,8 +86092,14 @@
             "recruitId": "rank:3821"
           },
           {
-            "stage": 1,
-            "recruitId": "rank:3822"
+            "stage": 4,
+            "school": {
+              "name": "Texas State",
+              "logoId": "104",
+              "gameplayTeamId": "1204"
+            },
+            "recruitId": "rank:3822",
+            "committedSince": "2027 Wk 4"
           },
           {
             "stage": 0,
@@ -84237,7 +86258,7 @@
             "recruitId": "rank:3861"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3862"
           },
           {
@@ -84633,7 +86654,7 @@
             "recruitId": "rank:3960"
           },
           {
-            "stage": 0,
+            "stage": 1,
             "recruitId": "rank:3961"
           },
           {
