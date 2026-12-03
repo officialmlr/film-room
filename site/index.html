@@ -142,6 +142,9 @@ const STAGES = ["Top 10", "Top 5", "Top 3", "Battle", "Soft commit", "Hard commi
 // Each dynasty keeps its own stories, pressers, feeds, columns and boards. Maryland (legacy) uses the original top-level paths.
 let LEAGUES = [], L = null, ledger = {};
 const P = (name) => (!L || L.legacy ? name : `leagues/${L.id}/${name}`);
+// Game ids repeat from one season to the next, so documents tied to a game carry their season,
+// and seasons after the first are stored under a season prefix.
+async function saveGameDoc(coll, key, doc) { doc.season = D.league.season; return saveDoc(coll + "/" + seasonTag() + key, doc); }
 async function saveDoc(path, doc) { if (!db) return false; const i = path.indexOf("/"); try { await db.doc(P(path.slice(0, i)) + path.slice(i)).set(doc); return true; } catch (e) { return false; } }
 function quotesFor(gameId) {
   const p = pressers[gameId];
@@ -837,7 +840,7 @@ ${factsFor(b)}${quotesFor(gameId)}`;
     const posts = (res?.posts || []).filter((p) => p?.text).slice(0, 14).map((p) => ({ name: String(p.name || "Fan"), handle: String(p.handle || ""), kind: String(p.kind || ""), color: String(p.color || ""), text: String(p.text), replyTo: p.replyTo ? String(p.replyTo) : null, likes: Number.isFinite(+p.likes) ? Math.max(0, Math.round(+p.likes)) : null }));
     if (!posts.length) throw { message: "The feed came back empty." };
     feeds[gameId] = { gameId, posts, at: Date.now() };
-    await saveDoc("feed/" + gameId, feeds[gameId]);
+    await saveGameDoc("feed", gameId, feeds[gameId]);
     route();
   } catch (e) { st.textContent = e?.code === "rate_limited" ? "Claude is busy. Try again in a minute." : "That did not work: " + (e?.message || "unknown error"); }
 }
@@ -879,7 +882,7 @@ ${factsFor(b)}`;
     if (!qa.length) throw { message: "The press conference came back empty." };
     pressers[gameId] = { gameId, qa, done: true, auto: true, at: Date.now() };
     delete drafts[gameId];
-    await saveDoc("pressers/" + gameId, pressers[gameId]);
+    await saveGameDoc("pressers", gameId, pressers[gameId]);
     route();
     return true;
   } catch (e) { stEl("status-presser-" + gameId).textContent = e?.code === "rate_limited" ? "Claude is busy. Try again in a minute." : "That did not work: " + (e?.message || "unknown error"); return false; }
@@ -923,7 +926,7 @@ ${factsFor(b)}`;
     if (!qa.length) throw { message: "No questions came back." };
     pressers[gameId] = { gameId, qa, done: false, at: Date.now() };
     drafts[gameId] = qa.map((x) => ({ ...x }));
-    await saveDoc("pressers/" + gameId, pressers[gameId]);
+    await saveGameDoc("pressers", gameId, pressers[gameId]);
     route();
   } catch (e) { st.textContent = e?.code === "rate_limited" ? "Claude is busy. Try again in a minute." : "That did not work: " + (e?.message || "unknown error"); }
 }
@@ -945,7 +948,7 @@ async function savePresser(gameId) {
   const qa = drafts[gameId] || pressers[gameId].qa;
   pressers[gameId] = { gameId, qa, done: true, at: Date.now() }; // saving edits makes the answers his own
   delete drafts[gameId];
-  const ok = await saveDoc("pressers/" + gameId, pressers[gameId]);
+  const ok = await saveGameDoc("pressers", gameId, pressers[gameId]);
   route();
   if (!ok && db) document.getElementById("status-presser-" + gameId).textContent = "Saved on this screen, but not to the page's storage.";
 }
@@ -1080,7 +1083,7 @@ function notesBlock(gameId) {
 async function saveNote(gameId) {
   const text = document.getElementById("note-" + gameId).value.trim();
   notes[gameId] = { gameId, text, at: Date.now() };
-  const ok = await saveDoc("notes/" + gameId, notes[gameId]);
+  const ok = await saveGameDoc("notes", gameId, notes[gameId]);
   const st = document.getElementById("status-note-" + gameId);
   if (st) st.textContent = ok || !db ? (text ? "Saved." : "Cleared.") : "Could not save. Try again.";
 }
@@ -1230,7 +1233,7 @@ ${factsFor(b)}${quotesFor(gameId)}`;
     const doc = { gameId, persona: personaId, headline: String(res.headline), dek: String(res.dek || ""), body: String(res.body), at: Date.now(), opening, shape,
       prev: old ? { headline: old.headline, dek: old.dek, body: old.body, at: old.at } : null };
     stories[key] = doc;
-    if (db && !(await saveDoc("stories/" + key, doc))) st.textContent = "Written, but it could not be saved.";
+    if (db && !(await saveGameDoc("stories", key, doc))) st.textContent = "Written, but it could not be saved.";
     route();
   } catch (e) {
     st.textContent = e?.code === "rate_limited" ? "Claude is busy. Try again in a minute." : e?.code === "not_granted" ? "Story writing was not allowed for this page." : "That did not work: " + (e?.message || "unknown error");
@@ -1242,7 +1245,7 @@ async function undo(gameId, personaId) {
   if (!s?.prev) return;
   const doc = { ...s, ...s.prev, prev: null };
   stories[key] = doc;
-  await saveDoc("stories/" + key, doc);
+  await saveGameDoc("stories", key, doc);
   route();
 }
 
@@ -1347,13 +1350,13 @@ function loadStore() {
   const timer = setTimeout(() => {}, 10000);
   const load = (name, put) => db.collection(P(name)).get().then((snap) => { for (const doc of snap?.docs || []) { const v = doc.data(); if (v) put(v); } }).catch(() => {});
   Promise.all([
-    load("stories", (v) => { if (v.gameId) stories[v.gameId + "-" + v.persona] = v; }),
-    load("pressers", (v) => { if (v.gameId) pressers[v.gameId] = v; }),
-    load("feed", (v) => { if (v.gameId) feeds[v.gameId] = v; }),
+    load("stories", (v) => { if (v.gameId && inSeason(v)) stories[v.gameId + "-" + v.persona] = v; }),
+    load("pressers", (v) => { if (v.gameId && inSeason(v)) pressers[v.gameId] = v; }),
+    load("feed", (v) => { if (v.gameId && inSeason(v)) feeds[v.gameId] = v; }),
     load("columns", (v) => { if (v.week && inSeason(v)) columns[v.week] = v; }),
     load("boards", (v) => { if (v.week && inSeason(v)) boards[boardKey(v.week)] = v; }),
     load("ledger", (v) => { if (v.season) ledger[v.season] = v; }),
-    load("notes", (v) => { if (v.gameId) notes[v.gameId] = v; })
+    load("notes", (v) => { if (v.gameId && inSeason(v)) notes[v.gameId] = v; })
   ]).then(() => { clearTimeout(timer); if (!document.activeElement?.matches?.("textarea")) route(); });
 }
 function openLeague(id, season) {
