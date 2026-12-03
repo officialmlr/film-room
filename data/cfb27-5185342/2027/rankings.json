@@ -9,11 +9,11 @@
   "data": {
     "reviewRequired": false,
     "currentStage": {
-      "key": "[\"hub\",2027,1,1,4,5]",
-      "label": "Week 4",
+      "key": "[\"hub\",2027,1,1,7,8]",
+      "label": "Week 7",
       "year": 2027,
       "phase": "season",
-      "week": 4
+      "week": 7
     },
     "weeks": [
       {
@@ -3263,6 +3263,1649 @@
             "rows": [],
             "receivingVotes": null,
             "votesCapturedAt": 1796280301910
+          }
+        ]
+      },
+      {
+        "stage": {
+          "key": "[\"summary\",2027,\"season\",6,null,null]",
+          "label": "Week 5",
+          "year": 2027,
+          "phase": "season",
+          "week": 6
+        },
+        "polls": [
+          {
+            "poll": "media",
+            "state": "available",
+            "capturedAt": 1796280497138,
+            "rows": [
+              {
+                "rank": 1,
+                "record": "4-0",
+                "school": "Ohio State",
+                "teamId": "832438359",
+                "previousRank": 1,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 2,
+                "record": "3-0",
+                "school": "Georgia",
+                "teamId": "832438312",
+                "previousRank": 5,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 3,
+                "record": "4-0",
+                "school": "Ole Miss",
+                "teamId": "832438363",
+                "previousRank": 3,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 4,
+                "record": "4-0",
+                "school": "Tennessee",
+                "teamId": "832438383",
+                "previousRank": 6,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 5,
+                "record": "5-0",
+                "school": "Notre Dame",
+                "teamId": "832438357",
+                "previousRank": 4,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 6,
+                "record": "2-1",
+                "school": "Alabama",
+                "teamId": "832438274",
+                "previousRank": 7,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 7,
+                "record": "2-1",
+                "school": "LSU",
+                "teamId": "832438333",
+                "previousRank": 2,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 8,
+                "record": "4-0",
+                "school": "Wake Forest",
+                "teamId": "832438407",
+                "previousRank": 9,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 9,
+                "record": "3-0",
+                "school": "Miami",
+                "teamId": "832438337",
+                "previousRank": 10,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 10,
+                "record": "5-0",
+                "school": "Texas Tech",
+                "teamId": "832438387",
+                "previousRank": 12,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 11,
+                "record": "3-0",
+                "school": "Indiana",
+                "teamId": "832438319",
+                "previousRank": 13,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 12,
+                "record": "3-0",
+                "school": "Nebraska",
+                "teamId": "832438348",
+                "previousRank": 14,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 13,
+                "record": "2-1",
+                "school": "Missouri",
+                "teamId": "832438344",
+                "previousRank": 8,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 14,
+                "record": "3-1",
+                "school": "Oklahoma",
+                "teamId": "832438360",
+                "previousRank": 15,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 15,
+                "record": "4-0",
+                "school": "Memphis",
+                "teamId": "832438336",
+                "previousRank": 16,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 16,
+                "record": "4-0",
+                "school": "Northwestern",
+                "teamId": "832438356",
+                "previousRank": 17,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 17,
+                "record": "4-1",
+                "school": "Virginia",
+                "teamId": "832438405",
+                "previousRank": 19,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 18,
+                "record": "4-0",
+                "school": "Pittsburgh",
+                "teamId": "832438367",
+                "previousRank": 23,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 19,
+                "record": "2-1",
+                "school": "TCU",
+                "teamId": "832438381",
+                "previousRank": 22,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 20,
+                "record": "4-1",
+                "school": "Oregon",
+                "teamId": "832438364",
+                "previousRank": 11,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 21,
+                "record": "4-0",
+                "school": "Stanford",
+                "teamId": "832438379",
+                "previousRank": 25,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 22,
+                "record": "4-0",
+                "school": "UNLV",
+                "teamId": "832438397",
+                "previousRank": 24,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 23,
+                "record": "2-2",
+                "school": "Washington",
+                "teamId": "832438408",
+                "previousRank": 18,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 24,
+                "record": "4-1",
+                "school": "USC",
+                "teamId": "832438398",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              },
+              {
+                "rank": 25,
+                "record": "4-1",
+                "school": "Texas",
+                "teamId": "832438384",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              }
+            ],
+            "receivingVotes": [
+              {
+                "votes": 118,
+                "school": "BYU"
+              },
+              {
+                "votes": 90,
+                "school": "Florida International"
+              },
+              {
+                "votes": 82,
+                "school": "Wisconsin"
+              },
+              {
+                "votes": 32,
+                "school": "UCLA"
+              },
+              {
+                "votes": 25,
+                "school": "Penn State"
+              }
+            ],
+            "votesCapturedAt": 1796280497138
+          },
+          {
+            "poll": "coaches",
+            "state": "available",
+            "capturedAt": 1796280497157,
+            "rows": [
+              {
+                "rank": 1,
+                "record": "4-0",
+                "school": "Ohio State",
+                "teamId": "832438359",
+                "previousRank": 1,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 2,
+                "record": "3-0",
+                "school": "Georgia",
+                "teamId": "832438312",
+                "previousRank": 5,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 3,
+                "record": "4-0",
+                "school": "Ole Miss",
+                "teamId": "832438363",
+                "previousRank": 2,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 4,
+                "record": "5-0",
+                "school": "Notre Dame",
+                "teamId": "832438357",
+                "previousRank": 4,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 5,
+                "record": "2-1",
+                "school": "Alabama",
+                "teamId": "832438274",
+                "previousRank": 6,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 6,
+                "record": "4-0",
+                "school": "Tennessee",
+                "teamId": "832438383",
+                "previousRank": 9,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 7,
+                "record": "4-0",
+                "school": "Wake Forest",
+                "teamId": "832438407",
+                "previousRank": 7,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 8,
+                "record": "3-0",
+                "school": "Miami",
+                "teamId": "832438337",
+                "previousRank": 8,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 9,
+                "record": "2-1",
+                "school": "LSU",
+                "teamId": "832438333",
+                "previousRank": 3,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 10,
+                "record": "3-0",
+                "school": "Indiana",
+                "teamId": "832438319",
+                "previousRank": 12,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 11,
+                "record": "5-0",
+                "school": "Texas Tech",
+                "teamId": "832438387",
+                "previousRank": 13,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 12,
+                "record": "4-0",
+                "school": "Northwestern",
+                "teamId": "832438356",
+                "previousRank": 14,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 13,
+                "record": "4-0",
+                "school": "Memphis",
+                "teamId": "832438336",
+                "previousRank": 15,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 14,
+                "record": "3-0",
+                "school": "Nebraska",
+                "teamId": "832438348",
+                "previousRank": 16,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 15,
+                "record": "2-1",
+                "school": "Missouri",
+                "teamId": "832438344",
+                "previousRank": 10,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 16,
+                "record": "3-1",
+                "school": "Oklahoma",
+                "teamId": "832438360",
+                "previousRank": 17,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 17,
+                "record": "4-1",
+                "school": "Virginia",
+                "teamId": "832438405",
+                "previousRank": 19,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 18,
+                "record": "4-0",
+                "school": "Stanford",
+                "teamId": "832438379",
+                "previousRank": 22,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 19,
+                "record": "4-0",
+                "school": "Pittsburgh",
+                "teamId": "832438367",
+                "previousRank": 23,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 20,
+                "record": "4-1",
+                "school": "Oregon",
+                "teamId": "832438364",
+                "previousRank": 11,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 21,
+                "record": "4-0",
+                "school": "UNLV",
+                "teamId": "832438397",
+                "previousRank": 24,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 22,
+                "record": "2-2",
+                "school": "Washington",
+                "teamId": "832438408",
+                "previousRank": 18,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 23,
+                "record": "4-1",
+                "school": "USC",
+                "teamId": "832438398",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              },
+              {
+                "rank": 24,
+                "record": "2-1",
+                "school": "TCU",
+                "teamId": "832438381",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              },
+              {
+                "rank": 25,
+                "record": "2-2",
+                "school": "BYU",
+                "teamId": "832438288",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              }
+            ],
+            "receivingVotes": [
+              {
+                "votes": 134,
+                "school": "Texas"
+              },
+              {
+                "votes": 128,
+                "school": "Florida International"
+              },
+              {
+                "votes": 90,
+                "school": "Coastal Carolina"
+              },
+              {
+                "votes": 86,
+                "school": "Wisconsin"
+              },
+              {
+                "votes": 72,
+                "school": "UCLA"
+              },
+              {
+                "votes": 56,
+                "school": "Colorado"
+              },
+              {
+                "votes": 38,
+                "school": "Kentucky"
+              },
+              {
+                "votes": 36,
+                "school": "Penn State"
+              },
+              {
+                "votes": 28,
+                "school": "Michigan"
+              },
+              {
+                "votes": 26,
+                "school": "Florida State"
+              }
+            ],
+            "votesCapturedAt": 1796280497157
+          },
+          {
+            "poll": "playoff",
+            "state": "not_released",
+            "capturedAt": 1796280497167,
+            "rows": [],
+            "receivingVotes": null,
+            "votesCapturedAt": 1796280497167
+          }
+        ]
+      },
+      {
+        "stage": {
+          "key": "[\"summary\",2027,\"season\",7,null,null]",
+          "label": "Week 6",
+          "year": 2027,
+          "phase": "season",
+          "week": 7
+        },
+        "polls": [
+          {
+            "poll": "media",
+            "state": "available",
+            "capturedAt": 1796280998269,
+            "rows": [
+              {
+                "rank": 1,
+                "record": "4-0",
+                "school": "Ohio State",
+                "teamId": "832438359",
+                "previousRank": 1,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 2,
+                "record": "4-0",
+                "school": "Georgia",
+                "teamId": "832438312",
+                "previousRank": 2,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 3,
+                "record": "4-0",
+                "school": "Tennessee",
+                "teamId": "832438383",
+                "previousRank": 4,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 4,
+                "record": "6-0",
+                "school": "Notre Dame",
+                "teamId": "832438357",
+                "previousRank": 5,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 5,
+                "record": "3-1",
+                "school": "LSU",
+                "teamId": "832438333",
+                "previousRank": 7,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 6,
+                "record": "5-0",
+                "school": "Wake Forest",
+                "teamId": "832438407",
+                "previousRank": 8,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 7,
+                "record": "4-0",
+                "school": "Miami",
+                "teamId": "832438337",
+                "previousRank": 9,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 8,
+                "record": "4-0",
+                "school": "Indiana",
+                "teamId": "832438319",
+                "previousRank": 11,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 9,
+                "record": "4-1",
+                "school": "Oklahoma",
+                "teamId": "832438360",
+                "previousRank": 14,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 10,
+                "record": "3-1",
+                "school": "Missouri",
+                "teamId": "832438344",
+                "previousRank": 13,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 11,
+                "record": "4-1",
+                "school": "Ole Miss",
+                "teamId": "832438363",
+                "previousRank": 3,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 12,
+                "record": "5-1",
+                "school": "Virginia",
+                "teamId": "832438405",
+                "previousRank": 17,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 13,
+                "record": "4-0",
+                "school": "Pittsburgh",
+                "teamId": "832438367",
+                "previousRank": 18,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 14,
+                "record": "4-1",
+                "school": "Oregon",
+                "teamId": "832438364",
+                "previousRank": 20,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 15,
+                "record": "5-0",
+                "school": "Stanford",
+                "teamId": "832438379",
+                "previousRank": 21,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 16,
+                "record": "5-0",
+                "school": "UNLV",
+                "teamId": "832438397",
+                "previousRank": 22,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 17,
+                "record": "5-1",
+                "school": "Texas Tech",
+                "teamId": "832438387",
+                "previousRank": 10,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 18,
+                "record": "3-1",
+                "school": "Nebraska",
+                "teamId": "832438348",
+                "previousRank": 12,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 19,
+                "record": "3-2",
+                "school": "Washington",
+                "teamId": "832438408",
+                "previousRank": 23,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 20,
+                "record": "5-1",
+                "school": "USC",
+                "teamId": "832438398",
+                "previousRank": 24,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 21,
+                "record": "2-2",
+                "school": "Alabama",
+                "teamId": "832438274",
+                "previousRank": 6,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 22,
+                "record": "4-1",
+                "school": "Texas",
+                "teamId": "832438384",
+                "previousRank": 25,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 23,
+                "record": "4-1",
+                "school": "Northwestern",
+                "teamId": "832438356",
+                "previousRank": 16,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 24,
+                "record": "4-2",
+                "school": "Wisconsin",
+                "teamId": "832438413",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              },
+              {
+                "rank": 25,
+                "record": "3-2",
+                "school": "BYU",
+                "teamId": "832438288",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              }
+            ],
+            "receivingVotes": [
+              {
+                "votes": 288,
+                "school": "UCLA"
+              },
+              {
+                "votes": 255,
+                "school": "Florida International"
+              },
+              {
+                "votes": 176,
+                "school": "Penn State"
+              },
+              {
+                "votes": 103,
+                "school": "Iowa"
+              },
+              {
+                "votes": 48,
+                "school": "Kentucky"
+              }
+            ],
+            "votesCapturedAt": 1796280998269
+          },
+          {
+            "poll": "coaches",
+            "state": "available",
+            "capturedAt": 1796280998288,
+            "rows": [
+              {
+                "rank": 1,
+                "record": "4-0",
+                "school": "Ohio State",
+                "teamId": "832438359",
+                "previousRank": 1,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 2,
+                "record": "4-0",
+                "school": "Georgia",
+                "teamId": "832438312",
+                "previousRank": 2,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 3,
+                "record": "6-0",
+                "school": "Notre Dame",
+                "teamId": "832438357",
+                "previousRank": 4,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 4,
+                "record": "4-0",
+                "school": "Tennessee",
+                "teamId": "832438383",
+                "previousRank": 6,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 5,
+                "record": "5-0",
+                "school": "Wake Forest",
+                "teamId": "832438407",
+                "previousRank": 7,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 6,
+                "record": "4-0",
+                "school": "Miami",
+                "teamId": "832438337",
+                "previousRank": 8,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 7,
+                "record": "3-1",
+                "school": "LSU",
+                "teamId": "832438333",
+                "previousRank": 9,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 8,
+                "record": "4-0",
+                "school": "Indiana",
+                "teamId": "832438319",
+                "previousRank": 10,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 9,
+                "record": "4-1",
+                "school": "Ole Miss",
+                "teamId": "832438363",
+                "previousRank": 3,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 10,
+                "record": "4-1",
+                "school": "Oklahoma",
+                "teamId": "832438360",
+                "previousRank": 16,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 11,
+                "record": "3-1",
+                "school": "Missouri",
+                "teamId": "832438344",
+                "previousRank": 15,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 12,
+                "record": "5-1",
+                "school": "Virginia",
+                "teamId": "832438405",
+                "previousRank": 17,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 13,
+                "record": "5-0",
+                "school": "Stanford",
+                "teamId": "832438379",
+                "previousRank": 18,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 14,
+                "record": "4-0",
+                "school": "Pittsburgh",
+                "teamId": "832438367",
+                "previousRank": 19,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 15,
+                "record": "4-1",
+                "school": "Oregon",
+                "teamId": "832438364",
+                "previousRank": 20,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 16,
+                "record": "5-0",
+                "school": "UNLV",
+                "teamId": "832438397",
+                "previousRank": 21,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 17,
+                "record": "4-1",
+                "school": "Northwestern",
+                "teamId": "832438356",
+                "previousRank": 12,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 18,
+                "record": "3-2",
+                "school": "Washington",
+                "teamId": "832438408",
+                "previousRank": 22,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 19,
+                "record": "5-1",
+                "school": "USC",
+                "teamId": "832438398",
+                "previousRank": 23,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 20,
+                "record": "5-1",
+                "school": "Texas Tech",
+                "teamId": "832438387",
+                "previousRank": 11,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 21,
+                "record": "2-2",
+                "school": "Alabama",
+                "teamId": "832438274",
+                "previousRank": 5,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 22,
+                "record": "3-1",
+                "school": "Nebraska",
+                "teamId": "832438348",
+                "previousRank": 14,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 23,
+                "record": "3-2",
+                "school": "BYU",
+                "teamId": "832438288",
+                "previousRank": 25,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 24,
+                "record": "4-1",
+                "school": "Texas",
+                "teamId": "832438384",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              },
+              {
+                "rank": 25,
+                "record": "4-2",
+                "school": "Wisconsin",
+                "teamId": "832438413",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              }
+            ],
+            "receivingVotes": [
+              {
+                "votes": 257,
+                "school": "Florida International"
+              },
+              {
+                "votes": 251,
+                "school": "UCLA"
+              },
+              {
+                "votes": 163,
+                "school": "Kentucky"
+              },
+              {
+                "votes": 158,
+                "school": "Colorado"
+              },
+              {
+                "votes": 128,
+                "school": "Memphis"
+              },
+              {
+                "votes": 116,
+                "school": "Penn State"
+              },
+              {
+                "votes": 50,
+                "school": "Oklahoma State"
+              },
+              {
+                "votes": 43,
+                "school": "Tulsa"
+              }
+            ],
+            "votesCapturedAt": 1796280998288
+          },
+          {
+            "poll": "playoff",
+            "state": "not_released",
+            "capturedAt": 1796280998300,
+            "rows": [],
+            "receivingVotes": null,
+            "votesCapturedAt": 1796280998300
+          }
+        ]
+      },
+      {
+        "stage": {
+          "key": "[\"summary\",2027,\"season\",8,null,null]",
+          "label": "Week 7",
+          "year": 2027,
+          "phase": "season",
+          "week": 8
+        },
+        "polls": [
+          {
+            "poll": "media",
+            "state": "available",
+            "capturedAt": 1796281187262,
+            "rows": [
+              {
+                "rank": 1,
+                "record": "5-0",
+                "school": "Ohio State",
+                "teamId": "832438359",
+                "previousRank": 1,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 2,
+                "record": "5-0",
+                "school": "Georgia",
+                "teamId": "832438312",
+                "previousRank": 2,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 3,
+                "record": "6-0",
+                "school": "Wake Forest",
+                "teamId": "832438407",
+                "previousRank": 6,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 4,
+                "record": "4-1",
+                "school": "LSU",
+                "teamId": "832438333",
+                "previousRank": 5,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 5,
+                "record": "5-0",
+                "school": "Indiana",
+                "teamId": "832438319",
+                "previousRank": 8,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 6,
+                "record": "5-1",
+                "school": "Ole Miss",
+                "teamId": "832438363",
+                "previousRank": 11,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 7,
+                "record": "6-1",
+                "school": "Notre Dame",
+                "teamId": "832438357",
+                "previousRank": 4,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 8,
+                "record": "6-0",
+                "school": "Stanford",
+                "teamId": "832438379",
+                "previousRank": 15,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 9,
+                "record": "5-0",
+                "school": "Pittsburgh",
+                "teamId": "832438367",
+                "previousRank": 13,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 10,
+                "record": "4-1",
+                "school": "Tennessee",
+                "teamId": "832438383",
+                "previousRank": 3,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 11,
+                "record": "4-1",
+                "school": "Oregon",
+                "teamId": "832438364",
+                "previousRank": 14,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 12,
+                "record": "4-1",
+                "school": "Miami",
+                "teamId": "832438337",
+                "previousRank": 7,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 13,
+                "record": "6-1",
+                "school": "Texas Tech",
+                "teamId": "832438387",
+                "previousRank": 17,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 14,
+                "record": "3-2",
+                "school": "Alabama",
+                "teamId": "832438274",
+                "previousRank": 21,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 15,
+                "record": "5-1",
+                "school": "Texas",
+                "teamId": "832438384",
+                "previousRank": 22,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 16,
+                "record": "6-1",
+                "school": "USC",
+                "teamId": "832438398",
+                "previousRank": 20,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 17,
+                "record": "5-1",
+                "school": "Northwestern",
+                "teamId": "832438356",
+                "previousRank": 23,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 18,
+                "record": "3-2",
+                "school": "Missouri",
+                "teamId": "832438344",
+                "previousRank": 10,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 19,
+                "record": "4-2",
+                "school": "Oklahoma",
+                "teamId": "832438360",
+                "previousRank": 9,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 20,
+                "record": "4-2",
+                "school": "BYU",
+                "teamId": "832438288",
+                "previousRank": 25,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 21,
+                "record": "4-2",
+                "school": "UCLA",
+                "teamId": "832438394",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              },
+              {
+                "rank": 22,
+                "record": "5-1",
+                "school": "Iowa",
+                "teamId": "832438320",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              },
+              {
+                "rank": 23,
+                "record": "5-1",
+                "school": "Florida International",
+                "teamId": "832438307",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": true
+              },
+              {
+                "rank": 24,
+                "record": "5-1",
+                "school": "Memphis",
+                "teamId": "832438336",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              },
+              {
+                "rank": 25,
+                "record": "3-2",
+                "school": "Nebraska",
+                "teamId": "832438348",
+                "previousRank": 18,
+                "previousState": "ranked",
+                "userControlled": false
+              }
+            ],
+            "receivingVotes": [
+              {
+                "votes": 215,
+                "school": "Virginia"
+              },
+              {
+                "votes": 197,
+                "school": "Texas A&M"
+              },
+              {
+                "votes": 188,
+                "school": "Colorado"
+              },
+              {
+                "votes": 145,
+                "school": "UNLV"
+              },
+              {
+                "votes": 134,
+                "school": "Wisconsin"
+              },
+              {
+                "votes": 107,
+                "school": "Michigan"
+              },
+              {
+                "votes": 100,
+                "school": "Oklahoma State"
+              },
+              {
+                "votes": 17,
+                "school": "Penn State"
+              },
+              {
+                "votes": 13,
+                "school": "Kansas State"
+              }
+            ],
+            "votesCapturedAt": 1796281187262
+          },
+          {
+            "poll": "coaches",
+            "state": "available",
+            "capturedAt": 1796281187272,
+            "rows": [
+              {
+                "rank": 1,
+                "record": "5-0",
+                "school": "Ohio State",
+                "teamId": "832438359",
+                "previousRank": 1,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 2,
+                "record": "5-0",
+                "school": "Georgia",
+                "teamId": "832438312",
+                "previousRank": 2,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 3,
+                "record": "6-0",
+                "school": "Wake Forest",
+                "teamId": "832438407",
+                "previousRank": 5,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 4,
+                "record": "4-1",
+                "school": "LSU",
+                "teamId": "832438333",
+                "previousRank": 7,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 5,
+                "record": "5-1",
+                "school": "Ole Miss",
+                "teamId": "832438363",
+                "previousRank": 9,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 6,
+                "record": "5-0",
+                "school": "Indiana",
+                "teamId": "832438319",
+                "previousRank": 8,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 7,
+                "record": "6-1",
+                "school": "Notre Dame",
+                "teamId": "832438357",
+                "previousRank": 3,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 8,
+                "record": "6-0",
+                "school": "Stanford",
+                "teamId": "832438379",
+                "previousRank": 13,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 9,
+                "record": "4-1",
+                "school": "Tennessee",
+                "teamId": "832438383",
+                "previousRank": 4,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 10,
+                "record": "5-0",
+                "school": "Pittsburgh",
+                "teamId": "832438367",
+                "previousRank": 14,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 11,
+                "record": "4-1",
+                "school": "Oregon",
+                "teamId": "832438364",
+                "previousRank": 15,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 12,
+                "record": "4-1",
+                "school": "Miami",
+                "teamId": "832438337",
+                "previousRank": 6,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 13,
+                "record": "5-1",
+                "school": "Northwestern",
+                "teamId": "832438356",
+                "previousRank": 17,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 14,
+                "record": "3-2",
+                "school": "Alabama",
+                "teamId": "832438274",
+                "previousRank": 21,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 15,
+                "record": "6-1",
+                "school": "USC",
+                "teamId": "832438398",
+                "previousRank": 19,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 16,
+                "record": "6-1",
+                "school": "Texas Tech",
+                "teamId": "832438387",
+                "previousRank": 20,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 17,
+                "record": "5-1",
+                "school": "Texas",
+                "teamId": "832438384",
+                "previousRank": 24,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 18,
+                "record": "4-2",
+                "school": "BYU",
+                "teamId": "832438288",
+                "previousRank": 23,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 19,
+                "record": "3-2",
+                "school": "Missouri",
+                "teamId": "832438344",
+                "previousRank": 11,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 20,
+                "record": "4-2",
+                "school": "Oklahoma",
+                "teamId": "832438360",
+                "previousRank": 10,
+                "previousState": "ranked",
+                "userControlled": false
+              },
+              {
+                "rank": 21,
+                "record": "5-1",
+                "school": "Florida International",
+                "teamId": "832438307",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": true
+              },
+              {
+                "rank": 22,
+                "record": "4-2",
+                "school": "UCLA",
+                "teamId": "832438394",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              },
+              {
+                "rank": 23,
+                "record": "4-2",
+                "school": "Colorado",
+                "teamId": "832438295",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              },
+              {
+                "rank": 24,
+                "record": "5-1",
+                "school": "Memphis",
+                "teamId": "832438336",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              },
+              {
+                "rank": 25,
+                "record": "4-1",
+                "school": "Oklahoma State",
+                "teamId": "832438361",
+                "previousRank": null,
+                "previousState": "unranked",
+                "userControlled": false
+              }
+            ],
+            "receivingVotes": [
+              {
+                "votes": 201,
+                "school": "Virginia"
+              },
+              {
+                "votes": 167,
+                "school": "Texas A&M"
+              },
+              {
+                "votes": 148,
+                "school": "Iowa"
+              },
+              {
+                "votes": 120,
+                "school": "UNLV"
+              },
+              {
+                "votes": 118,
+                "school": "Nebraska"
+              },
+              {
+                "votes": 5,
+                "school": "Coastal Carolina"
+              },
+              {
+                "votes": 2,
+                "school": "Washington"
+              }
+            ],
+            "votesCapturedAt": 1796281187272
+          },
+          {
+            "poll": "playoff",
+            "state": "not_released",
+            "capturedAt": 1796281187292,
+            "rows": [],
+            "receivingVotes": null,
+            "votesCapturedAt": 1796281187292
           }
         ]
       }
