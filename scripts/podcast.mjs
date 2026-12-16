@@ -55,7 +55,7 @@ for (const [i, chunk] of chunks.entries()) {
   if (mode === "dialogue") {
     const r = await fetch(`${API}/text-to-dialogue?output_format=mp3_44100_128`, {
       method: "POST", headers: { ...H, "Content-Type": "application/json" },
-      body: JSON.stringify({ model_id: "eleven_v3", inputs: chunk.map((t) => ({ text: t.text, voice_id: cast[t.speaker] })) })
+      body: JSON.stringify({ model_id: "eleven_v3", inputs: chunk.map((t) => ({ text: t.text, voice_id: cast[t.speaker] })), ...(ep.settings ? { settings: ep.settings } : {}) })
     });
     if (r.ok) { parts.push(Buffer.from(await r.arrayBuffer())); console.log(`Chunk ${i + 1}: dialogue ok`); continue; }
     const body = await r.text();

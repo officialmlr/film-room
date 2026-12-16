@@ -1,0 +1,68 @@
+{
+  "title": "Voice test",
+  "season": "test",
+  "settings": {
+    "stability": 0.0
+  },
+  "cast": {
+    "Sully": {
+      "role": "host",
+      "voices": [
+        "Callum",
+        "Harry"
+      ]
+    },
+    "Steph": {
+      "role": "co-host",
+      "voices": [
+        "Laura",
+        "Sarah"
+      ]
+    },
+    "Linda": {
+      "role": "caller",
+      "voices": [
+        "Sarah",
+        "Lily"
+      ]
+    }
+  },
+  "turns": [
+    {
+      "speaker": "Sully",
+      "text": "[gruff, fast] Alright, alright, we're back. Sound Off. I'm Sully, and I gotta tell ya... the phones have not stopped ringing."
+    },
+    {
+      "speaker": "Steph",
+      "text": "[laughs] They really haven't. Okay, so. Nothing's official yet, but the reports say Michael Rothenberg is the guy."
+    },
+    {
+      "speaker": "Sully",
+      "text": "[scoffs] A Heisman quarterback. At Army. You know what we do here, right? We run the ball!"
+    },
+    {
+      "speaker": "Steph",
+      "text": "[teasing] I know, Sully. Everybody knows. You tell us every single week."
+    },
+    {
+      "speaker": "Sully",
+      "text": "[frustrated] Because it matters! Nine-minute drives. Wear 'em down. That's Army football!"
+    },
+    {
+      "speaker": "Steph",
+      "text": "Let's get Linda on. Linda, you're on Sound Off."
+    },
+    {
+      "speaker": "Linda",
+      "text": "[nervous, warm] Hi... hi, yes. My son's a yearling, he's on the scout team, and... [emotional] I just want to know this man understands what these boys carry. It's not just football here."
+    },
+    {
+      "speaker": "Sully",
+      "text": "[softer] That's the right question, Linda. That's the one I'd ask him first."
+    },
+    {
+      "speaker": "Sully",
+      "text": "[energized] That's Sound Off. Go Army... beat Navy!"
+    }
+  ]
+}

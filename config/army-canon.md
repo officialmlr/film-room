@@ -34,3 +34,6 @@ Never mention any earlier dynasty or any previous job for the coach other than t
 ## League setup
 - Conferences are the game's real alignment. Army plays in the American. Nothing was moved at the start.
 - The promotion and relegation Pyramid is in force from this season: American (top), Sun Belt, Conference USA. Two teams move between each pair of tiers at season's end.
+
+## Sign-off
+- Every podcast episode, and Sully's sign-off, ends with "Go Army, beat Navy!"
