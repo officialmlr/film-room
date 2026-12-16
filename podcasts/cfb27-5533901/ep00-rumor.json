@@ -10,7 +10,10 @@
       "voices": [
         "Sully",
         "Brian"
-      ]
+      ],
+      "ref": "podcasts/voices/sully.wav",
+      "exaggeration": 0.5,
+      "cfg": 0.4
     },
     "Steph": {
       "role": "co-host",
@@ -18,7 +21,10 @@
         "Laura",
         "Jessica",
         "Sarah"
-      ]
+      ],
+      "ref": "podcasts/voices/steph.wav",
+      "exaggeration": 0.5,
+      "cfg": 0.4
     },
     "Ray": {
       "role": "caller",
@@ -27,7 +33,10 @@
         "Eric",
         "Chris",
         "Will"
-      ]
+      ],
+      "ref": "podcasts/voices/ray.wav",
+      "exaggeration": 0.55,
+      "cfg": 0.4
     },
     "Linda": {
       "role": "caller",
@@ -35,7 +44,10 @@
         "Sarah",
         "Lily",
         "Matilda"
-      ]
+      ],
+      "ref": "podcasts/voices/linda.wav",
+      "exaggeration": 0.6,
+      "cfg": 0.4
     }
   },
   "turns": [
@@ -121,7 +133,8 @@
     },
     {
       "speaker": "Sully",
-      "text": "[laughs] Then I'll be on this microphone Monday morning. That's Sound Off. Go Army... beat Navy!"
+      "text": "[laughs] Then I'll be on this microphone Monday morning. That's Sound Off. Go Army... beat Navy!",
+      "exaggeration": 0.8
     }
   ],
   "settings": {
