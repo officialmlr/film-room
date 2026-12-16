@@ -8,19 +8,16 @@
     "Sully": {
       "role": "host, retired master sergeant",
       "voices": [
-        "Bill",
-        "Clyde",
-        "George",
+        "Sully",
         "Brian"
       ]
     },
     "Steph": {
       "role": "co-host",
       "voices": [
-        "Jessica",
-        "Sarah",
         "Laura",
-        "Alice"
+        "Jessica",
+        "Sarah"
       ]
     },
     "Ray": {
@@ -35,10 +32,9 @@
     "Linda": {
       "role": "caller",
       "voices": [
-        "Matilda",
+        "Sarah",
         "Lily",
-        "Charlotte",
-        "River"
+        "Matilda"
       ]
     }
   },
@@ -125,7 +121,10 @@
     },
     {
       "speaker": "Sully",
-      "text": "[laughs] Then I'll be on this microphone Monday morning. That's Sound Off. Go Army."
+      "text": "[laughs] Then I'll be on this microphone Monday morning. That's Sound Off. Go Army... beat Navy!"
     }
-  ]
+  ],
+  "settings": {
+    "stability": 0.0
+  }
 }

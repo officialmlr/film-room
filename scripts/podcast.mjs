@@ -21,7 +21,7 @@ const voices = (await vres.json()).voices || [];
 console.log("Voices on this account:", voices.map((v) => v.name).join(", "));
 const pick = (prefs) => {
   for (const want of prefs) {
-    const v = voices.find((x) => x.name.toLowerCase().split(/[\s-]/)[0] === want.toLowerCase());
+    const v = voices.find((x) => x.name.toLowerCase() === want.toLowerCase()) || voices.find((x) => x.name.toLowerCase().split(/[\s-]/)[0] === want.toLowerCase());
     if (v) return v;
   }
   return null;
