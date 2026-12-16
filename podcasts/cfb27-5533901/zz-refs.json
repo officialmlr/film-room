@@ -1,0 +1,68 @@
+{
+  "title": "Voice reference clips",
+  "season": "test",
+  "engine": "tts",
+  "model": "eleven_v3",
+  "settings": {
+    "stability": 0.5
+  },
+  "split": true,
+  "cast": {
+    "Steph": {
+      "role": "ref",
+      "voices": [
+        "Steph"
+      ]
+    },
+    "Ray": {
+      "role": "ref",
+      "voices": [
+        "Roger"
+      ]
+    },
+    "Linda": {
+      "role": "ref",
+      "voices": [
+        "Sarah"
+      ]
+    },
+    "Caller3": {
+      "role": "ref",
+      "voices": [
+        "Eric",
+        "Chris",
+        "Will"
+      ]
+    },
+    "Caller4": {
+      "role": "ref",
+      "voices": [
+        "Lily",
+        "Alice",
+        "Jessica"
+      ]
+    }
+  },
+  "turns": [
+    {
+      "speaker": "Steph",
+      "text": "Okay, Sully, I love you, but you cannot call it a soft defense when they gave up nine points. [laughs] Nine! Let's go to the phones."
+    },
+    {
+      "speaker": "Ray",
+      "text": "Hey, Sully. Hey, Steph. Long time listener. Look, I've been watching this team since the eighties, and I'm telling you, this one feels different."
+    },
+    {
+      "speaker": "Linda",
+      "text": "Hi, yes, thank you for taking my call. My son's on the team, and I just want to say how proud we are of these young men this week."
+    },
+    {
+      "speaker": "Caller3",
+      "text": "Yeah, first time caller. I gotta be honest with you guys, that fourth down call drove me crazy. Just punt the ball, man!"
+    },
+    {
+      "speaker": "Caller4",
+      "text": "Hi! I'm calling from Fort Hood. We watched the whole game in the day room, and everybody went nuts on that last drive."
+    }
+  ]
+}

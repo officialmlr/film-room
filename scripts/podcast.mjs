@@ -73,7 +73,9 @@ for (const [i, chunk] of chunks.entries()) {
         : { model_id: ep.model || "eleven_multilingual_v2", text: t.text.replace(/\[[^\]]*\]\s*/g, "") })
     });
     if (!r.ok) { console.error(`Turn failed (${r.status}): ${(await r.text()).slice(0, 300)}`); process.exit(1); }
-    parts.push(Buffer.from(await r.arrayBuffer()));
+    const buf = Buffer.from(await r.arrayBuffer());
+    parts.push(buf);
+    if (ep.split) { const o = join("site", "audio", league, `${id}-${t.speaker}.mp3`); await mkdir(dirname(o), { recursive: true }); await writeFile(o, buf); console.log(`Wrote ${o}`); }
   }
   console.log(`Chunk ${i + 1}: per-turn ok`);
 }
