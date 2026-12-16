@@ -1,0 +1,50 @@
+name: Make podcast episode (free, Chatterbox)
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode script, e.g. podcasts/cfb27-5533901/zz-free-test.json"
+        required: true
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  podcast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Chatterbox (CPU)
+        run: |
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts
+      - name: Make audio
+        env:
+          EPISODE: ${{ inputs.episode }}
+        run: python scripts/podcast_free.py "$EPISODE"
+      - name: Keep a copy of the audio
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: podcast-audio
+          path: site/audio/
+          if-no-files-found: ignore
+      - name: Save audio
+        env:
+          EPISODE: ${{ inputs.episode }}
+        run: |
+          git config user.name "film-room-sync"
+          git config user.email "film-room-sync@users.noreply.github.com"
+          git add site/audio
+          git commit -q -m "Podcast audio (free): $EPISODE" || echo "Nothing new."
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

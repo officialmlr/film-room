@@ -1,0 +1,34 @@
+{
+  "title": "Free engine test",
+  "season": "test",
+  "cast": {
+    "Sully": {
+      "role": "host",
+      "ref": "podcasts/voices/sully.wav",
+      "exaggeration": 0.7,
+      "cfg": 0.3
+    }
+  },
+  "turns": [
+    {
+      "speaker": "Sully",
+      "text": "Alright, we're back. Sound Off. I'm Sully. A Heisman quarterback? At Army? We run the ball here!"
+    },
+    {
+      "speaker": "Sully",
+      "text": "Every one of those jobs is about throwing the football. This is Army. We run it, we keep it away from you, and we wear you down.",
+      "exaggeration": 0.8
+    },
+    {
+      "speaker": "Sully",
+      "text": "That's the right question, Linda. That's the one I'd ask him first.",
+      "exaggeration": 0.4,
+      "cfg": 0.5
+    },
+    {
+      "speaker": "Sully",
+      "text": "That's Sound Off. Go Army... beat Navy!",
+      "exaggeration": 0.9
+    }
+  ]
+}
