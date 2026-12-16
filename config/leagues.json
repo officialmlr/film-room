@@ -2,8 +2,14 @@
   "_note": "Every dynasty Film Room tracks. status 'archived' = no longer synced. hidden = kept in data/ but left out of Film Room's switcher (delete the line to bring it back).",
   "leagues": [
     {
+      "id": "cfb27-5533901",
+      "label": "Army",
+      "status": "active",
+      "canon": "config/army-canon.md"
+    },
+    {
       "id": "cfb27-5185342",
-      "label": "FIU \u00b7 The Homecoming",
+      "label": "FIU · The Homecoming",
       "status": "archived",
       "canon": "config/fiu-canon.md",
       "pyramid": [
@@ -60,7 +66,7 @@
     },
     {
       "id": "cfb27-5156880",
-      "label": "Maryland \u00b7 test season",
+      "label": "Maryland · test season",
       "status": "archived",
       "legacy": true,
       "hidden": true
