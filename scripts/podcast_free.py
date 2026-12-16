@@ -22,6 +22,8 @@ for i, t in enumerate(ep["turns"]):
     wav = model.generate(text, audio_prompt_path=c.get("ref"),
                          exaggeration=t.get("exaggeration", c.get("exaggeration", 0.6)),
                          cfg_weight=t.get("cfg", c.get("cfg", 0.4)))
+    if c.get("phone"):  # callers sound like they're on a phone line
+        wav = ta.functional.lowpass_biquad(ta.functional.highpass_biquad(wav, model.sr, 300.0), model.sr, 3400.0) * 1.4
     secs = wav.shape[-1] / model.sr; audio_secs += secs
     print(f"Turn {i+1}/{len(ep['turns'])} {t['speaker']}: {secs:.1f}s of audio in {time.time()-s:.0f}s", flush=True)
     pieces += [wav.cpu(), pause]
