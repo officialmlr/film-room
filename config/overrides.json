@@ -1,11 +1,14 @@
 {
-  "_note": "Rename opponents the game shows generically. Key: game id from data/.../box-scores or schedule.json. Value: the real name to show.",
+  "_note": "Rename opponents the game shows generically. Key: league/season/gameId (game ids repeat across seasons and leagues). Value: { generic name: real name }.",
   "games": {
-    "831914699": {
+    "cfb27-5156880/2026/831914699": {
       "FCS East": "Hampton"
     },
-    "831914634": {
+    "cfb27-5185342/2026/831914634": {
       "FCS Southeast": "LIU"
+    },
+    "cfb27-5533901/2026/831914626": {
+      "FCS East": "Bryant"
     }
   }
 }

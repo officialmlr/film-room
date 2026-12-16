@@ -32,7 +32,14 @@ const seasons = (await readdir(root, { withFileTypes: true })).filter((d) => d.i
 const season = String(seasonArg ?? league?.data?.currentSeason ?? seasons.at(-1));
 const dir = join(root, season);
 const teamInfo = await J("config/teams.json");
-const overrides = (await tryJ("config/overrides.json"))?.games || {};
+const allOverrides = (await tryJ("config/overrides.json"))?.games || {};
+// Keys are "league/season/gameId" (game ids repeat across seasons and leagues). A bare game id is the old form.
+const overrides = {};
+for (const [k, v] of Object.entries(allOverrides)) {
+  const parts = k.split("/");
+  if (parts.length === 3) { if (parts[0] === LEAGUE && parts[1] === season) overrides[parts[2]] = v; }
+  else overrides[k] = v;
+}
 
 const schedule = (await J(join(dir, "schedule.json"))).data;
 const rankings = (await tryJ(join(dir, "rankings.json")))?.data;

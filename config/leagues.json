@@ -11,7 +11,41 @@
           "outlet": "The Plain (fan blog)",
           "voice": "Sully, a retired Army master sergeant who blogs about the Black Knights. Gruff, blunt, funny, short paragraphs. Values discipline, effort and toughness; hates penalties, turnovers and anything that looks soft. Praises a gritty win quickly and criticizes when the numbers earn it, but is not suspicious of the coaching staff by default and is not a constant complainer. Every claim must match the numbers."
         }
-      }
+      },
+      "adName": "Tom \"Theo\" Theodorakis",
+      "pyramid": [
+        {
+          "tier": 1,
+          "name": "American",
+          "conferences": [
+            "American"
+          ],
+          "promote": 0,
+          "relegate": 2
+        },
+        {
+          "tier": 2,
+          "name": "Sun Belt",
+          "conferences": [
+            "Sun Belt",
+            "Sun Belt (East)",
+            "Sun Belt (West)"
+          ],
+          "promote": 2,
+          "relegate": 2
+        },
+        {
+          "tier": 3,
+          "name": "Conference USA",
+          "conferences": [
+            "CUSA",
+            "Conference USA"
+          ],
+          "promote": 2,
+          "relegate": 0
+        }
+      ],
+      "ledgerStart": []
     },
     {
       "id": "cfb27-5185342",
