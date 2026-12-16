@@ -1,0 +1,42 @@
+name: Make podcast episode
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode script, e.g. podcasts/cfb27-5533901/ep00-rumor.json"
+        required: true
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  podcast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Make audio with ElevenLabs
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          EPISODE: ${{ inputs.episode }}
+        run: node scripts/podcast.mjs "$EPISODE"
+      - name: Build Film Room data
+        run: node scripts/build.mjs
+      - name: Save audio
+        env:
+          EPISODE: ${{ inputs.episode }}
+        run: |
+          git config user.name "film-room-sync"
+          git config user.email "film-room-sync@users.noreply.github.com"
+          git pull --rebase -q
+          git add site
+          git commit -m "Podcast audio: $EPISODE" || echo "Nothing new."
+          git push

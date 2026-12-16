@@ -249,6 +249,15 @@ const out = {
     a: s.game?.awayTeamId || null, h: s.game?.homeTeamId || null, an: s.game?.awayName || "", hn: s.game?.homeName || "", as: s.game?.awayScore ?? null, hs: s.game?.homeScore ?? null, st: s.game?.status || "" })),
   weeklyAwards: (awards?.weekly || []).map((wk) => ({ label: wk.label, week: wk.week, list: (wk.awards || []).map((x) => ({ type: /Defens/.test(x.award) ? "def" : "off", conf: x.conference, n: x.name, pos: x.position, s: x.school, t: x.teamId, res: x.result, line: String(x.statLine || "").trim().replace(/\s*\n\s*/g, " · ") })) })).sort((a, b) => a.week - b.week)
 };
+// Podcast episodes: scripts in podcasts/<league>/, audio made by the podcast workflow in site/audio/<league>/.
+out.podcasts = [];
+for (const f of (await readdir(join("podcasts", LEAGUE)).catch(() => [])).filter((f) => f.endsWith(".json")).sort()) {
+  const ep = JSON.parse(await readFile(join("podcasts", LEAGUE, f), "utf8"));
+  if (String(ep.season) !== String(season)) continue;
+  const id = f.replace(/\.json$/, ""), audio = `audio/${LEAGUE}/${id}.mp3`;
+  const has = await readFile(join("site", audio)).then(() => true, () => false);
+  out.podcasts.push({ id, title: ep.title, date: ep.date, week: ep.week, summary: ep.summary, audio: has ? audio : null, cast: Object.fromEntries(Object.entries(ep.cast).map(([k, v]) => [k, v.role])), turns: ep.turns });
+}
 out.cfg = { label: cfg.label, status: cfg.status, legacy: !!cfg.legacy, pyramid: cfg.pyramid || null, ledgerStart: cfg.ledgerStart || [], writers: cfg.writers || null, adName: cfg.adName || null, canon: cfg.canon ? await readFile(cfg.canon, "utf8").catch(() => "") : "" };
 await mkdir("site/data", { recursive: true });
 const text = JSON.stringify(out);
