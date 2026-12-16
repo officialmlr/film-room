@@ -1,0 +1,53 @@
+{
+  "title": "Sully voice test",
+  "season": "test",
+  "settings": {
+    "stability": 0.0
+  },
+  "cast": {
+    "Harry": {
+      "role": "test",
+      "voices": [
+        "Harry"
+      ]
+    },
+    "Brian": {
+      "role": "test",
+      "voices": [
+        "Brian"
+      ]
+    },
+    "Bill": {
+      "role": "test",
+      "voices": [
+        "Bill"
+      ]
+    }
+  },
+  "turns": [
+    {
+      "speaker": "Harry",
+      "text": "[gruff, fast] Alright, we're back. Sound Off. I'm Sully. A Heisman quarterback? At Army? We run the ball here!"
+    },
+    {
+      "speaker": "Harry",
+      "text": "[energized] That's Sound Off. Go Army... beat Navy!"
+    },
+    {
+      "speaker": "Brian",
+      "text": "[gruff, fast] Alright, we're back. Sound Off. I'm Sully. A Heisman quarterback? At Army? We run the ball here!"
+    },
+    {
+      "speaker": "Brian",
+      "text": "[energized] That's Sound Off. Go Army... beat Navy!"
+    },
+    {
+      "speaker": "Bill",
+      "text": "[gruff, fast] Alright, we're back. Sound Off. I'm Sully. A Heisman quarterback? At Army? We run the ball here!"
+    },
+    {
+      "speaker": "Bill",
+      "text": "[energized] That's Sound Off. Go Army... beat Navy!"
+    }
+  ]
+}
