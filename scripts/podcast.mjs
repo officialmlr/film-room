@@ -50,7 +50,7 @@ const chars = ep.turns.reduce((n, t) => n + t.text.length, 0);
 console.log(`${ep.turns.length} turns, ${chars} characters, ${chunks.length} request(s).`);
 
 const parts = [];
-let mode = "dialogue";
+let mode = ep.engine === "tts" ? "tts" : "dialogue";
 for (const [i, chunk] of chunks.entries()) {
   if (mode === "dialogue") {
     const r = await fetch(`${API}/text-to-dialogue?output_format=mp3_44100_128`, {
@@ -68,7 +68,9 @@ for (const [i, chunk] of chunks.entries()) {
   for (const t of chunk) {
     const r = await fetch(`${API}/text-to-speech/${cast[t.speaker]}?output_format=mp3_44100_128`, {
       method: "POST", headers: { ...H, "Content-Type": "application/json" },
-      body: JSON.stringify({ model_id: "eleven_multilingual_v2", text: t.text.replace(/\[[^\]]*\]\s*/g, "") })
+      body: JSON.stringify(ep.model === "eleven_v3"
+        ? { model_id: "eleven_v3", text: t.text, ...(ep.settings ? { voice_settings: ep.settings } : {}) }
+        : { model_id: ep.model || "eleven_multilingual_v2", text: t.text.replace(/\[[^\]]*\]\s*/g, "") })
     });
     if (!r.ok) { console.error(`Turn failed (${r.status}): ${(await r.text()).slice(0, 300)}`); process.exit(1); }
     parts.push(Buffer.from(await r.arrayBuffer()));
