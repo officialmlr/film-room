@@ -24,19 +24,26 @@ jobs:
         with:
           node-version: 22
       - name: Make audio with ElevenLabs
+        id: make
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           EPISODE: ${{ inputs.episode }}
         run: node scripts/podcast.mjs "$EPISODE"
       - name: Build Film Room data
         run: node scripts/build.mjs
+      - name: Keep a copy of the audio
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: podcast-audio
+          path: site/audio/
+          if-no-files-found: ignore
       - name: Save audio
         env:
           EPISODE: ${{ inputs.episode }}
         run: |
           git config user.name "film-room-sync"
           git config user.email "film-room-sync@users.noreply.github.com"
-          git pull --rebase -q
           git add site
-          git commit -m "Podcast audio: $EPISODE" || echo "Nothing new."
-          git push
+          git commit -q -m "Podcast audio: $EPISODE" || echo "Nothing new."
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

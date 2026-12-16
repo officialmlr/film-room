@@ -35,6 +35,9 @@ for (const [who, c] of Object.entries(ep.cast)) {
   console.log(`${who}: ${v.name}`);
 }
 
+const credits = async (label) => { const r = await fetch(`${API}/user/subscription`, { headers: H }); if (r.ok) { const s = await r.json(); console.log(`Credits ${label}: ${s.character_count} used of ${s.character_limit}.`); } };
+await credits("before");
+
 // Split into requests of whole turns, kept well under the per-request limit.
 const LIMIT = 2400, chunks = [[]];
 let size = 0;
@@ -76,4 +79,5 @@ for (const [i, chunk] of chunks.entries()) {
 const out = join("site", "audio", league, `${id}.mp3`);
 await mkdir(dirname(out), { recursive: true });
 await writeFile(out, Buffer.concat(parts));
+await credits("after");
 console.log(`Wrote ${out} (${Math.round(Buffer.concat(parts).length / 1024)} KB, mode: ${mode}).`);
