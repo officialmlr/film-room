@@ -112,12 +112,13 @@ const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const app = document.getElementById("app");
 let D = null, T = {}, U = null, UT = null, db = null, sample = null, imgLimits = null, stories = {}, pressers = {}, feeds = {}, columns = {}, boards = {}, drafts = {}, suggestions = {}, notes = {};
 
-const PERSONAS = [
+const BASE_PERSONAS = [
   { id: "staff", name: "Film Room Staff", outlet: "Beat writer", ini: "FR", voice: "a straight, professional newspaper beat writer. Clear game story: result first, key performers, the turning point, what is next. No hype." },
   { id: "shell", name: "Sully", outlet: "The Shell (fan blog)", ini: "SL", voice: "Sully, a lifelong, grumpy, old-school fan blogger for this school. Opinionated, funny, short paragraphs, loves the run game and defense, suspicious of the coaching staff, but every claim must still match the numbers." },
   { id: "steph", name: "Stat Sheet Steph", outlet: "By the Numbers (blog)", ini: "SS", voice: "Steph, an analytics blogger with a dry sense of humor. Explains what the stats say about the team using rates and comparisons computed only from the numbers given. A number is her tool, not her opening line." }
 ];
 
+let PERSONAS = BASE_PERSONAS;
 const RECRUITER = { name: "Dana Ruiz", outlet: "The Recruiting Trail", voice: "Dana Ruiz, a well-sourced recruiting reporter. Tracks commitments, class rankings and momentum week to week; measured, specific, never gossipy." };
 const PRESS = [
   { who: "Film Room Staff", role: "beat writer", focus: "the game itself: players who stood out, mistakes, adjustments, what changes next week" },
@@ -991,7 +992,7 @@ function introBlock() {
 }
 async function introStart() {
   introStatus("The athletic director is stepping to the podium…");
-  const adName = introDoc()?.ad?.name || AD_NAMES[Math.floor(Math.random() * AD_NAMES.length)];
+  const adName = introDoc()?.ad?.name || D.cfg?.adName || AD_NAMES[Math.floor(Math.random() * AD_NAMES.length)];
   try {
     const res = await sample.json(`Introductory press conference for a new head football coach, on "Film Room", a site about one person's College Football 27 video game dynasty. Write the opening remarks of ${adName}, the school's Director of Athletics. ${adName} is a fictional character; do not use or mention any real university administrator.
 The remarks run 90 to 150 words, sound spoken (warm, a little formal), give one or two concrete reasons for this hire drawn from the coach's background below, acknowledge honestly where the program starts, and end by inviting the coach to the podium by name. Do not invent facts, records, donors, facilities or quotes from anyone. No em dashes.
@@ -1369,6 +1370,7 @@ function openLeague(id, season) {
   document.getElementById("seaWrap").hidden = list.length < 2;
   return fetch(past ? `data/${L.id}-${season}.json` : `data/${L.id}.json`).then((r) => r.json()).then((d) => {
     D = d; U = d.user; T = Object.fromEntries(d.teams.map((t) => [t.id, t])); UT = T[U];
+    PERSONAS = BASE_PERSONAS.map((p) => ({ ...p, ...((d.cfg && d.cfg.writers && d.cfg.writers[p.id]) || {}) }));
     L.legacy = !!d.cfg?.legacy;
     conf = null; boardWeek = null; rosterFilter = "All"; recFilter = "All";
     document.getElementById("pyrTab").hidden = !d.cfg?.pyramid;

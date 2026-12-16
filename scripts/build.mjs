@@ -242,7 +242,7 @@ const out = {
     a: s.game?.awayTeamId || null, h: s.game?.homeTeamId || null, an: s.game?.awayName || "", hn: s.game?.homeName || "", as: s.game?.awayScore ?? null, hs: s.game?.homeScore ?? null, st: s.game?.status || "" })),
   weeklyAwards: (awards?.weekly || []).map((wk) => ({ label: wk.label, week: wk.week, list: (wk.awards || []).map((x) => ({ type: /Defens/.test(x.award) ? "def" : "off", conf: x.conference, n: x.name, pos: x.position, s: x.school, t: x.teamId, res: x.result, line: String(x.statLine || "").trim().replace(/\s*\n\s*/g, " · ") })) })).sort((a, b) => a.week - b.week)
 };
-out.cfg = { label: cfg.label, status: cfg.status, legacy: !!cfg.legacy, pyramid: cfg.pyramid || null, ledgerStart: cfg.ledgerStart || [], canon: cfg.canon ? await readFile(cfg.canon, "utf8").catch(() => "") : "" };
+out.cfg = { label: cfg.label, status: cfg.status, legacy: !!cfg.legacy, pyramid: cfg.pyramid || null, ledgerStart: cfg.ledgerStart || [], writers: cfg.writers || null, adName: cfg.adName || null, canon: cfg.canon ? await readFile(cfg.canon, "utf8").catch(() => "") : "" };
 await mkdir("site/data", { recursive: true });
 const text = JSON.stringify(out);
 const outName = isCurrent ? `${LEAGUE}.json` : `${LEAGUE}-${season}.json`;
