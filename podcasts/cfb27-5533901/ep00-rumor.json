@@ -36,7 +36,8 @@
       ],
       "ref": "podcasts/voices/ray.wav",
       "exaggeration": 0.55,
-      "cfg": 0.4
+      "cfg": 0.4,
+      "phone": true
     },
     "Linda": {
       "role": "caller",
@@ -46,8 +47,9 @@
         "Matilda"
       ],
       "ref": "podcasts/voices/linda.wav",
-      "exaggeration": 0.6,
-      "cfg": 0.4
+      "exaggeration": 0.55,
+      "cfg": 0.4,
+      "phone": true
     }
   },
   "turns": [
