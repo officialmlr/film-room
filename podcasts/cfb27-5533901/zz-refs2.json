@@ -1,0 +1,34 @@
+{
+  "title": "Caller reference clips",
+  "season": "test",
+  "engine": "tts",
+  "model": "eleven_v3",
+  "settings": {
+    "stability": 0.5
+  },
+  "split": true,
+  "cast": {
+    "Ray": {
+      "role": "ref",
+      "voices": [
+        "Ray"
+      ]
+    },
+    "Linda": {
+      "role": "ref",
+      "voices": [
+        "Linda"
+      ]
+    }
+  },
+  "turns": [
+    {
+      "speaker": "Ray",
+      "text": "[excited] Hey, Sully! Ray, class of '88, I'm in the car. Did you see that last drive? I was screaming. I'm telling you, this team is different this year!"
+    },
+    {
+      "speaker": "Linda",
+      "text": "[warm, a little nervous] Hi, thank you for taking my call. My son's on the scout team, and... honestly, I'm just so proud of these young men. It's not just football here."
+    }
+  ]
+}
