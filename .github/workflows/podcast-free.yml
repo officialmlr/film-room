@@ -31,6 +31,7 @@ jobs:
       - name: Make audio
         env:
           EPISODE: ${{ inputs.episode }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python scripts/podcast_free.py "$EPISODE"
       - name: Keep a copy of the audio
         if: always()

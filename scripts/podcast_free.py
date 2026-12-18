@@ -13,17 +13,38 @@ t0 = time.time()
 model = ChatterboxTTS.from_pretrained(device="cpu")
 print(f"Model loaded in {time.time()-t0:.0f}s on {os.cpu_count()} CPUs", flush=True)
 
+# Voices that Chatterbox can't copy well (accents) are made by ElevenLabs instead: cast "eleven": "<voice name>".
+import urllib.request
+KEY = os.environ.get("ELEVENLABS_API_KEY")
+_voices = None
+def eleven(text, name, settings):
+    global _voices
+    H = {"xi-api-key": KEY, "Content-Type": "application/json"}
+    if _voices is None:
+        _voices = json.load(urllib.request.urlopen(urllib.request.Request("https://api.elevenlabs.io/v1/voices", headers=H)))["voices"]
+    v = next((x for x in _voices if x["name"].lower() == name.lower()), None)
+    if not v: sys.exit(f"ElevenLabs has no voice named {name}")
+    body = json.dumps({"model_id": "eleven_v3", "text": text, "voice_settings": settings or {"stability": 0.5}}).encode()
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v['voice_id']}?output_format=mp3_44100_128", data=body, headers=H)
+    open("/tmp/el.mp3", "wb").write(urllib.request.urlopen(req).read())
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/el.mp3", "-ac", "1", "-ar", str(model.sr), "/tmp/el.wav"], check=True)
+    w, _ = ta.load("/tmp/el.wav")
+    return w
+
 pause = torch.zeros(1, int(model.sr * 0.25))
 pieces, audio_secs = [], 0.0
 for i, t in enumerate(ep["turns"]):
     c = ep["cast"][t["speaker"]]
     text = re.sub(r"\[[^\]]*\]\s*", "", t["text"]).strip()
     s = time.time()
-    wav = model.generate(text, audio_prompt_path=c.get("ref"),
-                         exaggeration=t.get("exaggeration", c.get("exaggeration", 0.6)),
-                         cfg_weight=t.get("cfg", c.get("cfg", 0.4)))
+    if c.get("eleven"):
+        wav = eleven(t["text"], c["eleven"], c.get("settings"))
+    else:
+        wav = model.generate(text, audio_prompt_path=c.get("ref"),
+                             exaggeration=t.get("exaggeration", c.get("exaggeration", 0.6)),
+                             cfg_weight=t.get("cfg", c.get("cfg", 0.4)))
     if c.get("phone"):  # callers sound like they're on a phone line
-        wav = ta.functional.lowpass_biquad(ta.functional.highpass_biquad(wav, model.sr, 300.0), model.sr, 3400.0) * 1.4
+        wav = ta.functional.lowpass_biquad(ta.functional.highpass_biquad(wav, model.sr, 250.0), model.sr, 5500.0) * 1.2
     secs = wav.shape[-1] / model.sr; audio_secs += secs
     print(f"Turn {i+1}/{len(ep['turns'])} {t['speaker']}: {secs:.1f}s of audio in {time.time()-s:.0f}s", flush=True)
     pieces += [wav.cpu(), pause]

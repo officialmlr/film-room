@@ -28,27 +28,12 @@
     },
     "Ray": {
       "role": "caller",
-      "voices": [
-        "Roger",
-        "Eric",
-        "Chris",
-        "Will"
-      ],
-      "ref": "podcasts/voices/ray.wav",
-      "exaggeration": 0.55,
-      "cfg": 0.4,
+      "eleven": "Ray",
       "phone": true
     },
     "Linda": {
       "role": "caller",
-      "voices": [
-        "Sarah",
-        "Lily",
-        "Matilda"
-      ],
-      "ref": "podcasts/voices/linda.wav",
-      "exaggeration": 0.55,
-      "cfg": 0.4,
+      "eleven": "Linda",
       "phone": true
     }
   },
@@ -95,7 +80,7 @@
     },
     {
       "speaker": "Ray",
-      "text": "Hey, Sully. Hey, Steph. Ray, class of '88. Look, I'm excited. You put a Heisman winner at Army, recruits notice. Kids know that name."
+      "text": "[excited] Hey, Sully! Hey, Steph! Ray, class of '88. Look, I'm excited. You put a Heisman winner at Army, recruits notice. Kids know that name!"
     },
     {
       "speaker": "Sully",
