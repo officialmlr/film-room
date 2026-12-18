@@ -10,29 +10,29 @@
     "state": "available",
     "reviewRequired": false,
     "currentStage": {
-      "key": "[\"hub\",2026,0,1,0,1]",
-      "label": "Week 0",
+      "key": "[\"hub\",2026,0,1,1,2]",
+      "label": "Week 1",
       "year": 2026,
       "phase": "season",
-      "week": 0
+      "week": 1
     },
-    "currentWeekId": "1",
-    "capturedAt": 1797448547057,
+    "currentWeekId": "2",
+    "capturedAt": 1797572541046,
     "weeks": [
       {
         "id": "1",
         "label": "Week 0",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831913987",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "FCS Northwest",
             "forceWin": 2,
             "homeName": "Arkansas State",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 22,
+            "homeScore": 41,
             "awayTeamId": "832438304",
             "homeTeamId": "832438279",
             "timesPlayed": 0,
@@ -41,13 +41,13 @@
           },
           {
             "gameId": "831914028",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "NC State",
             "forceWin": 2,
             "homeName": "Virginia",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 21,
+            "homeScore": 35,
             "awayTeamId": "832438347",
             "homeTeamId": "832438405",
             "timesPlayed": 0,
@@ -56,13 +56,13 @@
           },
           {
             "gameId": "831914312",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "Kennesaw State",
             "forceWin": 2,
             "homeName": "Florida International",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 17,
+            "homeScore": 24,
             "awayTeamId": "832438326",
             "homeTeamId": "832438307",
             "timesPlayed": 0,
@@ -71,13 +71,13 @@
           },
           {
             "gameId": "831914313",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "Delaware",
             "forceWin": 2,
             "homeName": "Western Kentucky",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 16,
+            "homeScore": 21,
             "awayTeamId": "832438298",
             "homeTeamId": "832438411",
             "timesPlayed": 0,
@@ -86,13 +86,13 @@
           },
           {
             "gameId": "831914314",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "Missouri State",
             "forceWin": 2,
             "homeName": "Liberty",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 21,
+            "homeScore": 24,
             "awayTeamId": "832438345",
             "homeTeamId": "832438329",
             "timesPlayed": 0,
@@ -101,13 +101,13 @@
           },
           {
             "gameId": "831914352",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "Sacramento State",
             "forceWin": 2,
             "homeName": "Eastern Michigan",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 11,
+            "homeScore": 27,
             "awayTeamId": "832438371",
             "homeTeamId": "832438300",
             "timesPlayed": 0,
@@ -116,13 +116,13 @@
           },
           {
             "gameId": "831914619",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "North Carolina",
             "forceWin": 2,
             "homeName": "TCU",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 23,
+            "homeScore": 40,
             "awayTeamId": "832438352",
             "homeTeamId": "832438381",
             "timesPlayed": 0,
@@ -131,13 +131,13 @@
           },
           {
             "gameId": "831914620",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "Hawai'i",
             "forceWin": 2,
             "homeName": "Stanford",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 42,
+            "homeScore": 13,
             "awayTeamId": "832438316",
             "homeTeamId": "832438379",
             "timesPlayed": 0,
@@ -146,13 +146,13 @@
           },
           {
             "gameId": "831914621",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "San Jose State",
             "forceWin": 2,
             "homeName": "USC",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 20,
+            "homeScore": 48,
             "awayTeamId": "832438374",
             "homeTeamId": "832438398",
             "timesPlayed": 0,
@@ -161,13 +161,13 @@
           },
           {
             "gameId": "831914622",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "New Mexico State",
             "forceWin": 2,
             "homeName": "Florida State",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 14,
+            "homeScore": 44,
             "awayTeamId": "832438351",
             "homeTeamId": "832438310",
             "timesPlayed": 0,
@@ -176,13 +176,13 @@
           },
           {
             "gameId": "831914623",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "Memphis",
             "forceWin": 2,
             "homeName": "UNLV",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 30,
+            "homeScore": 32,
             "awayTeamId": "832438336",
             "homeTeamId": "832438397",
             "timesPlayed": 0,
@@ -191,13 +191,13 @@
           },
           {
             "gameId": "831914624",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "Jacksonville State",
             "forceWin": 2,
             "homeName": "North Dakota State",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 6,
+            "homeScore": 31,
             "awayTeamId": "832438322",
             "homeTeamId": "832438353",
             "timesPlayed": 0,
@@ -206,13 +206,13 @@
           },
           {
             "gameId": "831914712",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "Miami",
             "forceWin": 2,
             "homeName": "Notre Dame",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 16,
+            "homeScore": 13,
             "awayTeamId": "832438337",
             "homeTeamId": "832438357",
             "timesPlayed": 0,
@@ -221,13 +221,13 @@
           },
           {
             "gameId": "831914862",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "Arizona",
             "forceWin": 2,
             "homeName": "Washington State",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 28,
+            "homeScore": 33,
             "awayTeamId": "832438276",
             "homeTeamId": "832438409",
             "timesPlayed": 0,
@@ -236,13 +236,13 @@
           },
           {
             "gameId": "831914865",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "Houston",
             "forceWin": 2,
             "homeName": "Georgia Southern",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 45,
+            "homeScore": 10,
             "awayTeamId": "832438317",
             "homeTeamId": "832438313",
             "timesPlayed": 0,
@@ -251,13 +251,13 @@
           },
           {
             "gameId": "831914866",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "South Alabama",
             "forceWin": 2,
             "homeName": "Kentucky",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 10,
+            "homeScore": 41,
             "awayTeamId": "832438376",
             "homeTeamId": "832438328",
             "timesPlayed": 0,
@@ -266,13 +266,13 @@
           },
           {
             "gameId": "831914885",
-            "status": "scheduled",
+            "status": "final",
             "awayName": "Louisiana",
             "forceWin": 2,
             "homeName": "Charlotte",
             "periodId": 1,
-            "awayScore": null,
-            "homeScore": null,
+            "awayScore": 27,
+            "homeScore": 35,
             "awayTeamId": "832438330",
             "homeTeamId": "832438291",
             "timesPlayed": 0,
@@ -976,7 +976,7 @@
       {
         "id": "2",
         "label": "Week 1",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831914029",
@@ -2344,12 +2344,703 @@
             "homeUserControlled": false
           }
         ],
-        "records": []
+        "records": [
+          {
+            "teamId": "832438272",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438273",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438274",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438275",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438276",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438277",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438278",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438279",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438280",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438281",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438282",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438283",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438284",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438285",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438286",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438287",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438288",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438289",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438290",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438291",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438292",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438293",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438294",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438295",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438296",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438297",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438298",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438299",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438300",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438301",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438307",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438308",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438309",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438310",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438311",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438312",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438313",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438314",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438315",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438316",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438317",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438318",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438319",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438320",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438321",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438322",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438323",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438324",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438325",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438326",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438327",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438328",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438329",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438330",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438331",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438332",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438333",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438334",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438335",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438336",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438337",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438338",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438339",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438340",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438341",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438342",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438343",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438344",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438345",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438346",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438347",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438348",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438349",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438350",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438351",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438352",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438353",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438354",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438355",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438356",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438357",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438358",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438359",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438360",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438361",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438362",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438363",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438364",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438365",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438366",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438367",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438368",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438369",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438370",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438371",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438372",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438373",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438374",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438375",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438376",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438377",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438378",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438379",
+            "record": "0-1",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438380",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438381",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438382",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438383",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438384",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438385",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438386",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438387",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438388",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438389",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438390",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438391",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438392",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438393",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438394",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438395",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438396",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438397",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438398",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438399",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438400",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438401",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438402",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438403",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438404",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438405",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438406",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438407",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438408",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438409",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438410",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438411",
+            "record": "1-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438412",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438413",
+            "record": "0-0",
+            "source": "captured"
+          },
+          {
+            "teamId": "832438414",
+            "record": "0-0",
+            "source": "captured"
+          }
+        ]
       },
       {
         "id": "3",
         "label": "Week 2",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831913986",
@@ -3647,7 +4338,7 @@
       {
         "id": "4",
         "label": "Week 3",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831914059",
@@ -4735,7 +5426,7 @@
       {
         "id": "5",
         "label": "Week 4",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831913984",
@@ -5778,7 +6469,7 @@
       {
         "id": "6",
         "label": "Week 5",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831913997",
@@ -6716,7 +7407,7 @@
       {
         "id": "7",
         "label": "Week 6",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831913995",
@@ -7609,7 +8300,7 @@
       {
         "id": "8",
         "label": "Week 7",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831913991",
@@ -8532,7 +9223,7 @@
       {
         "id": "9",
         "label": "Week 8",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831913985",
@@ -9380,7 +10071,7 @@
       {
         "id": "10",
         "label": "Week 9",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831913988",
@@ -10228,7 +10919,7 @@
       {
         "id": "11",
         "label": "Week 10",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831914023",
@@ -11151,7 +11842,7 @@
       {
         "id": "12",
         "label": "Week 11",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831914017",
@@ -12149,7 +12840,7 @@
       {
         "id": "13",
         "label": "Week 12",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831914011",
@@ -13192,7 +13883,7 @@
       {
         "id": "14",
         "label": "Week 13",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831914005",
@@ -14190,7 +14881,7 @@
       {
         "id": "15",
         "label": "Week 14",
-        "capturedAt": 1797448547057,
+        "capturedAt": 1797572541046,
         "games": [
           {
             "gameId": "831914128",
@@ -14309,8 +15000,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "4",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438276",
         "defense": 81,
         "offense": 81,
@@ -14376,10 +15067,10 @@
       {
         "name": "Arkansas State",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "7",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438279",
         "defense": 71,
         "offense": 76,
@@ -14652,10 +15343,10 @@
       {
         "name": "Charlotte",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "19",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438291",
         "defense": 71,
         "offense": 69,
@@ -14815,8 +15506,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "134",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438298",
         "defense": 74,
         "offense": 71,
@@ -14829,8 +15520,8 @@
         "conferenceWins": 0,
         "gameplayTeamId": "1234",
         "userControlled": false,
-        "conferenceLosses": 0,
-        "conferenceRecord": "0-0",
+        "conferenceLosses": 1,
+        "conferenceRecord": "0-1",
         "nativeUserControlled": false
       },
       {
@@ -14859,10 +15550,10 @@
       {
         "name": "Eastern Michigan",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "27",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438300",
         "defense": 71,
         "offense": 69,
@@ -14872,11 +15563,11 @@
         "prestigeRaw": 1,
         "trackingTeam": false,
         "prestigeStars": 0.5,
-        "conferenceWins": 0,
+        "conferenceWins": 1,
         "gameplayTeamId": "1127",
         "userControlled": false,
         "conferenceLosses": 0,
-        "conferenceRecord": "0-0",
+        "conferenceRecord": "1-0",
         "nativeUserControlled": false
       },
       {
@@ -14905,10 +15596,10 @@
       {
         "name": "Florida International",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "29",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438307",
         "defense": 76,
         "offense": 74,
@@ -14918,11 +15609,11 @@
         "prestigeRaw": 2,
         "trackingTeam": false,
         "prestigeStars": 1,
-        "conferenceWins": 0,
+        "conferenceWins": 1,
         "gameplayTeamId": "1129",
         "userControlled": false,
         "conferenceLosses": 0,
-        "conferenceRecord": "0-0",
+        "conferenceRecord": "1-0",
         "nativeUserControlled": false
       },
       {
@@ -14974,10 +15665,10 @@
       {
         "name": "Florida State",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "32",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438310",
         "defense": 84,
         "offense": 86,
@@ -15045,8 +15736,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "35",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438313",
         "defense": 76,
         "offense": 79,
@@ -15112,10 +15803,10 @@
       {
         "name": "Hawai'i",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "38",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438316",
         "defense": 71,
         "offense": 69,
@@ -15135,10 +15826,10 @@
       {
         "name": "Houston",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "39",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438317",
         "defense": 79,
         "offense": 81,
@@ -15252,8 +15943,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "44",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438322",
         "defense": 74,
         "offense": 74,
@@ -15344,8 +16035,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "133",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438326",
         "defense": 71,
         "offense": 71,
@@ -15358,8 +16049,8 @@
         "conferenceWins": 0,
         "gameplayTeamId": "1233",
         "userControlled": false,
-        "conferenceLosses": 0,
-        "conferenceRecord": "0-0",
+        "conferenceLosses": 1,
+        "conferenceRecord": "0-1",
         "nativeUserControlled": false
       },
       {
@@ -15388,10 +16079,10 @@
       {
         "name": "Kentucky",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "49",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438328",
         "defense": 84,
         "offense": 84,
@@ -15411,10 +16102,10 @@
       {
         "name": "Liberty",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "50",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438329",
         "defense": 76,
         "offense": 79,
@@ -15424,11 +16115,11 @@
         "prestigeRaw": 2,
         "trackingTeam": false,
         "prestigeStars": 1,
-        "conferenceWins": 0,
+        "conferenceWins": 1,
         "gameplayTeamId": "1150",
         "userControlled": false,
         "conferenceLosses": 0,
-        "conferenceRecord": "0-0",
+        "conferenceRecord": "1-0",
         "nativeUserControlled": false
       },
       {
@@ -15436,8 +16127,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "51",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438330",
         "defense": 74,
         "offense": 74,
@@ -15574,8 +16265,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "57",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438336",
         "defense": 79,
         "offense": 79,
@@ -15595,10 +16286,10 @@
       {
         "name": "Miami",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "58",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438337",
         "defense": 91,
         "offense": 89,
@@ -15781,8 +16472,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "135",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438345",
         "defense": 74,
         "offense": 74,
@@ -15795,8 +16486,8 @@
         "conferenceWins": 0,
         "gameplayTeamId": "1235",
         "userControlled": false,
-        "conferenceLosses": 0,
-        "conferenceRecord": "0-0",
+        "conferenceLosses": 1,
+        "conferenceRecord": "0-1",
         "nativeUserControlled": false
       },
       {
@@ -15827,8 +16518,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "67",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438347",
         "defense": 76,
         "offense": 79,
@@ -15841,8 +16532,8 @@
         "conferenceWins": 0,
         "gameplayTeamId": "1167",
         "userControlled": false,
-        "conferenceLosses": 0,
-        "conferenceRecord": "0-0",
+        "conferenceLosses": 1,
+        "conferenceRecord": "0-1",
         "nativeUserControlled": false
       },
       {
@@ -15919,8 +16610,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "71",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438351",
         "defense": 71,
         "offense": 71,
@@ -15942,8 +16633,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "72",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438352",
         "defense": 81,
         "offense": 79,
@@ -15963,10 +16654,10 @@
       {
         "name": "North Dakota State",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "150",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438353",
         "defense": 76,
         "offense": 74,
@@ -16057,8 +16748,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "76",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438357",
         "defense": 96,
         "offense": 94,
@@ -16379,8 +17070,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "151",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438371",
         "defense": 74,
         "offense": 71,
@@ -16393,8 +17084,8 @@
         "conferenceWins": 0,
         "gameplayTeamId": "1251",
         "userControlled": false,
-        "conferenceLosses": 0,
-        "conferenceRecord": "0-0",
+        "conferenceLosses": 1,
+        "conferenceRecord": "0-1",
         "nativeUserControlled": false
       },
       {
@@ -16448,8 +17139,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "92",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438374",
         "defense": 71,
         "offense": 71,
@@ -16494,8 +17185,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "94",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438376",
         "defense": 69,
         "offense": 71,
@@ -16563,8 +17254,8 @@
         "ties": null,
         "wins": 0,
         "logoId": "97",
-        "losses": 0,
-        "record": "0-0",
+        "losses": 1,
+        "record": "0-1",
         "teamId": "832438379",
         "defense": 76,
         "offense": 79,
@@ -16607,10 +17298,10 @@
       {
         "name": "TCU",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "99",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438381",
         "defense": 81,
         "offense": 81,
@@ -16975,10 +17666,10 @@
       {
         "name": "UNLV",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "115",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438397",
         "defense": 76,
         "offense": 76,
@@ -16998,10 +17689,10 @@
       {
         "name": "USC",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "116",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438398",
         "defense": 89,
         "offense": 86,
@@ -17159,10 +17850,10 @@
       {
         "name": "Virginia",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "123",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438405",
         "defense": 86,
         "offense": 86,
@@ -17172,11 +17863,11 @@
         "prestigeRaw": 6,
         "trackingTeam": false,
         "prestigeStars": 3,
-        "conferenceWins": 0,
+        "conferenceWins": 1,
         "gameplayTeamId": "1223",
         "userControlled": false,
         "conferenceLosses": 0,
-        "conferenceRecord": "0-0",
+        "conferenceRecord": "1-0",
         "nativeUserControlled": false
       },
       {
@@ -17251,10 +17942,10 @@
       {
         "name": "Washington State",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "127",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438409",
         "defense": 74,
         "offense": 76,
@@ -17297,10 +17988,10 @@
       {
         "name": "Western Kentucky",
         "ties": null,
-        "wins": 0,
+        "wins": 1,
         "logoId": "129",
         "losses": 0,
-        "record": "0-0",
+        "record": "1-0",
         "teamId": "832438411",
         "defense": 69,
         "offense": 71,
@@ -17310,11 +18001,11 @@
         "prestigeRaw": 3,
         "trackingTeam": false,
         "prestigeStars": 1.5,
-        "conferenceWins": 0,
+        "conferenceWins": 1,
         "gameplayTeamId": "1229",
         "userControlled": false,
         "conferenceLosses": 0,
-        "conferenceRecord": "0-0",
+        "conferenceRecord": "1-0",
         "nativeUserControlled": false
       },
       {
@@ -17387,6 +18078,6 @@
         "nativeUserControlled": false
       }
     ],
-    "teamsCapturedAt": 1797448547154
+    "teamsCapturedAt": 1797572541155
   }
 }
