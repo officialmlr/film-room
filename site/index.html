@@ -112,6 +112,7 @@ const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const app = document.getElementById("app");
 let D = null, T = {}, U = null, UT = null, db = null, sample = null, imgLimits = null, stories = {}, pressers = {}, feeds = {}, columns = {}, boards = {}, drafts = {}, suggestions = {}, notes = {};
 
+const NO_ECHO = "Never repeat a number or word as its own sentence or fragment for emphasis (no \"Thirteen.\", \"Four!\", \"One.\", \"Nine points. Nine.\"). Say each stat once, plainly, the way a person actually talks. At most one exclamation point in the whole piece.";
 const BASE_PERSONAS = [
   { id: "staff", name: "Film Room Staff", outlet: "Beat writer", ini: "FR", voice: "a straight, professional newspaper beat writer. Clear game story: result first, key performers, the turning point, what is next. No hype." },
   { id: "shell", name: "Sully", outlet: "The Shell (fan blog)", ini: "SL", voice: "Sully, a lifelong, grumpy, old-school fan blogger for this school. Opinionated, funny, short paragraphs, loves the run game and defense, suspicious of the coaching staff, but every claim must still match the numbers." },
@@ -772,7 +773,7 @@ async function writeColumn() {
   const notable = [...D.commits].sort((a, b) => a.r - b.r).slice(0, 15).map((c) => `No. ${c.r} ${c.n}, ${c.s}-star ${c.pos} from ${c.from}: ${STAGES[c.stage]} to ${c.sch}${c.since ? " (" + c.since + ")" : ""}`).join("\n");
   const myc = D.commits.filter((c) => c.t === U).map((c) => `${c.n}, ${c.s}-star ${c.pos}, No. ${c.r}`).join("; ") || "none yet";
   const prompt = `You write for "Film Room", a newspaper-style site about one person's College Football 27 video game dynasty. Write as ${RECRUITER.voice}
-Write this week's recruiting column. Focus on ${T[U].name}'s class, then the national picture. Use ONLY the facts below; do not invent recruits, visits, quotes, offers or rankings. No em dashes, no hashtags, no emoji. 170 to 260 words, 3 to 5 short paragraphs.
+Write this week's recruiting column. Focus on ${T[U].name}'s class, then the national picture. Use ONLY the facts below; do not invent recruits, visits, quotes, offers or rankings. No em dashes, no hashtags, no emoji. ${NO_ECHO} 170 to 260 words, 3 to 5 short paragraphs.
 Return JSON only: {"headline": string (under 12 words), "dek": string, "body": string (paragraphs separated by blank lines)}.
 
 FACTS (${D.recruitingWeek}, ${D.league.season} season, recruiting the class of ${D.league.season + 1})
@@ -831,7 +832,7 @@ ${seen.filter((h) => !regulars.includes(h)).length ? `Every other account must b
 Write ${total} posts. The ${me.name} fan base is mostly ${mood}, but people disagree. Shuffle the order: do not open with the most obvious take, and do not follow the pattern "angry fan, then someone telling him to calm down". ${replies} posts are replies (set "replyTo" to the @handle of an earlier post): spread them around, different people replying to different people, including a reply to a reply and someone quoting the coach if he spoke. Not every account posts; some post twice.
 Variety rules: every post does something different; use these moves, roughly one each, in any order: ${moves.slice(0, total).join("; ")}. No two posts open with the same word or structure. Replies answer the take itself; replies never address the other person by a first name or nickname (no "Gerald", "buddy", "pal", "sir"). Display names come from a wide mix of backgrounds and styles, including handles-only accounts.
 Banned stock lines: "I watched every snap", "every snap", "trust the process", "we're so back", "it's so over", "calm down", "this is our year", "I've been saying this for weeks", "don't @ me".${usedOpenings.length ? `\nThese openings were used in recent weeks; do not start a post with any of them or close variations: ${usedOpenings.map((o) => `"${o}"`).join("; ")}.` : ""}${usedNames.length ? `\nDo not use these first names for display names or anywhere in the text: ${usedNames.join(", ")}, Gerald.` : `\nDo not use the name Gerald.`}
-Tone rules: takes, emotion, banter; at most 3 posts mention a number. Mild trash talk is fine; no profanity, slurs or personal attacks on real people. No post is written as, or quotes, a real player or real coach; players may be named only for what they did in the facts. The coach's only words are the press conference answers below, if any. Use only the facts given: no invented injuries, plays or numbers. No emoji. At most one hashtag per post. Each post under 220 characters.
+Tone rules: ${NO_ECHO} Takes, emotion, banter; at most 3 posts mention a number. Mild trash talk is fine; no profanity, slurs or personal attacks on real people. No post is written as, or quotes, a real player or real coach; players may be named only for what they did in the facts. The coach's only words are the press conference answers below, if any. Use only the facts given: no invented injuries, plays or numbers. No emoji. At most one hashtag per post. Each post under 220 characters.
 Return JSON only: {"posts":[{"name": string, "handle": string starting with @, "kind": one of "Fan","Rival fan","Analyst","Stats","Recruiting","Meme","Neutral", "replyTo": @handle or null, "likes": number, "color": hex like #1A2B3C, "text": string}]}.
 
 FACTS
@@ -870,7 +871,7 @@ async function autoPresser(gameId) {
   const prompt = `Postgame press conference for "Film Room", a site about one person's College Football 27 video game dynasty. The person playing chose to simulate this game, so write BOTH the reporters' questions and the head coach's answers.
 The coach is ${D.coach?.name || "the head coach"} of ${T[U].name}; his background and personality are in the canon below. Answer in his voice: a former NFL quarterback and offensive coordinator, a Miami native, direct, credits players by name, never trashes his own players in public. Today he is ${mood}.
 Write 5 or 6 questions the way a real press room goes: the beat writer usually opens, then three or four other reporters from the list. Each question is grounded in a specific fact below. Mix tough and fair; at least one uncomfortable question after a loss.
-Answers: 1 to 4 sentences each, spoken, varied in length and tone; some short, one or two with real substance. Use ONLY the facts below; do not invent injuries, plays, quotes, recruits, staff or promises. Do not quote or name any real person from the canon. No em dashes.
+Answers: ${NO_ECHO} 1 to 4 sentences each, spoken, varied in length and tone; some short, one or two with real substance. Use ONLY the facts below; do not invent injuries, plays, quotes, recruits, staff or promises. Do not quote or name any real person from the canon. No em dashes.
 ${angle ? "Recruiting angle this week: " + angle + " Dana Ruiz may ask ONE question about it." : "There is no recruiting news this week: do NOT include Dana Ruiz or any recruiting question."}
 Reporters available: ${PRESS.map((r) => `${r.who} (${r.role}; asks about ${r.focus})`).join("; ")}.
 Return JSON only: {"questions":[{"who": reporter name, "role": reporter role, "q": string, "a": the coach's answer}]}.
@@ -1057,7 +1058,7 @@ async function introStory() {
   try {
     const res = await sample.json(`You write for "Film Room", a newspaper-style site about one person's College Football 27 video game dynasty. Write as ${PERSONAS[0].voice}
 Write the news story on the introductory press conference below. You may quote the athletic director's remarks and the coach's words exactly as given, and nothing else. Do not invent any other quote, fact, record, crowd detail or person. Lead with the most newsworthy thing he said, not with a description of the room.
-Length: 200 to 280 words in 4 to 6 short paragraphs. No em dashes. No hashtags or emoji.${recent ? `\nDo not reuse these recent headline patterns:\n${recent}` : ""}
+Length: 200 to 280 words in 4 to 6 short paragraphs. No em dashes. No hashtags or emoji. ${NO_ECHO}${recent ? `\nDo not reuse these recent headline patterns:\n${recent}` : ""}
 Return JSON only: {"headline": string (under 12 words), "dek": string (one sentence), "body": string (paragraphs separated by blank lines)}.
 
 ATHLETIC DIRECTOR (${p.ad.name}): ${p.ad.text}
@@ -1228,7 +1229,7 @@ async function write(gameId, personaId) {
   const prompt = `You write for "Film Room", a newspaper-style site about one person's College Football 27 video game dynasty. Write as ${p.voice}
 Cover this game from ${T[U].name}'s point of view. Use ONLY the facts below. Do not invent any statistic, quote (other than the coach's press conference words given below, if any), injury, play-by-play detail, crowd detail, weather or player not listed. Rates or totals you state must be computed from these numbers. Refer to the schools by the names given.
 This piece: open with ${opening}, and shape it as ${shape}. Vary sentence length; never start two paragraphs the same way.${avoid ? `\nThis writer's recent pieces are below. Do not reuse their headline pattern, opening move or structure, and do not repeat their phrases:\n${avoid}` : ""}
-Length: 170 to 260 words in 3 to 6 short paragraphs (a list or grades format may use short lines). No em dashes. No hashtags or emoji.
+Length: 170 to 260 words in 3 to 6 short paragraphs (a list or grades format may use short lines). No em dashes. No hashtags or emoji. ${NO_ECHO}
 Return JSON only: {"headline": string (under 12 words), "dek": string (one sentence), "body": string (paragraphs separated by blank lines)}.
 
 FACTS
