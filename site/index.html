@@ -110,6 +110,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
 {
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const app = document.getElementById("app");
+let storylines = {}, slSettings = null;
 let D = null, T = {}, U = null, UT = null, db = null, sample = null, imgLimits = null, stories = {}, pressers = {}, feeds = {}, columns = {}, boards = {}, drafts = {}, suggestions = {}, notes = {};
 
 const NO_ECHO = "Never repeat a number or word as its own sentence or fragment for emphasis (no \"Thirteen.\", \"Four!\", \"One.\", \"Nine points. Nine.\"). Say each stat once, plainly, the way a person actually talks. At most one exclamation point in the whole piece.";
@@ -1093,9 +1094,86 @@ async function saveNote(gameId) {
 function newsroom() {
   const done = myGames().filter((g) => g.final && g.box).reverse();
   const col = columns[D.recruitingWeek];
-  return `${podcastBlock()}${col ? `<section class="card story"><div class="lab">${esc(RECRUITER.name)} · ${esc(RECRUITER.outlet)} · ${esc(col.week)}</div><h3>${esc(col.headline)}</h3><p class="dek">${esc(col.dek)}</p><a class="lab" href="#recruiting">Read the column</a></section>` : ""}${myGames().some((g) => g.final && g.box) ? `<section class="card" aria-label="Introductory press conference"><div class="hd"><h2>Introductory press conference</h2></div>${introBlock()}</section>` : ""}<section class="card"><div class="hd"><h2>The newsroom</h2><span class="note">${sample ? "Open a game for its press conference, stories and feed." : ""}</span></div>${sample ? `<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px"><button class="btn" data-fillall="1">Fill in every game that's missing coverage</button><span class="note" id="status-fill"></span></div><p class="note" style="margin-top:0">For simulated games: writes a press conference in your voice, the beat writer's story and the feed, skipping anything already done.</p>` : ""}
+  return `${storylinesBlock()}${podcastBlock()}${col ? `<section class="card story"><div class="lab">${esc(RECRUITER.name)} · ${esc(RECRUITER.outlet)} · ${esc(col.week)}</div><h3>${esc(col.headline)}</h3><p class="dek">${esc(col.dek)}</p><a class="lab" href="#recruiting">Read the column</a></section>` : ""}${myGames().some((g) => g.final && g.box) ? `<section class="card" aria-label="Introductory press conference"><div class="hd"><h2>Introductory press conference</h2></div>${introBlock()}</section>` : ""}<section class="card"><div class="hd"><h2>The newsroom</h2><span class="note">${sample ? "Open a game for its press conference, stories and feed." : ""}</span></div>${sample ? `<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px"><button class="btn" data-fillall="1">Fill in every game that's missing coverage</button><span class="note" id="status-fill"></span></div><p class="note" style="margin-top:0">For simulated games: writes a press conference in your voice, the beat writer's story and the feed, skipping anything already done.</p>` : ""}
     ${done.map((g) => `<div style="border-top:2px solid var(--ink);padding-top:12px;margin-top:12px"><div class="hd"><span style="display:inline-flex;gap:10px;align-items:center">${badge(g.opp, 30)}<b>${esc(g.week)}: ${g.home ? "vs" : "at"} ${nm(g.opp, g.oppName)}, ${g.us > g.them ? "W" : "L"} ${g.us}–${g.them}</b></span><a class="lab" href="#game-${esc(g.id)}">Open game</a></div>${pressers[g.id]?.done ? `<p class="note" style="margin:0 0 6px">Press conference on file · ${pressers[g.id].qa.filter((x) => x.a).length} answers</p>` : ""}${storyBlock(g.id, true)}${feeds[g.id] ? `<div style="margin-top:8px">${feedBlock(g.id, 2)}</div>` : ""}</div>`).join("") || '<p class="muted">No games yet.</p>'}</section>`;
 }
+
+// Storylines: each week a few events around the league show up as cards. Accept one and it becomes canon for the
+// writers, press conferences and the podcast; ignore it and it's gone. Film Room can't change the PS5 save, so events
+// that would (a suspension, a player sitting out) come with a note telling the coach what to do in the game himself.
+const SL_TYPES = {
+  captain: "Team captain", suspension: "Suspension", knock: "Banged up", homesick: "Homesick freshman", breakout: "Breakout",
+  practice: "Practice standout", academic: "Academic honor", hotseat: "Coach on the hot seat", ncaa: "NCAA inquiry",
+  booster: "Booster push", qbcontroversy: "QB controversy", upset: "Upset fallout", bulletin: "Bulletin board", navy: "Navy watch"
+};
+function slRand(seed) { let h = 1779033703 ^ seed.length; for (let i = 0; i < seed.length; i++) { h = Math.imul(h ^ seed.charCodeAt(i), 3432918353); h = (h << 13) | (h >>> 19); } return () => { h = Math.imul(h ^ (h >>> 16), 2246822507); h = Math.imul(h ^ (h >>> 13), 3266489909); return ((h ^= h >>> 16) >>> 0) / 4294967296; }; }
+function slOn(type) { return !slSettings?.off?.includes(type); }
+function slCount() { return Math.max(1, Math.min(6, slSettings?.count || 3)); }
+function slWeek() { return D.league?.stage || D.recruitingWeek || ""; }
+function slCandidates(rnd) {
+  const pick = (a) => a.length ? a[Math.floor(rnd() * a.length)] : null;
+  const ros = (D.rosters?.[U] || []).slice(), me = UT.name, out = [];
+  const used = new Set(Object.values(storylines).filter((v) => v.status === "accepted").map((v) => v.player).filter(Boolean));
+  const fresh = (list) => list.filter((p) => !used.has(p.n));
+  const games = myGames(), last = games.filter((g) => g.final).pop(), next = games.find((g) => !g.final);
+  const sr = fresh(ros.filter((p) => p.yr === "SR" || p.yr === "SR (RS)")).sort((a, b) => b.ovr - a.ovr);
+  if (sr.length) { const p = sr[Math.floor(rnd() * Math.min(4, sr.length))]; out.push({ type: "captain", player: p.n, team: U, text: `${p.n} (${p.pos}, senior, ${p.ovr} overall) was voted a team captain by his teammates.` }); }
+  const backups = fresh(ros.filter((p) => p.ovr < 72 && p.ovr >= 60));
+  const b1 = pick(backups); if (b1) out.push({ type: "suspension", player: b1.n, team: U, text: `${b1.n} (${b1.pos}, ${b1.yr}) is suspended one game for a violation of team rules.`, act: `Sit ${b1.n} for the next game on your depth chart.` });
+  const mid = fresh(ros.filter((p) => p.ovr >= 72 && p.ovr < 85)); const b2 = pick(mid);
+  if (b2) out.push({ type: "knock", player: b2.n, team: U, text: `${b2.n} (${b2.pos}) is banged up after last week and listed as questionable.`, act: `Optional: rest ${b2.n} next game, or play him and say he toughed it out.` });
+  const fr = fresh(ros.filter((p) => /^FR/.test(p.yr))); const f1 = pick(fr);
+  if (f1) out.push({ type: "homesick", player: f1.n, team: U, text: `Freshman ${f1.n} (${f1.pos}) is homesick and struggling with his first year on campus, and the staff is keeping a close eye on him.` });
+  const f2 = pick(fr.filter((p) => p !== f1));
+  if (f2) out.push({ type: "practice", player: f2.n, team: U, text: `Freshman ${f2.n} (${f2.pos}, ${f2.ovr} overall) keeps showing up on the scout team, and teammates say he's earning a look.` });
+  const aw = (D.weeklyAwards || []).flatMap((w) => w.list.filter((a) => a.t === U).map((a) => ({ ...a, label: w.label }))).pop();
+  if (aw && !used.has(aw.n)) out.push({ type: "breakout", player: aw.n, team: U, text: `${aw.n} (${aw.pos}) is drawing national attention after being named ${aw.conf} player of the week in ${aw.label} (${aw.line}).` });
+  const ac = pick(fresh(ros.filter((p) => p.yr !== "FR"))); if (ac) out.push({ type: "academic", player: ac.n, team: U, text: `${ac.n} (${ac.pos}) was named to an academic all-district team.` });
+  const others = D.teams.filter((t) => t.id !== U);
+  const cold = others.filter((t) => t.l >= 4 && t.w <= 2).sort((a, b) => a.w - b.w || b.l - a.l);
+  const hc = pick(cold.slice(0, 6)); if (hc) out.push({ type: "hotseat", team: hc.id, text: `${hc.name}'s head coach is on the hot seat after a ${hc.rec} start, and boosters are getting restless.` });
+  const big = others.filter((t) => t.ovr >= 82); const nc = pick(big); if (nc) out.push({ type: "ncaa", team: nc.id, text: `The NCAA has opened an inquiry into ${nc.name}'s NIL collective. Nothing has been decided, and the school says it is cooperating.` });
+  if (next) out.push({ type: "booster", team: next.opp, text: `${T[next.opp]?.name || next.oppName} boosters have promised a bigger NIL push after this season, and the program is selling that to recruits.` });
+  if (next) out.push({ type: "bulletin", team: next.opp, text: `Word out of ${T[next.opp]?.name || next.oppName}'s locker room is that they think ${me} can't play from behind. It is already on the bulletin board in ${me}'s locker room.` });
+  const lastWeek = D.weeks.filter((w) => w.games.some((g) => g.st === "final")).pop();
+  if (lastWeek) {
+    const fin = lastWeek.games.filter((g) => g.st === "final" && g.a !== U && g.h !== U);
+    const blow = fin.map((g) => ({ g, m: Math.abs(g.as - g.hs), loser: g.as < g.hs ? g.a : g.h })).filter((x) => x.m >= 21);
+    const qb = pick(blow); if (qb) out.push({ type: "qbcontroversy", team: qb.loser, text: `${T[qb.loser]?.name} is facing a quarterback controversy after a ${qb.m}-point loss in ${lastWeek.label}.` });
+    const ups = fin.map((g) => { const w = g.as > g.hs ? g.a : g.h, l = w === g.a ? g.h : g.a; return { w, l, d: (T[l]?.ovr || 0) - (T[w]?.ovr || 0) }; }).filter((x) => x.d >= 6).sort((a, b) => b.d - a.d)[0];
+    if (ups) out.push({ type: "upset", team: ups.w, text: `${T[ups.w]?.name} (rated ${T[ups.w]?.ovr}) beat ${T[ups.l]?.name} (rated ${T[ups.l]?.ovr}) in ${lastWeek.label}, and the upset has ${T[ups.l]?.name}'s fan base calling for changes.` });
+  }
+  const navy = me === "Army" && D.teams.find((t) => t.name === "Navy"); if (navy) out.push({ type: "navy", team: navy.id, text: `Navy is ${navy.rec} (${navy.confRec} in conference). Around West Point, people are already counting the weeks to the Army-Navy game.` });
+  return out.filter((c) => slOn(c.type));
+}
+function weekStorylines() {
+  const wk = slWeek(); if (!wk || !UT) return [];
+  const rnd = slRand(`${L.id}|${D.league.season}|${wk}`);
+  const cands = slCandidates(rnd), mine = cands.filter((c) => c.team === U), lg = cands.filter((c) => c.team !== U);
+  for (const a of [mine, lg]) for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  const n = slCount(), take = [];
+  for (let i = 0; take.length < n && (mine.length || lg.length); i++) { const pref = i % 2 === 0 ? mine : lg, alt = pref === mine ? lg : mine; take.push((pref.length ? pref : alt).shift()); }
+  return take.map((c) => ({ ...c, week: wk, key: wk.replace(/\W+/g, "-") + "-" + c.type }));
+}
+function acceptedStorylines() { return Object.values(storylines).filter((v) => v.status === "accepted").sort((a, b) => (a.at || 0) - (b.at || 0)); }
+function storylineFacts() { const a = acceptedStorylines(); return a.length ? `\n\nACCEPTED STORYLINES (canon; writers may mention them when relevant, never contradict them, and never invent details beyond them):\n${a.map((v) => `- ${v.week}: ${v.text}`).join("\n")}` : ""; }
+async function slDecide(key, status) {
+  const c = weekStorylines().find((x) => x.key === key); if (!c) return;
+  const doc = { ...c, status, at: Date.now() };
+  storylines[key] = doc; route();
+  await saveGameDoc("storylines", key, doc);
+}
+function storylinesBlock() {
+  if (!UT || !D.league?.current) return "";
+  const cards = weekStorylines(), hist = acceptedStorylines();
+  const card = (c) => { const d = storylines[c.key]; const tag = SL_TYPES[c.type] || c.type;
+    return `<div style="border:1px solid var(--rule,#ccc);border-radius:8px;padding:10px 12px;margin-top:8px;${d?.status === "ignored" ? "opacity:.45" : ""}"><div class="lab">${esc(tag)}${c.team && c.team !== U ? " · " + esc(T[c.team]?.name || "") : ""}</div><p style="margin:4px 0">${esc(c.text)}</p>${c.act ? `<p class="note" style="margin:2px 0">If you accept: ${esc(c.act)}</p>` : ""}${d ? `<div class="lab">${d.status === "accepted" ? "Accepted. The writers will use it." : "Ignored."}</div>` : `<div style="display:flex;gap:8px;margin-top:6px"><button class="btn solid" data-sl-accept="${esc(c.key)}">Accept</button><button class="btn" data-sl-ignore="${esc(c.key)}">Ignore</button></div>`}</div>`; };
+  const types = Object.entries(SL_TYPES).map(([k, v]) => `<label style="display:inline-flex;gap:4px;margin:2px 10px 2px 0;font-size:.9em"><input type="checkbox" data-sl-type="${k}" ${slOn(k) ? "checked" : ""}>${esc(v)}</label>`).join("");
+  return `<section class="card" aria-label="Storylines"><div class="hd"><h2>Storylines</h2><span class="note">${esc(slWeek())}</span></div>${cards.length ? cards.map(card).join("") : '<p class="muted">Nothing new around the league this week.</p>'}
+  ${hist.length ? `<details style="margin-top:10px"><summary class="lab" style="cursor:pointer">Storyline history (${hist.length})</summary>${hist.slice().reverse().map((v) => `<p style="margin:6px 0"><b>${esc(v.week)}:</b> ${esc(v.text)}</p>`).join("")}</details>` : ""}
+  <details style="margin-top:8px"><summary class="lab" style="cursor:pointer">Storyline settings</summary><p class="note">Events per week: <select data-sl-count>${[1, 2, 3, 4, 5, 6].map((n) => `<option ${n === slCount() ? "selected" : ""}>${n}</option>`).join("")}</select></p><div>${types}</div></details></section>`;
+}
+async function slSaveSettings() { slSettings = { settings: true, off: slSettings?.off || [], count: slCount() }; await saveDoc("storylines/_settings", slSettings); route(); }
 
 function podcastBlock() {
   const eps = (D.podcasts || []).slice().reverse();
@@ -1179,7 +1257,7 @@ function postType(b) {
   return cfp ? `Game type: COLLEGE FOOTBALL PLAYOFF game, ${p.bowl}.${seeds} This is a playoff game, not a bowl game: the winner advances in the playoff bracket and the loser's season is over. It does not count in any conference standings or the pyramid.`
     : `Game type: ${p.bowl}, a postseason bowl game. It does not count in any conference standings or the pyramid.`;
 }
-function canonBlock() { return D.cfg?.canon ? `\n\nPROGRAM CANON (fictional background for this dynasty; use it for color and continuity, never contradict it, never present it as real history, never quote real people named in it):\n${D.cfg.canon}` : ""; }
+function canonBlock() { return storylineFacts() + (D.cfg?.canon ? `\n\nPROGRAM CANON (fictional background for this dynasty; use it for color and continuity, never contradict it, never present it as real history, never quote real people named in it):\n${D.cfg.canon}` : ""); }
 function factsFor(b) {
   const lines = [];
   const side = (s, name) => `${name}: ${s.pts ?? ""} points (quarters ${[s.q1, s.q2, s.q3, s.q4].map((x) => x || 0).join("-")}${s.ot ? ", OT " + s.ot : ""}), ${s.yds || 0} total yards (${s.passYds || 0} pass, ${s.rushYds || 0} rush), ${s.firstDowns || 0} first downs, third downs ${s.thirdConv || 0}/${s.thirdAtt || 0}, turnovers ${s.turnovers || 0}, penalties ${s.pen || 0} for ${s.penYds || 0} yards.`;
@@ -1274,6 +1352,8 @@ function route() {
 }
 
 app.addEventListener("click", (e) => {
+  const sla = e.target.closest("[data-sl-accept]"); if (sla) { sla.disabled = true; return slDecide(sla.dataset.slAccept, "accepted"); }
+  const sli = e.target.closest("[data-sl-ignore]"); if (sli) { sli.disabled = true; return slDecide(sli.dataset.slIgnore, "ignored"); }
   const w = e.target.closest("[data-write]"); if (w && sample) return write(w.dataset.write, w.dataset.persona);
   const ap = e.target.closest("[data-autopresser]"); if (ap && sample) { ap.disabled = true; return autoPresser(ap.dataset.autopresser); }
   const fg = e.target.closest("[data-fillgame]"); if (fg && sample) { fg.disabled = true; stEl("status-presser-" + fg.dataset.fillgame).textContent = "Filling in this game: press conference, story, feed…"; return fillGame(fg.dataset.fillgame).then(route); }
@@ -1340,6 +1420,10 @@ function sortTable(th) {
   th.setAttribute("aria-sort", dir);
   th.insertAdjacentHTML("beforeend", `<span class="arr" aria-hidden="true"> ${dir === "ascending" ? "▲" : "▼"}</span>`);
 }
+app.addEventListener("change", (e) => {
+  const t = e.target.closest("[data-sl-type]"); if (t) { const off = new Set(slSettings?.off || []); t.checked ? off.delete(t.dataset.slType) : off.add(t.dataset.slType); slSettings = { ...(slSettings || {}), settings: true, off: [...off] }; return slSaveSettings(); }
+  const c = e.target.closest("[data-sl-count]"); if (c) { slSettings = { ...(slSettings || {}), settings: true, off: slSettings?.off || [], count: +c.value }; return slSaveSettings(); }
+});
 app.addEventListener("click", (e) => { const th = e.target.closest("thead th"); if (th && !e.target.closest("button,select,input,a")) sortTable(th); });
 app.addEventListener("keydown", (e) => { const th = e.target.closest("thead th"); if (th && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); sortTable(th); } });
 // Make sortable headers reachable by keyboard after every render.
@@ -1353,7 +1437,7 @@ app.addEventListener("input", (e) => {
 window.addEventListener("hashchange", () => { route(); window.scrollTo(0, 0); });
 
 function loadStore() {
-  stories = {}; pressers = {}; feeds = {}; columns = {}; boards = {}; drafts = {}; suggestions = {}; notes = {};
+  stories = {}; pressers = {}; feeds = {}; columns = {}; boards = {}; drafts = {}; suggestions = {}; notes = {}; storylines = {}; slSettings = null;
   if (!db || !L) return;
   const timer = setTimeout(() => {}, 10000);
   const load = (name, put) => db.collection(P(name)).get().then((snap) => { for (const doc of snap?.docs || []) { const v = doc.data(); if (v) put(v); } }).catch(() => {});
@@ -1364,7 +1448,8 @@ function loadStore() {
     load("columns", (v) => { if (v.week && inSeason(v)) columns[v.week] = v; }),
     load("boards", (v) => { if (v.week && inSeason(v)) boards[boardKey(v.week)] = v; }),
     load("ledger", (v) => { if (v.season) ledger[v.season] = v; }),
-    load("notes", (v) => { if (v.gameId && inSeason(v)) notes[v.gameId] = v; })
+    load("notes", (v) => { if (v.gameId && inSeason(v)) notes[v.gameId] = v; }),
+    load("storylines", (v) => { if (v.settings) slSettings = v; else if (v.key && inSeason(v)) storylines[v.key] = v; })
   ]).then(() => { clearTimeout(timer); if (!document.activeElement?.matches?.("textarea")) route(); });
 }
 function openLeague(id, season) {
