@@ -87,6 +87,7 @@ const weeks = schedule.weeks.map((w) => ({
     a: idFor(g.gameId, g.awayTeamId, g.awayName), h: idFor(g.gameId, g.homeTeamId, g.homeName),
     an: rename(g.gameId, g.awayName), hn: rename(g.gameId, g.homeName),
     as: g.awayScore, hs: g.homeScore, au: !!g.awayUserControlled, hu: !!g.homeUserControlled,
+    ...(g.bowlName ? { bn: g.bowlName } : {}),
     ...(post[g.gameId] ? { post: post[g.gameId] } : {})
   }))
 }));
@@ -245,6 +246,7 @@ const out = {
   awards: (awards?.winners || []).map((w) => ({ a: w.award, w: w.winner, s: w.school, t: w.teamId || teamByName[w.school] || null, pos: w.position, coach: w.recipientKind === "coach_role", mine: !!w.userControlled })),
   // Weekly players of the week: national plus one per conference, offense and defense.
   portal,
+  champions: (postseason?.championships || []).map((c) => ({ year: c.year, champ: c.champion, ct: c.championTeamId, runner: c.runnerUp, rt: c.runnerUpTeamId, cs: c.championScore, rs: c.runnerUpScore })),
   bracket: (postseason?.slots || []).map((s, i) => ({ id: s.gameId, bowl: s.bowl || s.game?.bowlName || "", slot: s.slot ?? i, sa: s.awaySeed ?? null, sh: s.homeSeed ?? null, site: s.stadium || "",
     a: s.game?.awayTeamId || null, h: s.game?.homeTeamId || null, an: s.game?.awayName || "", hn: s.game?.homeName || "", as: s.game?.awayScore ?? null, hs: s.game?.homeScore ?? null, st: s.game?.status || "" })),
   weeklyAwards: (awards?.weekly || []).map((wk) => ({ label: wk.label, week: wk.week, list: (wk.awards || []).map((x) => ({ type: /Defens/.test(x.award) ? "def" : "off", conf: x.conference, n: x.name, pos: x.position, s: x.school, t: x.teamId, res: x.result, line: String(x.statLine || "").trim().replace(/\s*\n\s*/g, " · ") })) })).sort((a, b) => a.week - b.week)
@@ -258,7 +260,7 @@ for (const f of (await readdir(join("podcasts", LEAGUE)).catch(() => [])).filter
   const has = await readFile(join("site", audio)).then(() => true, () => false);
   out.podcasts.push({ id, title: ep.title, date: ep.date, week: ep.week, summary: ep.summary, audio: has ? audio : null, cast: Object.fromEntries(Object.entries(ep.cast).map(([k, v]) => [k, v.role])), turns: ep.turns });
 }
-out.cfg = { label: cfg.label, status: cfg.status, legacy: !!cfg.legacy, pyramid: cfg.pyramid || null, ledgerStart: cfg.ledgerStart || [], writers: cfg.writers || null, adName: cfg.adName || null, canon: cfg.canon ? await readFile(cfg.canon, "utf8").catch(() => "") : "" };
+out.cfg = { label: cfg.label, status: cfg.status, legacy: !!cfg.legacy, pyramid: cfg.pyramid || null, ledgerStart: cfg.ledgerStart || [], writers: cfg.writers || null, rivals: cfg.rivals || [], adName: cfg.adName || null, canon: cfg.canon ? await readFile(cfg.canon, "utf8").catch(() => "") : "" };
 await mkdir("site/data", { recursive: true });
 const text = JSON.stringify(out);
 const outName = isCurrent ? `${LEAGUE}.json` : `${LEAGUE}-${season}.json`;

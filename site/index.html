@@ -100,7 +100,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
     <div class="kpis"><label class="kpi" id="lgWrap" hidden><span>Dynasty</span><select id="lgSel" aria-label="Dynasty" style="display:block;margin-top:4px"></select></label><label class="kpi" id="seaWrap" hidden><span>Season</span><select id="seaSel" aria-label="Season" style="display:block;margin-top:4px"></select></label><div class="kpi"><span id="kRecLab">Record</span><b id="kRec">–</b></div><div class="kpi"><span>Now</span><b id="kStage">–</b></div></div>
   </div>
   <nav class="tabs" aria-label="Sections">
-    <a href="#home">Home</a><a href="#pyramid" id="pyrTab" hidden>Pyramid</a><a href="#schedule">Schedule</a><a href="#stats">Stats</a><a href="#roster">Roster</a><a href="#recruiting">Recruiting</a><a href="#league">League</a><a href="#newsroom">Newsroom</a>
+    <a href="#home">Home</a><a href="#front">Front Page</a><a href="#pyramid" id="pyrTab" hidden>Pyramid</a><a href="#schedule">Schedule</a><a href="#stats">Stats</a><a href="#roster">Roster</a><a href="#recruiting">Recruiting</a><a href="#league">League</a><a href="#history">History</a><a href="#newsroom">Newsroom</a>
   </nav>
 </div></header>
 <main class="wrap" id="app" aria-live="polite"><div class="empty">Loading…</div></main>
@@ -463,7 +463,7 @@ function rosterTable() {
   const r = (D.rosters[U] || []).filter((p) => rosterFilter === "All" || p.pos === rosterFilter);
   const ht = (i) => (i ? `${Math.floor(i / 12)}'${i % 12}"` : "");
   document.getElementById("rosterTable").innerHTML = `<div class="scroll"><table class="stack"><thead><tr><th>Player</th><th>Pos</th><th>Year</th><th>Dev</th><th class="n">OVR</th><th class="n">SPD</th></tr></thead><tbody>
-    ${r.map((p) => `<tr><td><details><summary><b>${esc(p.n)}</b>&nbsp;<span class="muted">#${p.j}</span></summary><div class="note" style="padding:4px 0 8px">${ht(p.ht)}, ${p.wt || ""} lb${p.nil ? " · NIL " + esc(p.nil) : ""}</div>
+    ${r.map((p) => `<tr><td><details><summary><b>${esc(p.n)}</b>&nbsp;<span class="muted">#${p.j}</span></summary><div class="note" style="padding:4px 0 8px">${ht(p.ht)}, ${p.wt || ""} lb${p.nil ? " · NIL " + esc(p.nil) : ""} · <a href="#player-${encodeURIComponent(p.n)}">Career page</a></div>
       <div style="display:flex;flex-wrap:wrap;gap:6px">${Object.entries(p.rt || {}).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([k, v]) => `<span class="tag">${esc(RT[k] || k)} ${v}</span>`).join("")}</div>
       ${p.ab?.length ? `<div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:6px">${p.ab.map(([a, t]) => `<span class="tag" style="border-color:var(--team)">${esc(a)} · ${esc(t)}</span>`).join("")}</div>` : ""}</details></td>
       <td>${esc(p.pos)}</td><td>${esc(p.yr)}</td><td>${p.dev != null ? DEV[p.dev] : ""}</td><td class="n"><b>${p.ovr}</b></td><td class="n">${p.spd ?? ""}</td></tr>`).join("")}
@@ -477,7 +477,7 @@ function leaguePage() {
   const confs = [...new Set(D.teams.filter((t) => !t.fcs).map((t) => t.conf))].sort();
   return `<div class="row"><section class="card" style="flex:1 1 440px"><div class="hd"><h2>Standings</h2><select id="confSel" aria-label="Conference">${confs.map((c) => `<option ${c === conf ? "selected" : ""}>${esc(c)}</option>`).join("")}</select></div><div id="standings"></div></section>
     <section class="card" style="flex:1 1 360px"><div class="hd"><h2>Top 25</h2><div class="personas" role="group" aria-label="Poll" style="margin:0"><button data-poll="media" aria-pressed="${pollKind === "media"}">Media</button><button data-poll="coaches" aria-pressed="${pollKind === "coaches"}">Coaches</button></div></div><div id="poll"></div></section></div>
-    ${bracketCard()}${seasonAwardsCard()}${awardsCard()}`;
+    ${bowlsCard()}${bracketCard()}${seasonAwardsCard()}${awardsCard()}`;
 }
 // College Football Playoff bracket, round by round, as Rewired captures it.
 function bracketCard() {
@@ -1175,6 +1175,201 @@ function storylinesBlock() {
 }
 async function slSaveSettings() { slSettings = { settings: true, off: slSettings?.off || [], count: slCount() }; await saveDoc("storylines/_settings", slSettings); route(); }
 
+// ===== History: coach page, rivalries, trophy room, record book, player careers, champions, bowls, front page =====
+// Built in the browser from every synced season of this league (the current file plus the past-season files).
+let ALL = null, ALLkey = null;
+function allSeasons() {
+  const key = L.id + "|" + (L.seasons || []).join(",");
+  if (ALL && ALLkey === key) return Promise.resolve(ALL);
+  const years = [...new Set([...(L.seasons || []), L.season])].sort((a, b) => a - b);
+  return Promise.all(years.map((y) => y === D.league.season ? Promise.resolve(D) : fetch(y === L.season ? `data/${L.id}.json` : `data/${L.id}-${y}.json`).then((r) => r.json()).catch(() => null)))
+    .then((list) => { ALL = list.filter(Boolean).map((d) => ({ season: d.league.season, d, sum: seasonSummary(d) })); ALLkey = key; return ALL; });
+}
+const isNeutralWeek = (label, g) => /bowl|championship|cfp|playoff/i.test(label || "") || !!g?.bn || !!g?.post;
+function seasonSummary(d) {
+  const me = d.user, TT = Object.fromEntries(d.teams.map((t) => [t.id, t])), myConf = TT[me]?.conf;
+  const rankAt = (label, team) => { const p = (d.polls || []).find((x) => x.label === label); return p?.media?.find((r) => r.t === team)?.r || null; };
+  const games = [];
+  for (const w of d.weeks) for (const g of w.games) {
+    if ((g.a !== me && g.h !== me) || g.st !== "final" || g.as == null) continue;
+    const home = g.h === me, opp = home ? g.a : g.h, us = home ? g.hs : g.as, them = home ? g.as : g.hs;
+    const neutral = isNeutralWeek(w.label, g) && !/^Week/.test(w.label);
+    const title = /championship/i.test(w.label) || /championship/i.test(g.bn || "");
+    games.push({ season: d.league.season, week: w.label, id: g.id, opp, oppName: home ? g.an : g.hn, us, them, win: us > them, home: !neutral && home, away: !neutral && !home, neutral,
+      bowl: g.bn || g.post?.bowl || null, cfp: !!g.post?.bowl && /cfp|national championship|rose|peach|fiesta|cotton|sugar|orange/i.test(g.post.bowl),
+      conf: !title && !neutral && TT[opp]?.conf && TT[opp].conf === myConf, confTitle: /conf championships/i.test(w.label) || (/championship/i.test(g.bn || "") && !/national/i.test(g.bn || "")),
+      natTitle: /national championship/i.test(w.label) || /national championship/i.test(g.bn || g.post?.bowl || ""), oppRank: rankAt(w.label, opp) });
+  }
+  const last = [...(d.polls || [])].reverse().find((p) => p.media);
+  const wl = (gs) => [gs.filter((g) => g.win).length, gs.filter((g) => !g.win).length];
+  return { season: d.league.season, team: TT[me]?.name, conf: myConf, games, rec: wl(games), confRec: wl(games.filter((g) => g.conf)),
+    finalRank: last?.media?.find((r) => r.t === me)?.r || null, finalCoaches: last?.coaches?.find((r) => r.t === me)?.r || null,
+    confChamp: games.some((g) => g.confTitle && g.win), natChamp: (d.champions || []).some((c) => c.ct === me), champions: d.champions || [],
+    post: games.filter((g) => g.bowl || g.neutral && !/^Week/.test(g.week)), awards: (d.awards || []).filter((a) => a.t === me || a.mine),
+    potw: (d.weeklyAwards || []).flatMap((w) => w.list.filter((a) => a.t === me).map((a) => ({ ...a, label: w.label }))), complete: !d.league.current || /bowl|national|offseason|signing|portal/i.test(d.league.stage || "") };
+}
+const recStr = ([w, l]) => `${w}-${l}`;
+const wpct = ([w, l]) => (w + l ? (w / (w + l)).toFixed(3).replace(/^0/, "") : "—");
+function allGames() { return ALL.flatMap((s) => s.sum.games); }
+function splitRow(label, gs) { const r = [gs.filter((g) => g.win).length, gs.filter((g) => !g.win).length]; return `<tr><td>${esc(label)}</td><td class="n">${recStr(r)}</td><td class="n">${wpct(r)}</td></tr>`; }
+
+function coachCard() {
+  const gs = allGames(), name = D.coach?.name || "Head coach";
+  const career = [gs.filter((g) => g.win).length, gs.filter((g) => !g.win).length];
+  const rows = ALL.map((s) => { const S = s.sum; const pst = S.post.map((g) => `${g.win ? "W" : "L"} ${g.us}-${g.them} ${esc(g.bowl || g.week)} vs ${esc(g.oppName)}`).join("; ");
+    return `<tr><td>${S.season}</td><td>${esc(S.team)}</td><td class="n">${recStr(S.rec)}</td><td class="n">${recStr(S.confRec)}</td><td class="n">${S.finalRank ? "#" + S.finalRank : "—"}</td><td>${pst || (S.complete ? "None" : "In progress")}</td><td>${[S.natChamp && "National champion", S.confChamp && "Conference champion"].filter(Boolean).join(", ") || ""}</td></tr>`; }).join("");
+  const big = (k, v) => `<div class="stat"><b>${v}</b><span>${k}</span></div>`;
+  return `<section class="card" aria-label="Coach"><div class="hd"><h2>${esc(name)}</h2><span class="note">Head coach career in this dynasty</span></div>
+    <div class="grid3" style="margin:6px 0 14px">${big("Career record", recStr(career))}${big("Win pct", wpct(career))}${big("Seasons", ALL.length)}${big("Vs ranked", recStr([gs.filter((g) => g.oppRank && g.win).length, gs.filter((g) => g.oppRank && !g.win).length]))}${big("Postseason", recStr([gs.filter((g) => g.bowl && g.win).length, gs.filter((g) => g.bowl && !g.win).length]))}${big("Titles", ALL.filter((s) => s.sum.confChamp).length + ALL.filter((s) => s.sum.natChamp).length)}</div>
+    <div class="scroll"><table data-nosort><thead><tr><th>Season</th><th>School</th><th class="n">Record</th><th class="n">Conf</th><th class="n">Final AP</th><th>Postseason</th><th>Titles</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <h3 style="margin:16px 0 6px;font-size:18px">Splits</h3><table data-nosort><thead><tr><th>Situation</th><th class="n">Record</th><th class="n">Pct</th></tr></thead><tbody>
+    ${splitRow("Home", gs.filter((g) => g.home))}${splitRow("Away", gs.filter((g) => g.away))}${splitRow("Neutral site", gs.filter((g) => g.neutral))}${splitRow("Conference", gs.filter((g) => g.conf))}${splitRow("Non-conference", gs.filter((g) => !g.conf && !g.bowl && !g.confTitle))}${splitRow("Vs ranked opponents", gs.filter((g) => g.oppRank))}${splitRow("One-score games (8 or less)", gs.filter((g) => Math.abs(g.us - g.them) <= 8))}${splitRow("Bowls and playoff", gs.filter((g) => g.bowl))}</tbody></table></section>`;
+}
+
+function rivalryCard() {
+  const gs = allGames(), by = {};
+  for (const g of gs) (by[g.oppName] ||= []).push(g);
+  const line = (name, list) => {
+    const w = list.filter((g) => g.win).length, l = list.length - w, h = list.filter((g) => g.home), a = list.filter((g) => g.away);
+    let streak = ""; if (list.length) { const lastW = list.at(-1).win; let n = 0; for (let i = list.length - 1; i >= 0 && list[i].win === lastW; i--) n++; streak = (lastW ? "W" : "L") + n; }
+    const lg = list.at(-1);
+    return `<tr><td><b>${esc(name)}</b></td><td class="n">${w}-${l}</td><td class="n">${recStr([h.filter((g) => g.win).length, h.filter((g) => !g.win).length])}</td><td class="n">${recStr([a.filter((g) => g.win).length, a.filter((g) => !g.win).length])}</td><td class="n">${esc(streak)}</td><td>${lg ? `${lg.win ? "W" : "L"} ${lg.us}-${lg.them}, ${lg.season} ${esc(lg.week)}` : ""}</td></tr>`;
+  };
+  const rivals = D.cfg?.rivals || [];
+  const nextOf = (name) => { const g = myGames().find((x) => !x.final && (T[x.opp]?.name || x.oppName) === name); return g ? `${g.week}, ${g.home ? "home" : "away"}` : null; };
+  const rivalCards = rivals.map((r) => { const list = by[r] || []; const w = list.filter((g) => g.win).length;
+    return `<div style="border:1px solid var(--rule);border-radius:10px;padding:10px 12px"><div class="lab">${esc(r)}</div><div class="num" style="font-size:30px">${w}-${list.length - w}</div><div class="note">${list.length ? `Last: ${list.at(-1).win ? "W" : "L"} ${list.at(-1).us}-${list.at(-1).them} (${list.at(-1).season})` : "No meetings yet"}${nextOf(r) ? ` · Next: ${esc(nextOf(r))}` : ""}</div></div>`; }).join("");
+  const rows = Object.entries(by).sort((a, b) => (rivals.includes(b[0]) - rivals.includes(a[0])) || b[1].length - a[1].length || a[0].localeCompare(b[0])).map(([n, l]) => line(n, l)).join("");
+  return `<section class="card" aria-label="Rivalries"><div class="hd"><h2>Rivalries and head-to-head</h2><span class="note">All-time in this dynasty</span></div>
+    ${rivalCards ? `<div class="grid3" style="margin-bottom:12px">${rivalCards}</div>` : ""}
+    <div class="scroll"><table><thead><tr><th>Opponent</th><th class="n">All-time</th><th class="n">Home</th><th class="n">Away</th><th class="n">Streak</th><th>Last meeting</th></tr></thead><tbody>${rows || '<tr><td colspan="6" class="muted">No games yet.</td></tr>'}</tbody></table></div></section>`;
+}
+
+function trophyCard() {
+  const shelf = (title, items, empty) => `<div style="border-top:2px solid var(--ink);padding-top:8px"><div class="hd"><b style="font-family:Fraunces,Georgia,serif;font-size:17px">${esc(title)}</b><span class="num" style="font-size:22px">${items.length}</span></div>${items.length ? `<ul style="margin:4px 0 0;padding-left:18px">${items.map((i) => `<li>${i}</li>`).join("")}</ul>` : `<p class="note" style="margin:4px 0 0">${esc(empty)}</p>`}</div>`;
+  const S = ALL.map((s) => s.sum);
+  const nat = S.filter((s) => s.natChamp).map((s) => `${s.season} national champions`);
+  const confT = S.filter((s) => s.confChamp).map((s) => `${s.season} ${esc(s.conf)} champions`);
+  const cfp = S.filter((s) => s.post.some((g) => g.cfp)).map((s) => `${s.season}: ${s.post.filter((g) => g.cfp).map((g) => `${g.win ? "W" : "L"} ${esc(g.bowl)} vs ${esc(g.oppName)}`).join(", ")}`);
+  const bowls = S.flatMap((s) => s.post.filter((g) => g.win && g.bowl && !g.cfp && !g.confTitle).map((g) => `${s.season} ${esc(g.bowl)}, ${g.us}-${g.them} over ${esc(g.oppName)}`));
+  const cic = (D.cfg?.rivals || []).includes("Navy") ? S.filter((s) => ["Navy", "Air Force"].every((r) => s.games.some((g) => g.oppName === r && g.win))).map((s) => `${s.season} Commander-in-Chief's Trophy`) : null;
+  const ranked = S.filter((s) => s.finalRank && s.complete).map((s) => `${s.season}: finished No. ${s.finalRank}`);
+  const unb = S.filter((s) => s.complete && s.rec[0] && !s.rec[1]).map((s) => `${s.season}: ${recStr(s.rec)}`);
+  const aw = S.flatMap((s) => s.awards.map((a) => `${s.season} ${esc(a.a)}: ${esc(a.w)}`));
+  const potw = S.flatMap((s) => s.potw.map((a) => `${s.season} ${esc(a.label)}: ${esc(a.n)} (${esc(a.conf)} ${a.type === "def" ? "defensive" : a.type === "off" ? "offensive" : esc(a.type)})`));
+  return `<section class="card" aria-label="Trophy room"><div class="hd"><h2>Trophy room</h2></div><div class="grid2">
+    ${shelf("National championships", nat, "Not yet.")}${shelf("Conference championships", confT, "Not yet.")}
+    ${cic ? shelf("Commander-in-Chief's Trophy", cic, "Beat Navy and Air Force in the same season to bring it home.") : ""}${shelf("Playoff appearances", cfp, "Not yet.")}
+    ${shelf("Bowl wins", bowls, "None yet.")}${shelf("Ranked finishes", ranked, "Final polls come out after the season.")}${shelf("Undefeated seasons", unb, "None yet.")}
+    ${shelf("Season awards", aw, "None yet.")}${shelf("Players of the week", potw, "None yet.")}</div></section>`;
+}
+
+// Record book: every synced box score of this team, all seasons.
+function playerGames() {
+  const out = [];
+  for (const s of ALL) for (const b of s.d.boxes || []) {
+    const me = s.d.user, home = b.h === me || b.hRaw === me, opp = home ? b.an : b.hn, us = home ? b.hs : b.as, them = home ? b.as : b.hs;
+    const idx = s.d.weeks.findIndex((w) => w.label === b.week);
+    for (const p of b.players) if (p.t === me) out.push({ season: s.season, week: b.week, idx, id: b.id, opp, us, them, p });
+  }
+  return out.sort((x, y) => x.season - y.season || x.idx - y.idx);
+}
+const STATDEFS = [
+  ["Rushing yards", (p) => p.rush?.yds], ["Passing yards", (p) => p.pass?.yds], ["Receiving yards", (p) => p.rec?.yds],
+  ["Touchdowns scored", (p) => (p.rush?.td || 0) + (p.rec?.td || 0) || undefined], ["Passing touchdowns", (p) => p.pass?.td],
+  ["Tackles", (p) => p.def?.tkl], ["Sacks", (p) => p.def?.sck], ["Interceptions", (p) => p.def?.int], ["Field goals made", (p) => p.kick?.fgm],
+  ["Longest run", (p) => p.rush?.lng], ["Longest reception", (p) => p.rec?.lng]
+];
+const SEASONDEFS = STATDEFS.filter(([k]) => !/Longest/.test(k));
+const plink = (n) => `<a href="#player-${encodeURIComponent(n)}">${esc(n)}</a>`;
+function recordBook() {
+  const pg = playerGames(), top = (arr, n = 3) => arr.filter((x) => x.v > 0).sort((a, b) => b.v - a.v).slice(0, n);
+  const fmt = (v) => Number.isInteger(v) ? v : v.toFixed(1);
+  const single = STATDEFS.map(([k, f]) => [k, top(pg.map((x) => ({ v: f(x.p) || 0, who: x.p.n, ctx: `${x.season} ${x.week} vs ${x.opp}` })))]);
+  const seasonTot = {};
+  for (const x of pg) { const key = x.season + "|" + x.p.n; const t = (seasonTot[key] ||= { season: x.season, n: x.p.n, gp: 0, v: {} }); t.gp++; for (const [k, f] of SEASONDEFS) t.v[k] = (t.v[k] || 0) + (f(x.p) || 0); }
+  const season = SEASONDEFS.map(([k]) => [k, top(Object.values(seasonTot).map((t) => ({ v: t.v[k], who: t.n, ctx: `${t.season}, ${t.gp} games` })))]);
+  const gs = allGames(), boxes = ALL.flatMap((s) => (s.d.boxes || []).map((b) => ({ s, b, mine: b.h === s.d.user ? b.home : b.away, opp: b.h === s.d.user ? b.an : b.hn })));
+  const team = [
+    ["Most points", top(gs.map((g) => ({ v: g.us, who: `${g.us}-${g.them} vs ${g.oppName}`, ctx: `${g.season} ${g.week}` })))],
+    ["Largest margin of victory", top(gs.map((g) => ({ v: g.us - g.them, who: `${g.us}-${g.them} vs ${g.oppName}`, ctx: `${g.season} ${g.week}` })))],
+    ["Most total yards", top(boxes.map((x) => ({ v: x.mine?.yds || 0, who: `vs ${x.opp}`, ctx: `${x.s.season} ${x.b.week}` })))],
+    ["Most rushing yards", top(boxes.map((x) => ({ v: x.mine?.rushYds || 0, who: `vs ${x.opp}`, ctx: `${x.s.season} ${x.b.week}` })))],
+    ["Fewest points allowed", gs.slice().sort((a, b) => a.them - b.them).slice(0, 3).map((g) => ({ v: g.them, who: `${g.us}-${g.them} vs ${g.oppName}`, ctx: `${g.season} ${g.week}` }))]
+  ];
+  const block = (title, rows, link) => `<div><h3 style="font-size:18px;margin:14px 0 6px">${title}</h3><div class="scroll"><table data-nosort><thead><tr><th>Record</th><th class="n">No.</th><th>Holder</th><th>When</th></tr></thead><tbody>
+    ${rows.map(([k, list]) => list.length ? list.map((r, i) => `<tr${i ? ' style="color:var(--mute)"' : ""}><td>${i ? "" : `<b>${esc(k)}</b>`}</td><td class="n">${fmt(r.v)}</td><td>${link ? plink(r.who) : esc(r.who)}</td><td>${esc(r.ctx)}</td></tr>`).join("") : `<tr><td><b>${esc(k)}</b></td><td class="n">—</td><td colspan="2" class="muted">No record yet</td></tr>`).join("")}</tbody></table></div></div>`;
+  return `<section class="card" aria-label="Record book"><div class="hd"><h2>Record book</h2><span class="note">Top three, from every synced ${esc(UT.name)} box score</span></div>
+    ${block("Single game", single, true)}${block("Single season", season, true)}${block("Team, single game", team, false)}</section>`;
+}
+function championsCard() {
+  const list = ALL.flatMap((s) => s.sum.champions);
+  return `<section class="card" aria-label="National champions"><div class="hd"><h2>National champions</h2><span class="note">Seasons played in this dynasty</span></div>
+    ${list.length ? `<table data-nosort><thead><tr><th>Season</th><th>Champion</th><th>Runner-up</th><th class="n">Score</th></tr></thead><tbody>${list.map((c) => `<tr${c.ct === U ? ' style="background:color-mix(in srgb,var(--team) 12%,transparent)"' : ""}><td>${c.year}</td><td><b>${esc(c.champ)}</b></td><td>${esc(c.runner)}</td><td class="n">${c.cs}-${c.rs}</td></tr>`).join("")}</tbody></table>` : `<p class="muted" style="margin:0">The first champion will be crowned at the end of the ${D.league.season} season.</p>`}</section>`;
+}
+function historyPage() {
+  return `<div class="row"><div class="main" style="display:flex;flex-direction:column;gap:24px">${coachCard()}${rivalryCard()}${recordBook()}</div><aside class="side">${trophyCard()}${championsCard()}</aside></div>`;
+}
+
+// Player career page.
+function playerPage(name) {
+  const pg = playerGames().filter((x) => x.p.n === name);
+  const info = [...ALL].reverse().map((s) => (s.d.rosters?.[s.d.user] || []).find((p) => p.n === name)).find(Boolean);
+  const line = (p) => [p.pass && `${p.pass.cmp || 0}/${p.pass.att || 0} pass, ${p.pass.yds || 0} yds, ${p.pass.td || 0} TD${p.pass.int ? `, ${p.pass.int} INT` : ""}`, p.rush && `${p.rush.car || 0} rush, ${p.rush.yds || 0} yds${p.rush.td ? `, ${p.rush.td} TD` : ""}`, p.rec && `${p.rec.rec || 0} rec, ${p.rec.yds || 0} yds${p.rec.td ? `, ${p.rec.td} TD` : ""}`, p.def && `${p.def.tkl || 0} tkl${p.def.sck ? `, ${p.def.sck} sk` : ""}${p.def.int ? `, ${p.def.int} INT` : ""}`, p.kick && (p.kick.fga || p.kick.xpa) && `FG ${p.kick.fgm || 0}/${p.kick.fga || 0}, XP ${p.kick.xpm || 0}/${p.kick.xpa || 0}`].filter(Boolean).join(" · ");
+  const bySeason = {};
+  for (const x of pg) { const t = (bySeason[x.season] ||= { gp: 0, v: {} }); t.gp++; for (const [k, f] of SEASONDEFS) t.v[k] = (t.v[k] || 0) + (f(x.p) || 0); }
+  const cols = SEASONDEFS.filter(([k]) => Object.values(bySeason).some((t) => t.v[k]));
+  const awards = ALL.flatMap((s) => [...s.sum.awards.filter((a) => a.w === name).map((a) => `${s.season} ${a.a}`), ...s.sum.potw.filter((a) => a.n === name).map((a) => `${s.season} ${a.label}: ${a.conf} ${a.type === "def" ? "defensive" : "offensive"} player of the week`)]);
+  const sl = Object.values(storylines).filter((v) => v.status === "accepted" && v.player === name);
+  return `<section class="card"><a class="lab" href="#history">History</a><div class="hd" style="margin-top:6px"><h2>${esc(name)}</h2>${info ? `<span class="note">${esc(info.pos)} · ${esc(info.yr)} · ${info.ovr} overall${info.ht ? ` · ${Math.floor(info.ht / 12)}'${info.ht % 12}" ${info.wt} lb` : ""}</span>` : ""}</div>
+    ${cols.length ? `<h3 style="font-size:18px;margin:12px 0 6px">Season totals</h3><div class="scroll"><table data-nosort><thead><tr><th>Season</th><th class="n">GP</th>${cols.map(([k]) => `<th class="n">${esc(k)}</th>`).join("")}</tr></thead><tbody>${Object.entries(bySeason).map(([y, t]) => `<tr><td>${y}</td><td class="n">${t.gp}</td>${cols.map(([k]) => `<td class="n">${Number.isInteger(t.v[k]) ? t.v[k] : (t.v[k] || 0).toFixed(1)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : '<p class="muted">No game stats recorded yet.</p>'}
+    ${awards.length ? `<h3 style="font-size:18px;margin:14px 0 6px">Honors</h3><ul style="margin:0;padding-left:18px">${awards.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}
+    ${sl.length ? `<h3 style="font-size:18px;margin:14px 0 6px">Storylines</h3><ul style="margin:0;padding-left:18px">${sl.map((v) => `<li>${esc(v.week)}: ${esc(v.text)}</li>`).join("")}</ul>` : ""}
+    ${pg.length ? `<h3 style="font-size:18px;margin:14px 0 6px">Game log</h3><div class="scroll"><table data-nosort><thead><tr><th>Game</th><th>Result</th><th>Line</th></tr></thead><tbody>${pg.slice().reverse().map((x) => `<tr><td>${x.season} ${esc(x.week)} vs ${esc(x.opp)}</td><td>${x.us > x.them ? "W" : "L"} ${x.us}-${x.them}</td><td>${esc(line(x.p))}</td></tr>`).join("")}</tbody></table></div>` : ""}</section>`;
+}
+
+// Bowl season (League tab): conference title games and every bowl, with results.
+function bowlsCard() {
+  const wk = D.weeks.filter((w) => /conf championships|bowl|national championship/i.test(w.label || "") && w.games.length);
+  if (!wk.length) return "";
+  const row = (g) => { const done = g.st === "final" && g.as != null, aw = done && g.as > g.hs, mine = g.a === U || g.h === U;
+    return `<tr${mine ? ' style="background:color-mix(in srgb,var(--team) 10%,transparent)"' : ""}><td><b>${esc(g.bn || g.post?.bowl || "")}</b></td><td>${aw ? "<b>" : ""}${nm(g.a, g.an)}${aw ? "</b>" : ""}${done ? ` ${g.as}` : ""}</td><td>${done && !aw ? "<b>" : ""}${nm(g.h, g.hn)}${done && !aw ? "</b>" : ""}${done ? ` ${g.hs}` : ""}</td></tr>`; };
+  return `<section class="card" aria-label="Bowl season"><div class="hd"><h2>Bowl season</h2><span class="note">Conference title games and bowls</span></div>
+    ${wk.map((w) => `<h3 style="font-size:17px;margin:12px 0 4px">${esc(w.label)}</h3><div class="scroll"><table data-nosort><tbody>${w.games.map(row).join("")}</tbody></table></div>`).join("")}</section>`;
+}
+
+// Front page: the week in one newspaper page.
+function frontPage() {
+  const games = myGames(), last = [...games].reverse().find((g) => g.final), next = games.find((g) => !g.final);
+  const lead = last && (stories[last.id + "-staff"] || Object.values(stories).find((s) => s.gameId === last.id));
+  const paras = (s, n) => (s?.body || "").split(/\n+/).filter(Boolean).slice(0, n).map((p) => `<p>${esc(p)}</p>`).join("");
+  const others = last ? PERSONAS.filter((p) => p.id !== "staff").map((p) => stories[last.id + "-" + p.id] && { p, s: stories[last.id + "-" + p.id] }).filter(Boolean) : [];
+  const poll = [...(D.polls || [])].reverse().find((p) => p.media);
+  const rk = (t) => poll?.media?.find((r) => r.t === t)?.r;
+  const lastWeek = D.weeks.filter((w) => w.games.some((g) => g.st === "final")).pop();
+  const top = lastWeek ? lastWeek.games.filter((g) => g.st === "final" && (rk(g.a) || rk(g.h) || g.a === U || g.h === U)).slice(0, 14) : [];
+  const confTeams = D.teams.filter((t) => t.conf === UT.conf).sort((a, b) => (b.cw - b.cl) - (a.cw - a.cl) || (b.w - b.l) - (a.w - a.l)).slice(0, 8);
+  const col = columns[D.recruitingWeek], cls = (D.classes || []).find((c) => c.t === U);
+  const acc = acceptedStorylines().filter((v) => v.week === slWeek());
+  const ep = (D.podcasts || []).slice(-1)[0];
+  const rule = "border-top:3px double var(--ink);padding-top:8px;margin-top:14px";
+  return `<article class="card" style="padding:22px 24px">
+    <header style="text-align:center;border-bottom:3px double var(--ink);padding-bottom:10px"><div class="lab">${esc(D.league.season)} · ${esc(D.league.stage || "")} · ${esc(UT.name)} ${recStr([UT.w, UT.l])}${rk(U) ? ` · No. ${rk(U)}` : ""}</div>
+      <h1 style="font-size:clamp(34px,6vw,58px);margin:4px 0;letter-spacing:.5px">The Film Room Times</h1><div class="note">All the news from ${esc(UT.name)} and around college football</div></header>
+    <div class="row" style="margin-top:14px"><div class="main story">
+      ${lead ? `<div class="lab">${esc(last.week)} · ${esc(UT.name)} ${last.us}, ${esc(T[last.opp]?.name || last.oppName)} ${last.them}</div><h3 style="font-size:34px">${esc(lead.headline)}</h3><p class="dek">${esc(lead.dek || "")}</p>${paras(lead, 3)}<a class="lab" href="#game-${esc(last.id)}">Continue reading, box score and press conference</a>`
+        : last ? `<h3 style="font-size:34px">${esc(UT.name)} ${last.win ? "beats" : last.us > last.them ? "beats" : "falls to"} ${esc(T[last.opp]?.name || last.oppName)}, ${last.us}-${last.them}</h3>` : `<h3>The season is about to begin</h3>`}
+      ${others.map(({ p, s }) => `<div style="${rule}"><div class="lab">${esc(p.name)} · ${esc(p.outlet)}</div><h3 style="font-size:22px">${esc(s.headline)}</h3>${paras(s, 1)}</div>`).join("")}
+      ${col ? `<div style="${rule}"><div class="lab">${esc(RECRUITER.name)} · Recruiting${cls ? ` · Class No. ${cls.r}` : ""}</div><h3 style="font-size:22px">${esc(col.headline)}</h3><p class="dek" style="font-size:16px">${esc(col.dek || "")}</p><a class="lab" href="#recruiting">Recruiting page</a></div>` : ""}
+    </div><aside class="side" style="gap:14px">
+      ${next ? `<div style="border:2px solid var(--ink);padding:10px 12px"><div class="lab">Next up · ${esc(next.week)}</div><b style="font-family:Fraunces,Georgia,serif;font-size:20px">${next.home ? "vs" : "at"} ${nm(next.opp, next.oppName)}</b><div class="note">${esc(T[next.opp]?.rec || "")}${rk(next.opp) ? ` · No. ${rk(next.opp)}` : ""}</div></div>` : ""}
+      ${acc.length ? `<div style="${rule}"><div class="lab">This week's storylines</div>${acc.map((v) => `<p style="margin:6px 0">${esc(v.text)}</p>`).join("")}</div>` : `<div style="${rule}"><div class="lab">Storylines</div><p class="note">Pick this week's storylines in the <a href="#newsroom">Newsroom</a>.</p></div>`}
+      ${ep ? `<div style="${rule}"><div class="lab">On the air · Sound Off</div><b>${esc(ep.title)}</b>${ep.audio ? `<audio controls preload="none" src="${esc(ep.audio)}" style="width:100%;margin-top:6px"></audio>` : ""}</div>` : ""}
+      <div style="${rule}"><div class="lab">${esc(UT.conf)} standings</div><table data-nosort style="font-size:13px"><tbody>${confTeams.map((t) => `<tr${t.id === U ? ' style="font-weight:700"' : ""}><td>${esc(t.name)}</td><td class="n">${t.cw}-${t.cl}</td><td class="n">${t.w}-${t.l}</td></tr>`).join("")}</tbody></table></div>
+      ${top.length ? `<div style="${rule}"><div class="lab">Scoreboard · ${esc(lastWeek.label)}</div><table data-nosort style="font-size:13px"><tbody>${top.map((g) => { const aw = g.as > g.hs; return `<tr><td>${rk(g.a) ? `<span class="note">${rk(g.a)}</span> ` : ""}${aw ? "<b>" : ""}${esc(g.an)}${aw ? "</b>" : ""}</td><td class="n">${g.as}</td><td>${rk(g.h) ? `<span class="note">${rk(g.h)}</span> ` : ""}${!aw ? "<b>" : ""}${esc(g.hn)}${!aw ? "</b>" : ""}</td><td class="n">${g.hs}</td></tr>`; }).join("")}</tbody></table></div>` : ""}
+    </aside></div></article>`;
+}
+
 function podcastBlock() {
   const eps = (D.podcasts || []).slice().reverse();
   if (!eps.length) return "";
@@ -1338,7 +1533,7 @@ async function undo(gameId, personaId) {
 function route() {
   if (!D) return;
   const h = (location.hash || "#home").slice(1);
-  const tab = h.startsWith("game-") ? "" : h;
+  const tab = h.startsWith("game-") ? "" : h.startsWith("player-") ? "history" : h;
   document.querySelectorAll("nav.tabs a").forEach((a) => { if (a.getAttribute("href") === "#" + tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   if (h.startsWith("game-")) app.innerHTML = game(h.slice(5));
   else if (h === "schedule") { app.innerHTML = schedulePage(); board(+document.getElementById("wkSel").value); }
@@ -1348,6 +1543,11 @@ function route() {
   else if (h === "stats") { app.innerHTML = statsPage(); if (document.getElementById("playerStats")) playerStats(); }
   else if (h === "recruiting") { app.innerHTML = recruitingPage(); classesTable(); recruitTable(); }
   else if (h === "newsroom") app.innerHTML = newsroom();
+  else if (h === "front") app.innerHTML = frontPage();
+  else if (h === "history" || h.startsWith("player-")) {
+    if (!ALL || ALLkey !== L.id + "|" + (L.seasons || []).join(",")) app.innerHTML = '<section class="card"><p class="muted" style="margin:0">Opening the history books…</p></section>';
+    allSeasons().then(() => { if ((location.hash || "").slice(1) !== h) return; app.innerHTML = h === "history" ? historyPage() : playerPage(decodeURIComponent(h.slice(7))); });
+  }
   else app.innerHTML = home();
 }
 
