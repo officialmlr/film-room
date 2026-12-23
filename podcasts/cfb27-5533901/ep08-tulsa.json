@@ -3,7 +3,7 @@
   "date": "Week 9, 2026",
   "season": 2026,
   "week": "Week 9",
-  "summary": "Sully and Steph on the 26-21 win at Tulsa, Rothenberg's 'disgusted' press conference, the sacks and third downs, and the showdown at Memphis. Ray calls in.",
+  "summary": "Sully and Steph on the 26-21 win at Tulsa, Rothenberg's 'disgusted' press conference, the sacks and third downs, and the showdown at Memphis.",
   "cast": {
     "Sully": {
       "role": "host, retired master sergeant",
@@ -23,11 +23,6 @@
       "ref": "podcasts/voices/steph.wav",
       "exaggeration": 0.5,
       "cfg": 0.4
-    },
-    "Ray": {
-      "role": "caller",
-      "eleven": "Ray",
-      "phone": true
     }
   },
   "turns": [
@@ -65,23 +60,11 @@
     },
     {
       "speaker": "Sully",
-      "text": "Good. Ray, you're on Sound Off."
-    },
-    {
-      "speaker": "Ray",
-      "text": "[frustrated] Sully, I'm with the coach. Seven and oh and I'm yelling at my TV. Throw the ball to somebody in our color jersey, that's all I'm asking."
-    },
-    {
-      "speaker": "Sully",
-      "text": "Ray, you and me both."
-    },
-    {
-      "speaker": "Ray",
-      "text": "[laughs] But I'll say this, I love that he's mad. A coach who's mad at seven and oh wants more than seven and oh."
+      "text": "Good. The phone lines are closed this week, so let's look ahead."
     },
     {
       "speaker": "Steph",
-      "text": "And here's what's next. Memphis, on the road. Six and two, four and oh in the American, rated eighty one, and scoring almost forty a game."
+      "text": "Memphis, on the road. Six and two, four and oh in the American, rated eighty one, and scoring almost forty a game."
     },
     {
       "speaker": "Sully",

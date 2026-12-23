@@ -14,7 +14,7 @@ model = ChatterboxTTS.from_pretrained(device="cpu")
 print(f"Model loaded in {time.time()-t0:.0f}s on {os.cpu_count()} CPUs", flush=True)
 
 # Voices that Chatterbox can't copy well (accents) are made by ElevenLabs instead: cast "eleven": "<voice name>".
-import urllib.request
+import urllib.request, urllib.error
 KEY = os.environ.get("ELEVENLABS_API_KEY")
 _voices = None
 def eleven(text, name, settings):
@@ -26,7 +26,10 @@ def eleven(text, name, settings):
     if not v: sys.exit(f"ElevenLabs has no voice named {name}")
     body = json.dumps({"model_id": "eleven_v3", "text": text, "voice_settings": settings or {"stability": 0.5}}).encode()
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{v['voice_id']}?output_format=mp3_44100_128", data=body, headers=H)
-    open("/tmp/el.mp3", "wb").write(urllib.request.urlopen(req).read())
+    try:
+        open("/tmp/el.mp3", "wb").write(urllib.request.urlopen(req).read())
+    except urllib.error.HTTPError as e:
+        sys.exit(f"ElevenLabs refused the {name} line ({e.code}): {e.read().decode(errors='replace')[:300]}")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/el.mp3", "-ac", "1", "-ar", str(model.sr), "/tmp/el.wav"], check=True)
     w, _ = ta.load("/tmp/el.wav")
     return w
