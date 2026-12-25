@@ -45,5 +45,5 @@ jobs:
             echo "Nothing new."
           else
             git commit -m "Sync dynasty data"
-            git push
+            for i in 1 2 3; do git pull --rebase -q -X theirs && git push && break; sleep 5; done
           fi
