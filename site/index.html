@@ -103,6 +103,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
     <a href="#home">Home</a><a href="#front">Front Page</a><a href="#pyramid" id="pyrTab" hidden>Pyramid</a><a href="#schedule">Schedule</a><a href="#stats">Stats</a><a href="#roster">Roster</a><a href="#recruiting">Recruiting</a><a href="#league">League</a><a href="#history">History</a><a href="#newsroom">Newsroom</a>
   </nav>
 </div></header>
+<div class="wrap" id="backBar"></div>
 <main class="wrap" id="app" aria-live="polite"><div class="empty">Loading…</div></main>
 <footer class="wrap note" style="padding-bottom:30px" id="foot"></footer>
 
@@ -691,7 +692,7 @@ function statsPage() {
         <section class="card"><div class="hd"><h2>Turnovers</h2></div><div class="cols" style="height:120px">${tos.map((t) => `<div class="col"><div class="pair"><i style="height:${(t.us / toMax) * 100}%;background:var(--team)"></i><i style="height:${(t.them / toMax) * 100}%;background:var(--opp)"></i></div><span class="v">${t.us}–${t.them}</span></div>`).join("")}</div><div class="xl">${tos.map((t) => `<span>${esc(t.opp)}</span>`).join("")}</div><div class="key"><span><i style="background:var(--team)"></i>Lost</span><span><i style="background:var(--opp)"></i>Forced</span></div></section>
       </div></div>
     <section class="card"><div class="hd"><h2>Player season stats</h2><div class="personas" role="group" aria-label="Category" style="margin:0">${[["pass", "Passing"], ["rush", "Rushing"], ["rec", "Receiving"], ["def", "Defense"], ["line", "Line"], ["kick", "Kicking"]].map(([k, l]) => `<button data-stattab="${k}" aria-pressed="${statTab === k}">${l}</button>`).join("")}</div></div><div id="playerStats"></div>
-      <p class="note">Totals from every game this season, played or simulated. Career totals build up from here as Film Room tracks more seasons.</p></section>`;
+      <p class="note">Totals from every game this season, played or simulated. Tap a name for that player's career page. Career leaders and the Army record room are under History.</p></section>`;
 }
 function playerStats() {
   const COLS = { pass: [["yds", "YDS"], ["cmp", "CMP"], ["att", "ATT"], ["pct", "PCT"], ["td", "TD"], ["int", "INT"], ["sck", "SCK"], ["lng", "LNG"]], rush: [["yds", "YDS"], ["car", "CAR"], ["avg", "AVG"], ["td", "TD"], ["lng", "LNG"], ["fum", "FUM"]], rec: [["yds", "YDS"], ["rec", "REC"], ["avg", "AVG"], ["td", "TD"], ["lng", "LNG"], ["drop", "DROP"]], def: [["tkl", "TKL"], ["solo", "SOLO"], ["tfl", "TFL"], ["sck", "SCK"], ["int", "INT"], ["pd", "PD"], ["ff", "FF"]], line: [["pancakes", "PANC"], ["sckAllowed", "SCK ALW"]], kick: [["fgm", "FGM"], ["fga", "FGA"], ["lng", "LNG"], ["xpm", "XPM"], ["xpa", "XPA"]] };
@@ -705,7 +706,7 @@ function playerStats() {
     const vals = p.games.map((g) => g.p[statTab]?.[key] || 0), m = Math.max(1, ...vals);
     return { p, s, games: p.games.length, spark: `<span style="display:inline-flex;gap:2px;align-items:flex-end;height:20px" aria-hidden="true">${vals.map((v) => `<i style="width:6px;height:${Math.max(2, (v / m) * 20)}px;background:var(--team);border-radius:2px;display:block"></i>`).join("")}</span>` };
   }).sort((a, b) => (b.s[cols[0][0]] || 0) - (a.s[cols[0][0]] || 0));
-  document.getElementById("playerStats").innerHTML = rows.length ? `<div class="scroll"><table><thead><tr><th>Player</th><th class="n">G</th>${cols.map(([, h]) => `<th class="n">${h}</th>`).join("")}<th>By game</th></tr></thead><tbody>${rows.map((r) => `<tr><td><b>${esc(r.p.n)}</b> <span class="muted">${esc(r.p.pos)}</span></td><td class="n">${r.games}</td>${cols.map(([k]) => `<td class="n">${esc(r.s[k] ?? 0)}</td>`).join("")}<td>${r.spark}</td></tr>`).join("")}</tbody></table></div>` : '<p class="muted">No stats in this category yet.</p>';
+  document.getElementById("playerStats").innerHTML = rows.length ? `<div class="scroll"><table><thead><tr><th>Player</th><th class="n">G</th>${cols.map(([, h]) => `<th class="n">${h}</th>`).join("")}<th>By game</th></tr></thead><tbody>${rows.map((r) => `<tr><td><b><a href="#player-${encodeURIComponent(r.p.n)}">${esc(r.p.n)}</a></b> <span class="muted">${esc(r.p.pos)}</span></td><td class="n">${r.games}</td>${cols.map(([k]) => `<td class="n">${esc(r.s[k] ?? 0)}</td>`).join("")}<td>${r.spark}</td></tr>`).join("")}</tbody></table></div>` : '<p class="muted">No stats in this category yet.</p>';
 }
 
 let recFilter = "All";
@@ -1283,8 +1284,11 @@ function playerGames() {
   return out.sort((x, y) => x.season - y.season || x.idx - y.idx);
 }
 const STATDEFS = [
-  ["Rushing yards", (p) => p.rush?.yds], ["Passing yards", (p) => p.pass?.yds], ["Receiving yards", (p) => p.rec?.yds],
-  ["Touchdowns scored", (p) => (p.rush?.td || 0) + (p.rec?.td || 0) || undefined], ["Passing touchdowns", (p) => p.pass?.td],
+  ["Rushing yards", (p) => p.rush?.yds], ["Rushing touchdowns", (p) => p.rush?.td], ["Passing yards", (p) => p.pass?.yds], ["Passing touchdowns", (p) => p.pass?.td],
+  ["Receptions", (p) => p.rec?.rec], ["Receiving yards", (p) => p.rec?.yds], ["Receiving touchdowns", (p) => p.rec?.td],
+  ["Total offense", (p) => (p.pass || p.rush) ? (p.pass?.yds || 0) + (p.rush?.yds || 0) || undefined : undefined],
+  ["Touchdowns responsible for", (p) => (p.pass?.td || 0) + (p.rush?.td || 0) || undefined],
+  ["Touchdowns scored", (p) => (p.rush?.td || 0) + (p.rec?.td || 0) || undefined],
   ["Tackles", (p) => p.def?.tkl], ["Sacks", (p) => p.def?.sck], ["Interceptions", (p) => p.def?.int], ["Field goals made", (p) => p.kick?.fgm],
   ["Longest run", (p) => p.rush?.lng], ["Longest reception", (p) => p.rec?.lng]
 ];
@@ -1310,13 +1314,61 @@ function recordBook() {
   return `<section class="card" aria-label="Record book"><div class="hd"><h2>Record book</h2><span class="note">Top three, from every synced ${esc(UT.name)} box score</span></div>
     ${block("Single game", single, true)}${block("Single season", season, true)}${block("Team, single game", team, false)}</section>`;
 }
+// Career totals across every synced season of this dynasty, by player.
+function careerTotals() {
+  const out = {};
+  for (const x of playerGames()) { const t = (out[x.p.n] ||= { n: x.p.n, gp: 0, seasons: new Set(), v: {} }); t.gp++; t.seasons.add(x.season); for (const [k, f] of SEASONDEFS) t.v[k] = (t.v[k] || 0) + (f(x.p) || 0); }
+  return Object.values(out);
+}
+function careerLeaders() {
+  const ct = careerTotals(), fmt = (v) => Number.isInteger(v) ? v.toLocaleString() : v.toFixed(1);
+  const cats = SEASONDEFS.map(([k]) => [k, ct.filter((t) => t.v[k] > 0).sort((a, b) => b.v[k] - a.v[k]).slice(0, 5)]).filter(([, l]) => l.length);
+  return `<section class="card" aria-label="Career leaders"><div class="hd"><h2>Career leaders</h2><span class="note">Top five, every ${esc(UT.name)} game in this dynasty</span></div>
+    <div class="grid3" style="gap:16px">${cats.map(([k, l]) => `<div><div class="lab">${esc(k)}</div><ol style="margin:4px 0 0;padding-left:20px">${l.map((t) => `<li>${plink(t.n)} <span class="num">${fmt(t.v[k])}</span> <span class="note">(${t.seasons.size} season${t.seasons.size > 1 ? "s" : ""})</span></li>`).join("")}</ol></div>`).join("")}</div></section>`;
+}
+// Army record room: the real program records before the dynasty, next to the best in this dynasty.
+function programRecords() { return [...(ALL || [])].reverse().map((s) => s.d.cfg?.records).find(Boolean) || D.cfg?.records || null; }
+function dynastyBests() {
+  const pg = playerGames(), best = {};
+  const put = (scope, k, v, who, ctx) => { const key = scope + "|" + k; if (v > 0 && (!best[key] || v > best[key].v)) best[key] = { v, who, ctx }; };
+  for (const x of pg) for (const [k, f] of SEASONDEFS) put("game", k, f(x.p) || 0, x.p.n, `${x.season} ${x.week} vs ${x.opp}`);
+  const st = {};
+  for (const x of pg) { const t = (st[x.season + "|" + x.p.n] ||= { s: x.season, n: x.p.n, v: {} }); for (const [k, f] of SEASONDEFS) t.v[k] = (t.v[k] || 0) + (f(x.p) || 0); }
+  for (const t of Object.values(st)) for (const [k] of SEASONDEFS) put("season", k, t.v[k], t.n, String(t.s));
+  for (const t of careerTotals()) for (const [k] of SEASONDEFS) put("career", k, t.v[k], t.n, [...t.seasons].join(", "));
+  return best;
+}
+function recordStatus() {
+  const R = programRecords(); if (!R) return [];
+  const best = dynastyBests();
+  return R.records.map((r) => { const b = best[r.scope + "|" + r.cat] || null; return { ...r, best: b, broken: !!b && b.v > r.v, tied: !!b && b.v === r.v }; });
+}
+function recordRoom() {
+  const R = programRecords(); if (!R) return "";
+  const rows = recordStatus(), fmt = (v) => Number.isInteger(v) ? v.toLocaleString() : v.toFixed(1), SC = { game: "Single game", season: "Season", career: "Career" };
+  const broken = rows.filter((r) => r.broken || r.tied);
+  const cats = [...new Set(rows.map((r) => r.cat))];
+  const status = (r) => r.broken ? `<b style="color:var(--team)">Broken</b>` : r.tied ? "<b>Tied</b>" : r.best ? `<span class="note">${Math.round((r.best.v / r.v) * 100)}% of record</span>` : '<span class="note">—</span>';
+  return `<section class="card" aria-label="Army record room"><div class="hd"><h2>${esc(UT.name)} record room</h2><span class="note">Program records through ${esc(R.through)}, next to the best in this dynasty</span></div>
+    ${broken.length ? `<div style="border:2px solid var(--team);border-radius:12px;padding:10px 14px;margin:6px 0 14px"><div class="lab">Records broken or tied in this dynasty</div><ul style="margin:6px 0 0;padding-left:18px">${broken.map((r) => `<li><b>${esc(SC[r.scope])} ${esc(r.cat.toLowerCase())}:</b> ${plink(r.best.who)}, ${fmt(r.best.v)} (${esc(r.best.ctx)}). ${r.tied ? "Ties" : "Old record:"} ${fmt(r.v)} by ${esc(r.who)}, ${esc(r.when)}.</li>`).join("")}</ul></div>` : ""}
+    <div class="scroll"><table data-nosort><thead><tr><th>Record</th><th class="n">Program</th><th>Holder</th><th class="n">Dynasty best</th><th>Holder</th><th>Status</th></tr></thead><tbody>
+    ${cats.map((c) => rows.filter((r) => r.cat === c).map((r, i) => `<tr><td>${i ? "" : `<b>${esc(c)}</b><br>`}<span class="note">${esc(SC[r.scope])}</span></td><td class="n">${fmt(r.v)}${r.unsure ? "*" : ""}</td><td>${esc(r.who)}<div class="note">${esc(r.when)}</div></td><td class="n">${r.best ? fmt(r.best.v) : "—"}</td><td>${r.best ? `${plink(r.best.who)}<div class="note">${esc(r.best.ctx)}</div>` : ""}</td><td>${status(r)}</td></tr>`).join("")).join("")}</tbody></table></div>
+    <p class="note">Program records: <a href="${esc(R.sourceUrl)}" target="_blank" rel="noopener">${esc(R.source)}</a>. ${esc(R.note)} Dynasty totals count only games in this dynasty, so a player's real stats from before 2026 aren't included. *Passing touchdown records are unconfirmed.</p></section>`;
+}
+// Broken records as facts for the writers.
+function recordFacts() {
+  let rows = [];
+  try { rows = ALL ? recordStatus() : []; } catch { rows = []; }
+  const b = rows.filter((r) => r.broken || r.tied);
+  return b.length ? `\n\nPROGRAM RECORDS BROKEN OR TIED IN THIS DYNASTY (true; writers may mention them, naming the old record holder only as a record holder, never quoting anyone):\n${b.map((r) => `- ${r.scope} ${r.cat}: ${r.best.who}, ${r.best.v} (${r.best.ctx}); ${r.tied ? "ties" : "old record"} ${r.v} by ${r.who}, ${r.when}`).join("\n")}` : "";
+}
 function championsCard() {
   const list = ALL.flatMap((s) => s.sum.champions);
   return `<section class="card" aria-label="National champions"><div class="hd"><h2>National champions</h2><span class="note">Seasons played in this dynasty</span></div>
     ${list.length ? `<table data-nosort><thead><tr><th>Season</th><th>Champion</th><th>Runner-up</th><th class="n">Score</th></tr></thead><tbody>${list.map((c) => `<tr${c.ct === U ? ' style="background:color-mix(in srgb,var(--team) 12%,transparent)"' : ""}><td>${c.year}</td><td><b>${esc(c.champ)}</b></td><td>${esc(c.runner)}</td><td class="n">${c.cs}-${c.rs}</td></tr>`).join("")}</tbody></table>` : `<p class="muted" style="margin:0">The first champion will be crowned at the end of the ${D.league.season} season.</p>`}</section>`;
 }
 function historyPage() {
-  return `<div class="row"><div class="main" style="display:flex;flex-direction:column;gap:24px">${coachCard()}${rivalryCard()}${recordBook()}</div><aside class="side">${trophyCard()}${championsCard()}</aside></div>`;
+  return `<div class="row"><div class="main" style="display:flex;flex-direction:column;gap:24px">${coachCard()}${recordRoom()}${careerLeaders()}${rivalryCard()}${recordBook()}</div><aside class="side">${trophyCard()}${championsCard()}</aside></div>`;
 }
 
 // Player career page.
@@ -1330,7 +1382,7 @@ function playerPage(name) {
   const awards = ALL.flatMap((s) => [...s.sum.awards.filter((a) => a.w === name).map((a) => `${s.season} ${a.a}`), ...s.sum.potw.filter((a) => a.n === name).map((a) => `${s.season} ${a.label}: ${a.conf} ${a.type === "def" ? "defensive" : "offensive"} player of the week`)]);
   const sl = Object.values(storylines).filter((v) => v.status === "accepted" && v.player === name);
   return `<section class="card"><a class="lab" href="#history">History</a><div class="hd" style="margin-top:6px"><h2>${esc(name)}</h2>${info ? `<span class="note">${esc(info.pos)} · ${esc(info.yr)} · ${info.ovr} overall${info.ht ? ` · ${Math.floor(info.ht / 12)}'${info.ht % 12}" ${info.wt} lb` : ""}</span>` : ""}</div>
-    ${cols.length ? `<h3 style="font-size:18px;margin:12px 0 6px">Season totals</h3><div class="scroll"><table data-nosort><thead><tr><th>Season</th><th class="n">GP</th>${cols.map(([k]) => `<th class="n">${esc(k)}</th>`).join("")}</tr></thead><tbody>${Object.entries(bySeason).map(([y, t]) => `<tr><td>${y}</td><td class="n">${t.gp}</td>${cols.map(([k]) => `<td class="n">${Number.isInteger(t.v[k]) ? t.v[k] : (t.v[k] || 0).toFixed(1)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : '<p class="muted">No game stats recorded yet.</p>'}
+    ${cols.length ? `<h3 style="font-size:18px;margin:12px 0 6px">Season totals</h3><div class="scroll"><table data-nosort><thead><tr><th>Season</th><th class="n">GP</th>${cols.map(([k]) => `<th class="n">${esc(k)}</th>`).join("")}</tr></thead><tbody>${Object.entries(bySeason).map(([y, t]) => `<tr><td>${y}</td><td class="n">${t.gp}</td>${cols.map(([k]) => `<td class="n">${Number.isInteger(t.v[k]) ? t.v[k] : (t.v[k] || 0).toFixed(1)}</td>`).join("")}</tr>`).join("")}${(() => { const c = { gp: 0, v: {} }; for (const t of Object.values(bySeason)) { c.gp += t.gp; for (const [k] of cols) c.v[k] = (c.v[k] || 0) + (t.v[k] || 0); } return `<tr style="border-top:2px solid var(--ink)"><td><b>Career</b></td><td class="n"><b>${c.gp}</b></td>${cols.map(([k]) => `<td class="n"><b>${Number.isInteger(c.v[k]) ? c.v[k] : c.v[k].toFixed(1)}</b></td>`).join("")}</tr>`; })()}</tbody></table></div><p class="note">Career counts every game in this dynasty. Stats from before the dynasty began aren't in the data.</p>${(() => { const mine = recordStatus().filter((r) => (r.broken || r.tied) && r.best.who === name); return mine.length ? `<h3 style="font-size:18px;margin:14px 0 6px">Program records</h3><ul style="margin:0;padding-left:18px">${mine.map((r) => `<li>${r.tied ? "Tied" : "Broke"} the ${r.scope === "game" ? "single-game" : r.scope} ${esc(r.cat.toLowerCase())} record: ${r.best.v} (${esc(r.best.ctx)}). ${r.tied ? "Shared with" : "Old record:"} ${r.v} by ${esc(r.who)}, ${esc(r.when)}.</li>`).join("")}</ul>` : ""; })()}` : '<p class="muted">No game stats recorded yet.</p>'}
     ${awards.length ? `<h3 style="font-size:18px;margin:14px 0 6px">Honors</h3><ul style="margin:0;padding-left:18px">${awards.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}
     ${sl.length ? `<h3 style="font-size:18px;margin:14px 0 6px">Storylines</h3><ul style="margin:0;padding-left:18px">${sl.map((v) => `<li>${esc(v.week)}: ${esc(v.text)}</li>`).join("")}</ul>` : ""}
     ${pg.length ? `<h3 style="font-size:18px;margin:14px 0 6px">Game log</h3><div class="scroll"><table data-nosort><thead><tr><th>Game</th><th>Result</th><th>Line</th></tr></thead><tbody>${pg.slice().reverse().map((x) => `<tr><td>${x.season} ${esc(x.week)} vs ${esc(x.opp)}</td><td>${x.us > x.them ? "W" : "L"} ${x.us}-${x.them}</td><td>${esc(line(x.p))}</td></tr>`).join("")}</tbody></table></div>` : ""}</section>`;
@@ -1460,7 +1512,7 @@ function postType(b) {
   return cfp ? `Game type: COLLEGE FOOTBALL PLAYOFF game, ${p.bowl}.${seeds} This is a playoff game, not a bowl game: the winner advances in the playoff bracket and the loser's season is over. It does not count in any conference standings or the pyramid.`
     : `Game type: ${p.bowl}, a postseason bowl game. It does not count in any conference standings or the pyramid.`;
 }
-function canonBlock() { return storylineFacts() + (D.cfg?.canon ? `\n\nPROGRAM CANON (fictional background for this dynasty; use it for color and continuity, never contradict it, never present it as real history, never quote real people named in it):\n${D.cfg.canon}` : ""); }
+function canonBlock() { return storylineFacts() + recordFacts() + (D.cfg?.canon ? `\n\nPROGRAM CANON (fictional background for this dynasty; use it for color and continuity, never contradict it, never present it as real history, never quote real people named in it):\n${D.cfg.canon}` : ""); }
 function factsFor(b) {
   const lines = [];
   const side = (s, name) => `${name}: ${s.pts ?? ""} points (quarters ${[s.q1, s.q2, s.q3, s.q4].map((x) => x || 0).join("-")}${s.ot ? ", OT " + s.ot : ""}), ${s.yds || 0} total yards (${s.passYds || 0} pass, ${s.rushYds || 0} rush), ${s.firstDowns || 0} first downs, third downs ${s.thirdConv || 0}/${s.thirdAtt || 0}, turnovers ${s.turnovers || 0}, penalties ${s.pen || 0} for ${s.penYds || 0} yards.`;
@@ -1538,9 +1590,20 @@ async function undo(gameId, personaId) {
   route();
 }
 
+// In-app back button: Film Room keeps its own trail of pages, since the artifact frame has no browser back button.
+const NAV = []; let navBack = false;
+function backBar(h) {
+  if (navBack) navBack = false; else if (NAV[NAV.length - 1] !== h) { NAV.push(h); if (NAV.length > 50) NAV.shift(); }
+  const el = document.getElementById("backBar"); if (!el) return;
+  const prev = NAV.length > 1 ? NAV[NAV.length - 2] : null;
+  const name = (x) => x.startsWith("player-") ? decodeURIComponent(x.slice(7)) : x.startsWith("game-") ? "the game" : ({ home: "Home", front: "Front Page", pyramid: "Pyramid", schedule: "Schedule", stats: "Stats", roster: "Roster", recruiting: "Recruiting", league: "League", history: "History", newsroom: "Newsroom" }[x] || "back");
+  el.innerHTML = prev ? `<button class="btn" id="navBack" style="margin:14px 0 -6px;padding:6px 14px;font-size:14px" aria-label="Back to ${esc(name(prev))}">← Back to ${esc(name(prev))}</button>` : "";
+}
+document.addEventListener("click", (e) => { if (!e.target.closest("#navBack")) return; NAV.pop(); navBack = true; location.hash = "#" + NAV[NAV.length - 1]; });
 function route() {
   if (!D) return;
   const h = (location.hash || "#home").slice(1);
+  backBar(h);
   const tab = h.startsWith("game-") ? "" : h.startsWith("player-") ? "history" : h;
   document.querySelectorAll("nav.tabs a").forEach((a) => { if (a.getAttribute("href") === "#" + tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   if (h.startsWith("game-")) app.innerHTML = game(h.slice(5));

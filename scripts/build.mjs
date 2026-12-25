@@ -260,7 +260,7 @@ for (const f of (await readdir(join("podcasts", LEAGUE)).catch(() => [])).filter
   const has = await readFile(join("site", audio)).then(() => true, () => false);
   out.podcasts.push({ id, title: ep.title, date: ep.date, week: ep.week, summary: ep.summary, audio: has ? audio : null, cast: Object.fromEntries(Object.entries(ep.cast).map(([k, v]) => [k, v.role])), turns: ep.turns });
 }
-out.cfg = { label: cfg.label, status: cfg.status, legacy: !!cfg.legacy, pyramid: cfg.pyramid || null, ledgerStart: cfg.ledgerStart || [], writers: cfg.writers || null, rivals: cfg.rivals || [], adName: cfg.adName || null, canon: cfg.canon ? await readFile(cfg.canon, "utf8").catch(() => "") : "" };
+out.cfg = { label: cfg.label, status: cfg.status, legacy: !!cfg.legacy, pyramid: cfg.pyramid || null, ledgerStart: cfg.ledgerStart || [], writers: cfg.writers || null, rivals: cfg.rivals || [], adName: cfg.adName || null, canon: cfg.canon ? await readFile(cfg.canon, "utf8").catch(() => "") : "", records: cfg.records ? JSON.parse(await readFile(cfg.records, "utf8").catch(() => "null")) : null };
 await mkdir("site/data", { recursive: true });
 const text = JSON.stringify(out);
 const outName = isCurrent ? `${LEAGUE}.json` : `${LEAGUE}-${season}.json`;
