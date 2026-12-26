@@ -138,8 +138,10 @@ async function main() {
     }
     const same = before && JSON.stringify(before) === JSON.stringify(summary);
     await save(summaryFile, summary);
-    if (same && !FORCE) { console.log(`${league}: no new capture.`); continue; }
+    const EXTRA = process.env.EXTRA_SEASON ? Number(process.env.EXTRA_SEASON) : null;
+    if (same && !FORCE && !EXTRA) { console.log(`${league}: no new capture.`); continue; }
     const seasons = new Set(["current"]);
+    if (EXTRA) seasons.add(EXTRA);
     const real = (summary?.data?.seasons || []).map((s) => (typeof s === "object" ? s.season ?? s.year : s)).filter(Boolean);
     // Back-fill any season we have never saved.
     for (const s of real) if (!(await readJson(join(DATA, league, String(s), "schedule.json")))) seasons.add(s);

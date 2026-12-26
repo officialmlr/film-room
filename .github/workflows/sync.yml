@@ -9,6 +9,10 @@ on:
         description: "Re-download everything, including all 138 rosters"
         type: boolean
         default: false
+      season:
+        description: "Also re-download this past season (for example 2026)"
+        type: string
+        default: ""
   push:
     branches: [main]
     paths: ["scripts/**", "config/**", ".github/workflows/sync.yml"]
@@ -33,6 +37,7 @@ jobs:
         env:
           DR_API_TOKEN: ${{ secrets.DR_API_TOKEN }}
           FORCE_FULL: ${{ inputs.full == true }}
+          EXTRA_SEASON: ${{ inputs.season }}
         run: node scripts/sync.mjs
       - name: Build Film Room data
         run: node scripts/build.mjs
