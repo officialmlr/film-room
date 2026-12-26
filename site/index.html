@@ -1223,6 +1223,21 @@ const wpct = ([w, l]) => (w + l ? (w / (w + l)).toFixed(3).replace(/^0/, "") : "
 function allGames() { return ALL.flatMap((s) => s.sum.games); }
 function splitRow(label, gs) { const r = [gs.filter((g) => g.win).length, gs.filter((g) => !g.win).length]; return `<tr><td>${esc(label)}</td><td class="n">${recStr(r)}</td><td class="n">${wpct(r)}</td></tr>`; }
 
+// The coach's contract, from config: what he has earned and what is left.
+function contractBlock() {
+  const K = D.cfg?.contract; if (!K) return "";
+  const cur = D.league.season, money = (v) => "$" + (v / 1e6).toFixed(v % 1e5 ? 2 : 1).replace(/\.0$/, "") + " million";
+  const years = []; for (const t of K.terms) for (let y = t.from; y <= t.to; y++) years.push({ y, salary: t.salary });
+  const done = ALL.filter((s) => s.sum.complete).map((s) => s.d.league.season);
+  const status = (y) => y < cur || done.includes(y) ? "Earned" : y === cur ? "This season" : "Scheduled";
+  const earned = years.filter((x) => status(x.y) === "Earned").reduce((a, x) => a + x.salary, 0), left = years.filter((x) => status(x.y) !== "Earned").reduce((a, x) => a + x.salary, 0);
+  const now = years.find((x) => x.y === cur), ctx = K.context, rank = now && ctx ? ctx.top.filter(([, v]) => v > now.salary).length + 1 : null;
+  return `<h3 style="margin:16px 0 6px;font-size:18px">Contract</h3>
+    <div class="grid3" style="margin:6px 0 10px"><div class="stat"><b>${now ? money(now.salary) : "—"}</b><span>${cur} salary</span></div><div class="stat"><b>${money(earned)}</b><span>Earned so far</span></div><div class="stat"><b>${money(left)}</b><span>Left on the deal, through ${years[years.length - 1].y}</span></div></div>
+    <table data-nosort><thead><tr><th>Season</th><th class="n">Salary</th><th>Status</th></tr></thead><tbody>${years.map((x) => `<tr${x.y === cur ? ' style="box-shadow:inset 3px 0 0 var(--team)"' : ""}><td>${x.y}</td><td class="n">${money(x.salary)}</td><td>${status(x.y)}</td></tr>`).join("")}</tbody></table>
+    <ul style="margin:8px 0 0;padding-left:18px;font-size:14px">${K.terms.map((t) => `<li><b>${t.from}:</b> ${esc(t.event)}</li>`).join("")}</ul>
+    ${ctx ? `<p class="note" style="margin-top:8px">${esc(ctx.label)}: ${ctx.top.map(([n, v]) => `${esc(n)} ${money(v)}`).join(", ")}.${now ? ` At ${money(now.salary)}, Rothenberg's pay would ${rank === 1 ? "tie or top that list" : `rank about No. ${rank} on it`}.` : ""} Source: <a href="${esc(ctx.url)}" target="_blank" rel="noopener">${esc(ctx.source)}</a>.</p>` : ""}`;
+}
 function coachCard() {
   const gs = allGames(), name = D.coach?.name || "Head coach";
   const career = [gs.filter((g) => g.win).length, gs.filter((g) => !g.win).length];
@@ -1232,7 +1247,7 @@ function coachCard() {
   return `<section class="card" aria-label="Coach"><div class="hd"><h2>${esc(name)}</h2><span class="note">Head coach career in this dynasty</span></div>
     <div class="grid3" style="margin:6px 0 14px">${big("Career record", recStr(career))}${big("Win pct", wpct(career))}${big("Seasons", ALL.length)}${big("Vs ranked", recStr([gs.filter((g) => g.oppRank && g.win).length, gs.filter((g) => g.oppRank && !g.win).length]))}${big("Postseason", recStr([gs.filter((g) => g.bowl && g.win).length, gs.filter((g) => g.bowl && !g.win).length]))}${big("Titles", ALL.filter((s) => s.sum.confChamp).length + ALL.filter((s) => s.sum.natChamp).length)}</div>
     <div class="scroll"><table data-nosort><thead><tr><th>Season</th><th>School</th><th class="n">Record</th><th class="n">Conf</th><th class="n">Final AP</th><th>Postseason</th><th>Titles</th></tr></thead><tbody>${rows}</tbody></table></div>
-    <h3 style="margin:16px 0 6px;font-size:18px">Splits</h3><table data-nosort><thead><tr><th>Situation</th><th class="n">Record</th><th class="n">Pct</th></tr></thead><tbody>
+    ${contractBlock()}<h3 style="margin:16px 0 6px;font-size:18px">Splits</h3><table data-nosort><thead><tr><th>Situation</th><th class="n">Record</th><th class="n">Pct</th></tr></thead><tbody>
     ${splitRow("Home", gs.filter((g) => g.home))}${splitRow("Away", gs.filter((g) => g.away))}${splitRow("Neutral site", gs.filter((g) => g.neutral))}${splitRow("Conference", gs.filter((g) => g.conf))}${splitRow("Non-conference", gs.filter((g) => !g.conf && !g.bowl && !g.confTitle))}${splitRow("Vs ranked opponents", gs.filter((g) => g.oppRank))}${splitRow("One-score games (8 or less)", gs.filter((g) => Math.abs(g.us - g.them) <= 8))}${splitRow("Bowls and playoff", gs.filter((g) => g.bowl))}</tbody></table></section>`;
 }
 

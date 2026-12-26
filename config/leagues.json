@@ -50,7 +50,52 @@
         "Navy",
         "Air Force"
       ],
-      "records": "config/army-records.json"
+      "records": "config/army-records.json",
+      "contract": {
+        "start": 2026,
+        "years": 5,
+        "terms": [
+          {
+            "from": 2026,
+            "to": 2026,
+            "salary": 1800000,
+            "event": "Signed a five-year contract at $1.8 million a year."
+          },
+          {
+            "from": 2027,
+            "to": 2030,
+            "salary": 3000000,
+            "event": "Restructured after the 13-1 season: same end date, raised to $3 million a year for the last four years."
+          }
+        ],
+        "context": {
+          "label": "Real American Conference head coach pay, 2025",
+          "top": [
+            [
+              "Jon Sumrall (Tulane)",
+              3000000
+            ],
+            [
+              "Alex Golesh (South Florida)",
+              2500000
+            ],
+            [
+              "Jeff Traylor (UTSA)",
+              2500000
+            ],
+            [
+              "Jeff Monken (Army)",
+              2400000
+            ],
+            [
+              "Ryan Silverfield (Memphis)",
+              2300000
+            ]
+          ],
+          "source": "HERO Sports, citing USA Today's salary database",
+          "url": "https://herosports.com/fbs-ranking-highest-paid-head-coaches-american-conference-cpcp/"
+        }
+      }
     },
     {
       "id": "cfb27-5185342",
