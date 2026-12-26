@@ -1363,13 +1363,25 @@ function recordFacts() {
   const b = rows.filter((r) => r.broken || r.tied);
   return b.length ? `\n\nPROGRAM RECORDS BROKEN OR TIED IN THIS DYNASTY (true; writers may mention them, naming the old record holder only as a record holder, never quoting anyone):\n${b.map((r) => `- ${r.scope} ${r.cat}: ${r.best.who}, ${r.best.v} (${r.best.ctx}); ${r.tied ? "ties" : "old record"} ${r.v} by ${r.who}, ${r.when}`).join("\n")}` : "";
 }
+// Each finished season's final signing class, from that season's last recruiting capture.
+function classesCard() {
+  const rows = (ALL || []).filter((x) => x.d.league.season < D.league.season || x.d.classesWeek === "National Signing Day").map((x) => {
+    const d = x.d, c = (d.classes || []).find((k) => k.t === d.user), list = (d.commits || []).filter((k) => k.t === d.user).sort((a, b) => a.r - b.r);
+    return { season: d.league.season, wk: d.classesWeek, c, list };
+  }).filter((x) => x.c).sort((a, b) => b.season - a.season);
+  if (!rows.length) return "";
+  return `<section class="card" aria-label="Signing classes"><div class="hd"><h2>Signing classes</h2><span class="note">Final class for each season</span></div>
+    ${rows.map((x) => `<div style="padding:10px 0;border-top:1px solid var(--rule)"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><b>${x.season} recruiting class</b><span class="num">No. ${x.c.r} · ${x.c.n} signees</span></div>
+      <div class="note">${(x.c.st || []).map((n, i) => n ? `${n} ${5 - i}-star` : "").filter(Boolean).join(", ")}${x.wk !== "National Signing Day" ? ` · last captured at ${esc(x.wk)}` : ""}</div>
+      ${x.list.length ? `<ol style="margin:8px 0 0;padding-left:20px;font-size:14px">${x.list.map((k) => `<li>${"★".repeat(k.s)} ${esc(k.pos)} <b>${esc(k.n)}</b> <span class="note">No. ${k.r} nationally · ${esc(k.from || "")}</span></li>`).join("")}</ol><p class="note" style="margin:6px 0 0">Rewired lists ${x.list.length} high school signees by name. The class total also counts players it doesn't list here, such as transfers.</p>` : ""}</div>`).join("")}</section>`;
+}
 function championsCard() {
   const list = ALL.flatMap((s) => s.sum.champions);
   return `<section class="card" aria-label="National champions"><div class="hd"><h2>National champions</h2><span class="note">Seasons played in this dynasty</span></div>
     ${list.length ? `<table data-nosort><thead><tr><th>Season</th><th>Champion</th><th>Runner-up</th><th class="n">Score</th></tr></thead><tbody>${list.map((c) => `<tr${c.ct === U ? ' style="background:color-mix(in srgb,var(--team) 12%,transparent)"' : ""}><td>${c.year}</td><td><b>${esc(c.champ)}</b></td><td>${esc(c.runner)}</td><td class="n">${c.cs}-${c.rs}</td></tr>`).join("")}</tbody></table>` : `<p class="muted" style="margin:0">The first champion will be crowned at the end of the ${D.league.season} season.</p>`}</section>`;
 }
 function historyPage() {
-  return `<div class="row"><div class="main" style="display:flex;flex-direction:column;gap:24px">${coachCard()}${recordRoom()}${careerLeaders()}${rivalryCard()}${recordBook()}</div><aside class="side">${trophyCard()}${championsCard()}</aside></div>`;
+  return `<div class="row"><div class="main" style="display:flex;flex-direction:column;gap:24px">${coachCard()}${recordRoom()}${careerLeaders()}${rivalryCard()}${recordBook()}</div><aside class="side">${trophyCard()}${classesCard()}${championsCard()}</aside></div>`;
 }
 
 // Player career page.
