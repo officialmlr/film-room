@@ -1098,7 +1098,7 @@ function byeBlocks(onlyNew) {
   if (onlyNew) { const lastGame = Math.max(0, ...Object.values(pressers).filter((p) => !String(p.gameId).startsWith("bye-") && p.gameId !== "intro").map((p) => p.at || 0)); list = list.slice(0, 1).filter((p) => (p.at || 0) > lastGame); }
   return list.map((p) => {
     const s = stories[p.gameId + "-staff"], wk = p.week || String(p.gameId).slice(4).replace(/-/g, " ");
-    return `<section class="card" aria-label="Bye week media availability"><div class="hd"><h2>Bye week: media availability</h2><span class="note">${esc(wk)}</span></div>${p.statement ? `<div style="padding:10px 0;border-top:1px solid var(--rule)"><div class="lab">${esc(D.coach?.name || "Head coach")}, opening statement</div><p style="margin:4px 0 0;font-family:Fraunces,Georgia,serif;font-size:17px">“${esc(p.statement)}”</p></div>` : ""}${(p.qa || []).map((x) => `<div style="padding:10px 0;border-top:1px solid var(--rule)"><div class="lab">${esc(x.who)}, ${esc(x.role)}</div><p style="margin:4px 0;font-weight:600">${esc(x.q)}</p><p style="margin:0;font-family:Fraunces,Georgia,serif;font-size:17px">“${esc(x.a)}”</p></div>`).join("")}${s ? `<article class="story" style="margin-top:18px;border-top:2px solid var(--ink);padding-top:12px"><div class="lab">Film Room Staff · Beat writer</div><h3>${esc(s.headline)}</h3>${s.dek ? `<p class="dek">${esc(s.dek)}</p>` : ""}${String(s.body).split(/\n+/).map((x) => `<p>${esc(x)}</p>`).join("")}</article>` : ""}</section>`;
+    return `<section class="card" aria-label="Bye week media availability"><div class="hd"><h2>${esc(p.title || "Bye week: media availability")}</h2><span class="note">${esc(wk)}</span></div>${p.statement ? `<div style="padding:10px 0;border-top:1px solid var(--rule)"><div class="lab">${esc(p.statementBy || (D.coach?.name || "Head coach") + ", opening statement")}</div><p style="margin:4px 0 0;font-family:Fraunces,Georgia,serif;font-size:17px">“${esc(p.statement)}”</p></div>` : ""}${(p.qa || []).map((x) => `<div style="padding:10px 0;border-top:1px solid var(--rule)"><div class="lab">${esc(x.who)}, ${esc(x.role)}</div><p style="margin:4px 0;font-weight:600">${esc(x.q)}</p><p style="margin:0;font-family:Fraunces,Georgia,serif;font-size:17px">“${esc(x.a)}”</p></div>`).join("")}${s ? `<article class="story" style="margin-top:18px;border-top:2px solid var(--ink);padding-top:12px"><div class="lab">Film Room Staff · Beat writer</div><h3>${esc(s.headline)}</h3>${s.dek ? `<p class="dek">${esc(s.dek)}</p>` : ""}${String(s.body).split(/\n+/).map((x) => `<p>${esc(x)}</p>`).join("")}</article>` : ""}</section>`;
   }).join("");
 }
 function newsroom() {
@@ -1226,7 +1226,7 @@ function splitRow(label, gs) { const r = [gs.filter((g) => g.win).length, gs.fil
 // The coach's contract, from config: what he has earned and what is left.
 function contractBlock() {
   const K = D.cfg?.contract; if (!K) return "";
-  const cur = D.league.season, money = (v) => "$" + (v / 1e6).toFixed(v % 1e5 ? 2 : 1).replace(/\.0$/, "") + " million";
+  const cur = D.league.season, money = (v) => "$" + (v / 1e6).toFixed(v % 1e5 ? 2 : (v % 1e6 ? 1 : 0)) + " million";
   const years = []; for (const t of K.terms) for (let y = t.from; y <= t.to; y++) years.push({ y, salary: t.salary });
   const done = ALL.filter((s) => s.sum.complete).map((s) => s.d.league.season);
   const status = (y) => y < cur || done.includes(y) ? "Earned" : y === cur ? "This season" : "Scheduled";
@@ -1235,7 +1235,8 @@ function contractBlock() {
   return `<h3 style="margin:16px 0 6px;font-size:18px">Contract</h3>
     <div class="grid3" style="margin:6px 0 10px"><div class="stat"><b>${now ? money(now.salary) : "—"}</b><span>${cur} salary</span></div><div class="stat"><b>${money(earned)}</b><span>Earned so far</span></div><div class="stat"><b>${money(left)}</b><span>Left on the deal, through ${years[years.length - 1].y}</span></div></div>
     <table data-nosort><thead><tr><th>Season</th><th class="n">Salary</th><th>Status</th></tr></thead><tbody>${years.map((x) => `<tr${x.y === cur ? ' style="box-shadow:inset 3px 0 0 var(--team)"' : ""}><td>${x.y}</td><td class="n">${money(x.salary)}</td><td>${status(x.y)}</td></tr>`).join("")}</tbody></table>
-    <ul style="margin:8px 0 0;padding-left:18px;font-size:14px">${K.terms.map((t) => `<li><b>${t.from}:</b> ${esc(t.event)}</li>`).join("")}</ul>
+    <ul style="margin:8px 0 0;padding-left:18px;font-size:14px">${K.terms.filter((t) => t.event).map((t) => `<li><b>${t.from}:</b> ${esc(t.event)}</li>`).join("")}</ul>
+    ${K.buyout ? `<h4 style="margin:14px 0 4px">Buyouts</h4><p class="note" style="margin:0 0 6px">${esc(K.buyout.school)} ${esc(K.buyout.coach)}</p><table data-nosort><thead><tr><th>After the season</th><th class="n">Army owes him</th><th class="n">He owes Army</th></tr></thead><tbody>${K.buyout.after.map((b) => `<tr${b.after === cur - 1 ? ' style="box-shadow:inset 3px 0 0 var(--team)"' : ""}><td>${b.after}${b.after === cur - 1 ? " (now)" : ""}</td><td class="n">${money(b.school)}</td><td class="n">${money(b.coach)}</td></tr>`).join("")}<tr><td>2030</td><td class="n">$0</td><td class="n">$0</td></tr></tbody></table>` : ""}
     ${ctx ? `<p class="note" style="margin-top:8px">${esc(ctx.label)}: ${ctx.top.map(([n, v]) => `${esc(n)} ${money(v)}`).join(", ")}.${now ? ` At ${money(now.salary)}, Rothenberg's pay would ${rank === 1 ? "tie or top that list" : `rank about No. ${rank} on it`}.` : ""} Source: <a href="${esc(ctx.url)}" target="_blank" rel="noopener">${esc(ctx.source)}</a>.</p>` : ""}`;
 }
 function coachCard() {

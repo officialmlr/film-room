@@ -59,13 +59,28 @@
             "from": 2026,
             "to": 2026,
             "salary": 1800000,
-            "event": "Signed a five-year contract at $1.8 million a year."
+            "event": "Signed a five-year contract at $1.8 million a year, through 2030."
           },
           {
             "from": 2027,
-            "to": 2030,
+            "to": 2027,
             "salary": 3000000,
-            "event": "Restructured after the 13-1 season: same end date, raised to $3 million a year for the last four years."
+            "event": "Restructured after the 13-1 season: raises every year, no years added. Both sides agreed to revisit an extension later."
+          },
+          {
+            "from": 2028,
+            "to": 2028,
+            "salary": 3150000
+          },
+          {
+            "from": 2029,
+            "to": 2029,
+            "salary": 3300000
+          },
+          {
+            "from": 2030,
+            "to": 2030,
+            "salary": 3500000
           }
         ],
         "context": {
@@ -94,6 +109,32 @@
           ],
           "source": "HERO Sports, citing USA Today's salary database",
           "url": "https://herosports.com/fbs-ranking-highest-paid-head-coaches-american-conference-cpcp/"
+        },
+        "buyout": {
+          "school": "If Army fires him without cause, it owes 70% of the salary left on the deal.",
+          "coach": "If he leaves for another job, he owes Army a set amount that drops each year.",
+          "after": [
+            {
+              "after": 2026,
+              "school": 9070000,
+              "coach": 4000000
+            },
+            {
+              "after": 2027,
+              "school": 6970000,
+              "coach": 3000000
+            },
+            {
+              "after": 2028,
+              "school": 4760000,
+              "coach": 2000000
+            },
+            {
+              "after": 2029,
+              "school": 2450000,
+              "coach": 1000000
+            }
+          ]
         }
       }
     },
