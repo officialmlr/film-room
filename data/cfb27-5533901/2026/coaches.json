@@ -8,20 +8,20 @@
   "dataset": "coaches",
   "data": {
     "state": "available",
-    "capturedAt": 1798241947219,
-    "capturedStage": "2026 · Bowl Week 2",
+    "capturedAt": 1798245386065,
+    "capturedStage": "2026 · End of Season Recap",
     "active": [
       {
         "name": "Michael Rothenberg",
         "role": "HC",
         "wins": 13,
-        "losses": 0,
+        "losses": 1,
         "school": "Army",
         "teamId": "832438280",
         "identity": "coach:256",
-        "bowlRecord": "0-0",
+        "bowlRecord": "0-1",
         "playoffWins": 0,
-        "playoffLosses": 0,
+        "playoffLosses": 1,
         "userControlled": true,
         "firstSeen": {
           "at": 1797448545857,
@@ -29,9 +29,9 @@
           "stage": "Wk 1"
         },
         "lastSeen": {
-          "at": 1798241947219,
+          "at": 1798245386065,
           "year": 2026,
-          "stage": "Bowl Week 2"
+          "stage": "End of Season Recap"
         },
         "departed": null,
         "schools": [
@@ -44,9 +44,9 @@
               "stage": "Wk 1"
             },
             "lastSeen": {
-              "at": 1798241947219,
+              "at": 1798245386065,
               "year": 2026,
-              "stage": "Bowl Week 2"
+              "stage": "End of Season Recap"
             }
           }
         ]
@@ -54,18 +54,18 @@
     ],
     "retired": [],
     "rankings": {
-      "poll": "playoff",
+      "poll": "media",
       "teams": [
         {
           "teamId": "832438337",
           "rank": 1
         },
         {
-          "teamId": "832438280",
+          "teamId": "832438312",
           "rank": 2
         },
         {
-          "teamId": "832438385",
+          "teamId": "832438280",
           "rank": 3
         },
         {
@@ -73,19 +73,19 @@
           "rank": 4
         },
         {
-          "teamId": "832438384",
+          "teamId": "832438385",
           "rank": 5
         },
         {
-          "teamId": "832438288",
+          "teamId": "832438333",
           "rank": 6
         },
         {
-          "teamId": "832438364",
+          "teamId": "832438384",
           "rank": 7
         },
         {
-          "teamId": "832438375",
+          "teamId": "832438288",
           "rank": 8
         },
         {
@@ -93,59 +93,59 @@
           "rank": 9
         },
         {
-          "teamId": "832438312",
+          "teamId": "832438364",
           "rank": 10
         },
         {
-          "teamId": "832438333",
+          "teamId": "832438375",
           "rank": 11
         },
         {
-          "teamId": "832438359",
+          "teamId": "832438394",
           "rank": 12
         },
         {
-          "teamId": "832438319",
+          "teamId": "832438359",
           "rank": 13
         },
         {
-          "teamId": "832438394",
+          "teamId": "832438387",
           "rank": 14
         },
         {
-          "teamId": "832438348",
+          "teamId": "832438274",
           "rank": 15
         },
         {
-          "teamId": "832438274",
+          "teamId": "832438350",
           "rank": 16
         },
         {
-          "teamId": "832438387",
+          "teamId": "832438348",
           "rank": 17
         },
         {
-          "teamId": "832438350",
+          "teamId": "832438332",
           "rank": 18
         },
         {
-          "teamId": "832438311",
+          "teamId": "832438336",
           "rank": 19
         },
         {
-          "teamId": "832438332",
+          "teamId": "832438392",
           "rank": 20
         },
         {
-          "teamId": "832438336",
+          "teamId": "832438319",
           "rank": 21
         },
         {
-          "teamId": "832438356",
+          "teamId": "832438287",
           "rank": 22
         },
         {
-          "teamId": "832438357",
+          "teamId": "832438275",
           "rank": 23
         },
         {
@@ -153,7 +153,7 @@
           "rank": 24
         },
         {
-          "teamId": "832438360",
+          "teamId": "832438357",
           "rank": 25
         }
       ]
