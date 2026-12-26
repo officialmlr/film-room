@@ -1,0 +1,717 @@
+{
+  "league": {
+    "id": "cfb27-5533901",
+    "name": "Army",
+    "url": "https://dynastyrewired.com/leagues/cfb27-5533901"
+  },
+  "season": 2027,
+  "dataset": "rosters",
+  "data": {
+    "runs": [
+      {
+        "id": "d70afbbd-816d-4d3d-90a9-5148541d2812",
+        "stage": {
+          "key": "[\"hub\",2027,1,0,0,1]",
+          "label": "Preseason Week 0",
+          "year": 2027,
+          "phase": "preseason",
+          "week": 0
+        },
+        "startedAt": 1798269928003,
+        "state": "complete",
+        "schools": [
+          {
+            "teamId": "832438272",
+            "name": "Air Force",
+            "capturedAt": 1798269928569
+          },
+          {
+            "teamId": "832438273",
+            "name": "Akron",
+            "capturedAt": 1798269928569
+          },
+          {
+            "teamId": "832438274",
+            "name": "Alabama",
+            "capturedAt": 1798269928570
+          },
+          {
+            "teamId": "832438275",
+            "name": "Appalachian State",
+            "capturedAt": 1798269928570
+          },
+          {
+            "teamId": "832438276",
+            "name": "Arizona",
+            "capturedAt": 1798269928571
+          },
+          {
+            "teamId": "832438277",
+            "name": "Arizona State",
+            "capturedAt": 1798269928571
+          },
+          {
+            "teamId": "832438278",
+            "name": "Arkansas",
+            "capturedAt": 1798269928571
+          },
+          {
+            "teamId": "832438279",
+            "name": "Arkansas State",
+            "capturedAt": 1798269928572
+          },
+          {
+            "teamId": "832438280",
+            "name": "Army",
+            "capturedAt": 1798269928572
+          },
+          {
+            "teamId": "832438281",
+            "name": "Auburn",
+            "capturedAt": 1798269928572
+          },
+          {
+            "teamId": "832438282",
+            "name": "Ball State",
+            "capturedAt": 1798269928573
+          },
+          {
+            "teamId": "832438283",
+            "name": "Baylor",
+            "capturedAt": 1798269928573
+          },
+          {
+            "teamId": "832438284",
+            "name": "Boise State",
+            "capturedAt": 1798269928573
+          },
+          {
+            "teamId": "832438285",
+            "name": "Boston College",
+            "capturedAt": 1798269928574
+          },
+          {
+            "teamId": "832438286",
+            "name": "Bowling Green",
+            "capturedAt": 1798269928574
+          },
+          {
+            "teamId": "832438287",
+            "name": "Buffalo",
+            "capturedAt": 1798269928575
+          },
+          {
+            "teamId": "832438288",
+            "name": "BYU",
+            "capturedAt": 1798269928575
+          },
+          {
+            "teamId": "832438289",
+            "name": "California",
+            "capturedAt": 1798269928575
+          },
+          {
+            "teamId": "832438290",
+            "name": "Central Michigan",
+            "capturedAt": 1798269928581
+          },
+          {
+            "teamId": "832438291",
+            "name": "Charlotte",
+            "capturedAt": 1798269928608
+          },
+          {
+            "teamId": "832438292",
+            "name": "Cincinnati",
+            "capturedAt": 1798269928800
+          },
+          {
+            "teamId": "832438293",
+            "name": "Clemson",
+            "capturedAt": 1798269928800
+          },
+          {
+            "teamId": "832438294",
+            "name": "Coastal Carolina",
+            "capturedAt": 1798269928800
+          },
+          {
+            "teamId": "832438295",
+            "name": "Colorado",
+            "capturedAt": 1798269928801
+          },
+          {
+            "teamId": "832438296",
+            "name": "Colorado State",
+            "capturedAt": 1798269928801
+          },
+          {
+            "teamId": "832438298",
+            "name": "Delaware",
+            "capturedAt": 1798269928801
+          },
+          {
+            "teamId": "832438299",
+            "name": "Duke",
+            "capturedAt": 1798269928828
+          },
+          {
+            "teamId": "832438300",
+            "name": "Eastern Michigan",
+            "capturedAt": 1798269928958
+          },
+          {
+            "teamId": "832438301",
+            "name": "East Carolina",
+            "capturedAt": 1798269928958
+          },
+          {
+            "teamId": "832438307",
+            "name": "Florida International",
+            "capturedAt": 1798269928958
+          },
+          {
+            "teamId": "832438308",
+            "name": "Florida",
+            "capturedAt": 1798269928969
+          },
+          {
+            "teamId": "832438309",
+            "name": "Florida Atlantic",
+            "capturedAt": 1798269928993
+          },
+          {
+            "teamId": "832438310",
+            "name": "Florida State",
+            "capturedAt": 1798269929016
+          },
+          {
+            "teamId": "832438311",
+            "name": "Fresno State",
+            "capturedAt": 1798269929040
+          },
+          {
+            "teamId": "832438312",
+            "name": "Georgia",
+            "capturedAt": 1798269929063
+          },
+          {
+            "teamId": "832438313",
+            "name": "Georgia Southern",
+            "capturedAt": 1798269929159
+          },
+          {
+            "teamId": "832438314",
+            "name": "Georgia State",
+            "capturedAt": 1798269929159
+          },
+          {
+            "teamId": "832438315",
+            "name": "Georgia Tech",
+            "capturedAt": 1798269929159
+          },
+          {
+            "teamId": "832438316",
+            "name": "Hawai'i",
+            "capturedAt": 1798269929160
+          },
+          {
+            "teamId": "832438317",
+            "name": "Houston",
+            "capturedAt": 1798269929181
+          },
+          {
+            "teamId": "832438318",
+            "name": "Illinois",
+            "capturedAt": 1798269929209
+          },
+          {
+            "teamId": "832438319",
+            "name": "Indiana",
+            "capturedAt": 1798269929284
+          },
+          {
+            "teamId": "832438320",
+            "name": "Iowa",
+            "capturedAt": 1798269929308
+          },
+          {
+            "teamId": "832438321",
+            "name": "Iowa State",
+            "capturedAt": 1798269929408
+          },
+          {
+            "teamId": "832438322",
+            "name": "Jacksonville State",
+            "capturedAt": 1798269929408
+          },
+          {
+            "teamId": "832438323",
+            "name": "James Madison",
+            "capturedAt": 1798269929409
+          },
+          {
+            "teamId": "832438324",
+            "name": "Kansas",
+            "capturedAt": 1798269929409
+          },
+          {
+            "teamId": "832438325",
+            "name": "Kansas State",
+            "capturedAt": 1798269929424
+          },
+          {
+            "teamId": "832438326",
+            "name": "Kennesaw State",
+            "capturedAt": 1798269929447
+          },
+          {
+            "teamId": "832438327",
+            "name": "Kent State",
+            "capturedAt": 1798269929472
+          },
+          {
+            "teamId": "832438328",
+            "name": "Kentucky",
+            "capturedAt": 1798269929499
+          },
+          {
+            "teamId": "832438329",
+            "name": "Liberty",
+            "capturedAt": 1798269929582
+          },
+          {
+            "teamId": "832438330",
+            "name": "Louisiana",
+            "capturedAt": 1798269929582
+          },
+          {
+            "teamId": "832438331",
+            "name": "Louisiana Tech",
+            "capturedAt": 1798269929583
+          },
+          {
+            "teamId": "832438332",
+            "name": "Louisville",
+            "capturedAt": 1798269929597
+          },
+          {
+            "teamId": "832438333",
+            "name": "LSU",
+            "capturedAt": 1798269929622
+          },
+          {
+            "teamId": "832438334",
+            "name": "Marshall",
+            "capturedAt": 1798269929648
+          },
+          {
+            "teamId": "832438335",
+            "name": "Maryland",
+            "capturedAt": 1798269929671
+          },
+          {
+            "teamId": "832438396",
+            "name": "Massachusetts",
+            "capturedAt": 1798269929695
+          },
+          {
+            "teamId": "832438336",
+            "name": "Memphis",
+            "capturedAt": 1798269929794
+          },
+          {
+            "teamId": "832438337",
+            "name": "Miami",
+            "capturedAt": 1798269929795
+          },
+          {
+            "teamId": "832438338",
+            "name": "Miami University",
+            "capturedAt": 1798269929795
+          },
+          {
+            "teamId": "832438339",
+            "name": "Michigan",
+            "capturedAt": 1798269929795
+          },
+          {
+            "teamId": "832438340",
+            "name": "Michigan State",
+            "capturedAt": 1798269929813
+          },
+          {
+            "teamId": "832438341",
+            "name": "Middle Tennessee",
+            "capturedAt": 1798269929838
+          },
+          {
+            "teamId": "832438342",
+            "name": "Minnesota",
+            "capturedAt": 1798269929862
+          },
+          {
+            "teamId": "832438343",
+            "name": "Mississippi State",
+            "capturedAt": 1798269929886
+          },
+          {
+            "teamId": "832438344",
+            "name": "Missouri",
+            "capturedAt": 1798269929982
+          },
+          {
+            "teamId": "832438345",
+            "name": "Missouri State",
+            "capturedAt": 1798269929982
+          },
+          {
+            "teamId": "832438346",
+            "name": "Navy",
+            "capturedAt": 1798269929982
+          },
+          {
+            "teamId": "832438347",
+            "name": "NC State",
+            "capturedAt": 1798269929984
+          },
+          {
+            "teamId": "832438348",
+            "name": "Nebraska",
+            "capturedAt": 1798269930082
+          },
+          {
+            "teamId": "832438349",
+            "name": "Nevada",
+            "capturedAt": 1798269930108
+          },
+          {
+            "teamId": "832438350",
+            "name": "New Mexico",
+            "capturedAt": 1798269930133
+          },
+          {
+            "teamId": "832438351",
+            "name": "New Mexico State",
+            "capturedAt": 1798269930160
+          },
+          {
+            "teamId": "832438352",
+            "name": "North Carolina",
+            "capturedAt": 1798269930260
+          },
+          {
+            "teamId": "832438353",
+            "name": "North Dakota State",
+            "capturedAt": 1798269930261
+          },
+          {
+            "teamId": "832438354",
+            "name": "North Texas",
+            "capturedAt": 1798269930261
+          },
+          {
+            "teamId": "832438355",
+            "name": "Northern Illinois",
+            "capturedAt": 1798269930268
+          },
+          {
+            "teamId": "832438356",
+            "name": "Northwestern",
+            "capturedAt": 1798269930294
+          },
+          {
+            "teamId": "832438357",
+            "name": "Notre Dame",
+            "capturedAt": 1798269930320
+          },
+          {
+            "teamId": "832438358",
+            "name": "Ohio",
+            "capturedAt": 1798269930345
+          },
+          {
+            "teamId": "832438359",
+            "name": "Ohio State",
+            "capturedAt": 1798269930369
+          },
+          {
+            "teamId": "832438360",
+            "name": "Oklahoma",
+            "capturedAt": 1798269930472
+          },
+          {
+            "teamId": "832438361",
+            "name": "Oklahoma State",
+            "capturedAt": 1798269930473
+          },
+          {
+            "teamId": "832438362",
+            "name": "Old Dominion",
+            "capturedAt": 1798269930473
+          },
+          {
+            "teamId": "832438363",
+            "name": "Ole Miss",
+            "capturedAt": 1798269930474
+          },
+          {
+            "teamId": "832438364",
+            "name": "Oregon",
+            "capturedAt": 1798269930492
+          },
+          {
+            "teamId": "832438365",
+            "name": "Oregon State",
+            "capturedAt": 1798269930516
+          },
+          {
+            "teamId": "832438366",
+            "name": "Penn State",
+            "capturedAt": 1798269930539
+          },
+          {
+            "teamId": "832438367",
+            "name": "Pittsburgh",
+            "capturedAt": 1798269930563
+          },
+          {
+            "teamId": "832438368",
+            "name": "Purdue",
+            "capturedAt": 1798269930665
+          },
+          {
+            "teamId": "832438369",
+            "name": "Rice",
+            "capturedAt": 1798269930665
+          },
+          {
+            "teamId": "832438370",
+            "name": "Rutgers",
+            "capturedAt": 1798269930665
+          },
+          {
+            "teamId": "832438371",
+            "name": "Sacramento State",
+            "capturedAt": 1798269932305
+          },
+          {
+            "teamId": "832438372",
+            "name": "Sam Houston",
+            "capturedAt": 1798269932307
+          },
+          {
+            "teamId": "832438373",
+            "name": "San Diego State",
+            "capturedAt": 1798269932307
+          },
+          {
+            "teamId": "832438374",
+            "name": "San Jose State",
+            "capturedAt": 1798269932310
+          },
+          {
+            "teamId": "832438375",
+            "name": "SMU",
+            "capturedAt": 1798269932334
+          },
+          {
+            "teamId": "832438376",
+            "name": "South Alabama",
+            "capturedAt": 1798269932358
+          },
+          {
+            "teamId": "832438377",
+            "name": "South Carolina",
+            "capturedAt": 1798269932383
+          },
+          {
+            "teamId": "832438378",
+            "name": "Southern Mississippi",
+            "capturedAt": 1798269932407
+          },
+          {
+            "teamId": "832438379",
+            "name": "Stanford",
+            "capturedAt": 1798269932431
+          },
+          {
+            "teamId": "832438380",
+            "name": "Syracuse",
+            "capturedAt": 1798269932527
+          },
+          {
+            "teamId": "832438381",
+            "name": "TCU",
+            "capturedAt": 1798269932527
+          },
+          {
+            "teamId": "832438382",
+            "name": "Temple",
+            "capturedAt": 1798269932528
+          },
+          {
+            "teamId": "832438383",
+            "name": "Tennessee",
+            "capturedAt": 1798269932529
+          },
+          {
+            "teamId": "832438384",
+            "name": "Texas",
+            "capturedAt": 1798269932553
+          },
+          {
+            "teamId": "832438385",
+            "name": "Texas A&M",
+            "capturedAt": 1798269932577
+          },
+          {
+            "teamId": "832438386",
+            "name": "Texas State",
+            "capturedAt": 1798269932600
+          },
+          {
+            "teamId": "832438387",
+            "name": "Texas Tech",
+            "capturedAt": 1798269932623
+          },
+          {
+            "teamId": "832438388",
+            "name": "Toledo",
+            "capturedAt": 1798269932721
+          },
+          {
+            "teamId": "832438389",
+            "name": "Troy",
+            "capturedAt": 1798269932721
+          },
+          {
+            "teamId": "832438390",
+            "name": "Tulane",
+            "capturedAt": 1798269932721
+          },
+          {
+            "teamId": "832438391",
+            "name": "Tulsa",
+            "capturedAt": 1798269932750
+          },
+          {
+            "teamId": "832438392",
+            "name": "UAB",
+            "capturedAt": 1798269932775
+          },
+          {
+            "teamId": "832438393",
+            "name": "UCF",
+            "capturedAt": 1798269932799
+          },
+          {
+            "teamId": "832438394",
+            "name": "UCLA",
+            "capturedAt": 1798269932823
+          },
+          {
+            "teamId": "832438297",
+            "name": "UConn",
+            "capturedAt": 1798269932848
+          },
+          {
+            "teamId": "832438395",
+            "name": "UL Monroe",
+            "capturedAt": 1798269932935
+          },
+          {
+            "teamId": "832438397",
+            "name": "UNLV",
+            "capturedAt": 1798269932936
+          },
+          {
+            "teamId": "832438398",
+            "name": "USC",
+            "capturedAt": 1798269932936
+          },
+          {
+            "teamId": "832438399",
+            "name": "USF",
+            "capturedAt": 1798269932953
+          },
+          {
+            "teamId": "832438400",
+            "name": "Utah",
+            "capturedAt": 1798269932977
+          },
+          {
+            "teamId": "832438401",
+            "name": "Utah State",
+            "capturedAt": 1798269933011
+          },
+          {
+            "teamId": "832438402",
+            "name": "UTEP",
+            "capturedAt": 1798269933038
+          },
+          {
+            "teamId": "832438403",
+            "name": "UTSA",
+            "capturedAt": 1798269933060
+          },
+          {
+            "teamId": "832438404",
+            "name": "Vanderbilt",
+            "capturedAt": 1798269933157
+          },
+          {
+            "teamId": "832438405",
+            "name": "Virginia",
+            "capturedAt": 1798269933158
+          },
+          {
+            "teamId": "832438406",
+            "name": "Virginia Tech",
+            "capturedAt": 1798269933158
+          },
+          {
+            "teamId": "832438407",
+            "name": "Wake Forest",
+            "capturedAt": 1798269933158
+          },
+          {
+            "teamId": "832438408",
+            "name": "Washington",
+            "capturedAt": 1798269933193
+          },
+          {
+            "teamId": "832438409",
+            "name": "Washington State",
+            "capturedAt": 1798269933217
+          },
+          {
+            "teamId": "832438410",
+            "name": "West Virginia",
+            "capturedAt": 1798269933241
+          },
+          {
+            "teamId": "832438411",
+            "name": "Western Kentucky",
+            "capturedAt": 1798269933264
+          },
+          {
+            "teamId": "832438412",
+            "name": "Western Michigan",
+            "capturedAt": 1798269933362
+          },
+          {
+            "teamId": "832438413",
+            "name": "Wisconsin",
+            "capturedAt": 1798269933362
+          },
+          {
+            "teamId": "832438414",
+            "name": "Wyoming",
+            "capturedAt": 1798269933363
+          }
+        ]
+      }
+    ]
+  }
+}
